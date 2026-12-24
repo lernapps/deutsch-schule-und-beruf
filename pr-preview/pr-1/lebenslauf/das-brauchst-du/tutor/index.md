@@ -41,7 +41,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/deutsch/c/textverarbeitung/
 
-Textverarbeitung in Kürze: Tabelle, Absatz und Auszeichnung, bevor du den Lebenslauf schreibst.
+Textverarbeitung in Kürze: Tabelle, Absatz und Fettdruck, bevor du den Lebenslauf schreibst.
 
 Den Lebenslauf schreibst du später mit einem Textverarbeitungsprogramm, nicht in dieser App. Prüfe kurz die
 **Textverarbeitung**: Ich kann mit einem Textverarbeitungsprogramm einen Text schreiben, gliedern und formatieren.

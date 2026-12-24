@@ -64,7 +64,7 @@ höflicher, sondern auswendig gelernt. Dazu gehören Blickkontakt, ausreden lass
 
 - Aufgabe `register-sortieren` (unten)
 
-- Aufgabe `verhalten` (unten)
+- Aufgabe `mitschnitt` (unten)
 
 ### Jetzt du
 
@@ -162,18 +162,18 @@ freitags für fünf Personen und hat im Hofladen Gemüse verkauft. Deine eigenen
   - Nr. 65: Juna übt Sätze für das Gespräch. Wie klingen sie? zu locker · angemessen · zu steif - Ja, das habe ich schon einmal gemacht. - Es wäre mir eine außerordentliche Ehre, Ihnen dienen zu dürfen. - Jo, ich hab voll Bock auf Backen. - Hiermit erkläre ich meine vollumfängliche Bereitschaft. - Ich beehre mich, Ihnen meine Kenntnisse darzulegen. - Keine Ahnung, schauen wir mal. → Lösung: - Ja, das habe ich schon einmal gemacht. → angemessen - Es wäre mir eine außerordentliche Ehre, Ihnen dienen zu dürfen. → zu steif - Jo, ich hab voll Bock auf Backen. → zu locker - Hiermit erkläre ich meine vollumfängliche Bereitschaft. → zu steif - Ich beehre mich, Ihnen meine Kenntnisse darzulegen. → zu steif - Keine Ahnung, schauen wir mal. → zu locker
 - Hier stehen die Nummern 1 bis 65 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
-### Aufgabe verhalten
+### Aufgabe mitschnitt
 
-- Aufgabe: Was tut Leo (ausgedacht) im Gespräch gut?
-- Antwortformat: alle richtigen Antworten wählen
+- Aufgabe: Aus Leos Gespräch (ausgedacht): Frau Mondschein: „Warum möchtest du bei uns arbeiten?“ Leo: „Ich bin pünktlich, ordentlich und habe gute Noten in Mathe.“ Was ist das Problem?
+- Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er lässt Frau Mondschein ausreden, bevor er antwortet. – So hört er die ganze Frage.
-  - ✗ Er schaut beim Sprechen auf sein Handy. – Das zeigt, dass er woanders ist.
-  - ✓ Er sieht Frau Mondschein beim Zuhören an. – Blickkontakt zeigt Aufmerksamkeit.
-  - ✗ Er redet ohne Pause, damit keine Stille entsteht. – Eine kurze Pause zum Nachdenken ist gut.
-- Lösung: Er lässt Frau Mondschein ausreden, bevor er antwortet.; Er sieht Frau Mondschein beim Zuhören an.
-- Erklärung: Zuhören gehört zum Gespräch genauso wie Antworten.
-- Link: [../?via=tutor#verhalten](../?via=tutor#verhalten)
+  - ✗ Leo spricht zu locker und benutzt Wörter aus der Jugendsprache. – Der Satz ist Standardsprache und höflich genug.
+  - ✓ Leo antwortet nicht auf die Frage, er zählt nur Eigenschaften auf. – Gefragt ist nach dem Grund für diesen Betrieb. Der fehlt.
+  - ✗ Leo redet zu steif, so spricht niemand in einem Gespräch. – Gestelzt ist der Satz nicht.
+  - ✗ Leo darf über Schulnoten im Gespräch überhaupt nicht sprechen. – Noten darf man nennen, wenn sie zur Frage passen.
+- Lösung: Leo antwortet nicht auf die Frage, er zählt nur Eigenschaften auf.
+- Erklärung: Erst die Frage beantworten, dann mit einem Beispiel belegen.
+- Link: [../?via=tutor#mitschnitt](../?via=tutor#mitschnitt)
 
 ### Aufgabe probegespraech
 
@@ -184,6 +184,6 @@ freitags für fünf Personen und hat im Hofladen Gemüse verkauft. Deine eigenen
   - P2 (Inhalt) Jede Antwort hatte ein Beispiel. Quelle: [/gespraech/antworten/#regel](../../../gespraech/antworten/#regel)
   - P3 (Inhalt) Meine Schwäche war echt, und ich habe gesagt, was ich tue. Quelle: [/gespraech/antworten/#regel](../../../gespraech/antworten/#regel)
   - P4 (Inhalt) Ich habe mindestens eine eigene Frage gestellt. Quelle: [/gespraech/vorbereiten/#regel](../../../gespraech/vorbereiten/#regel)
-- Musterantwort: **Frau Mondschein:** Warum möchtest du zu uns? **Sam:** Ich koche jeden Freitag für fünf Personen und möchte sehen, wie man in einer Backstube für viele plant. **Frau Mondschein:** Und eine Schwäche? **Sam:** Ich werde hektisch, wenn alles gleichzeitig kommt. Darum schreibe ich mir vorher eine Reihenfolge auf. **Frau Mondschein:** Hast du Fragen? **Sam:** Ja. Wann beginnt morgens die Arbeit?
+- Musterantwort: **Sam:** Guten Tag, Frau Mondschein. Ich bin Sam Winter. **Frau Mondschein:** Warum möchtest du zu uns? **Sam:** Ich koche jeden Freitag für fünf Personen und möchte sehen, wie man in einer Backstube für viele plant. **Frau Mondschein:** Und eine Schwäche? **Sam:** Ich werde hektisch, wenn alles gleichzeitig kommt. Darum schreibe ich mir vorher eine Reihenfolge auf. **Frau Mondschein:** Hast du Fragen? **Sam:** Ja. Wann beginnt morgens die Arbeit?
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#probegespraech](../?via=tutor#probegespraech)

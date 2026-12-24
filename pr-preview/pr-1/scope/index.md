@@ -22,7 +22,7 @@ In jeder Rubrik eines tabellarischen Lebenslaufs steht das Neueste zuerst. Zeitr
 zum Beispiel Monat/Jahr. Längere Lücken (über zwei Monate) erklärt man kurz. Ort, Datum und Unterschrift am Ende
 sind nicht unbedingt notwendig, aber eine sichere Wahl.
 
-### Prüfen und selbst schreiben
+### Lebenslauf prüfen und schreiben
 
 Du planst einen tabellarischen Lebenslauf mit dem Schreibfahrplan, prüfst Fassungen mit zwei Fragen (Nützt jede
 Angabe? Stimmen Form, Lücken und Reihenfolge der Zeiträume?) und schreibst einen Lebenslauf für eine ausgedachte Person.
@@ -47,7 +47,7 @@ Im Hauptteil eines Bewerbungsschreibens steht zu jeder Stärke ein Beleg: etwas,
 nachfragen kann. Die Einleitung sagt, worum es geht und woher du die Stelle kennst. Der Schluss bittet um ein
 Gespräch.
 
-### Prüfen und selbst schreiben
+### Anschreiben prüfen und schreiben
 
 Du planst ein Bewerbungsschreiben mit dem Schreibfahrplan, prüfst Entwürfe mit zwei neuen Fragen (Belege? Form?) und
 schreibst ein eigenes Anschreiben für eine ausgedachte Person.
@@ -108,7 +108,7 @@ Ergebnisprotokoll hält Beschlüsse und Ergebnisse fest, ein Verlaufsprotokoll a
 Ins Ergebnisprotokoll kommen Ergebnisse, Beschlüsse und verteilte Aufgaben, keine Nebensachen und keine Wertungen.
 Aussagen werden sachlich wiedergegeben, oft in indirekter Rede, ohne wörtliche Rede.
 
-### Prüfen und selbst schreiben
+### Protokoll prüfen und schreiben
 
 Du planst ein Ergebnisprotokoll mit dem Schreibfahrplan, prüfst Fassungen mit drei Fragen (Kopf, Sachlichkeit,
 Wiedergabe) und schreibst aus einer Mitschrift ein eigenes.

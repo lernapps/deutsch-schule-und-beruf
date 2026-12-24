@@ -55,7 +55,7 @@ So bleibt die Zeitleiste lesbar.:
 - Regel | Beispiel
 - Das Neueste steht oben. | 07/2026 vor 04/2026
 - Alle Zeiträume haben dieselbe Form. | 08/2018 – 07/2022, nicht einmal „Sommer 2022“
-- Eine Lücke über zwei Monate erklärst du kurz. | 02/2025 – 06/2025 Kur und Erholung
+- Eine Lücke über zwei Monate erklärst du kurz. | 08/2025 – 01/2026 Aushilfe in einem Café
 
 **Merke: Ort, Datum, Unterschrift**
 
@@ -71,8 +71,6 @@ Viele Betriebe kennen es so. Wenn du unsicher bist, setz es darunter.
 - Aufgabe `luecke` (unten)
 
 - Aufgabe `zeitleiste-reparieren` (unten)
-
-- Aufgabe `unterschrift` (unten)
 
 ### Aufgabe welche-oben
 
@@ -179,15 +177,15 @@ Viele Betriebe kennen es so. Wenn du unsicher bist, setz es darunter.
 
 ### Aufgabe luecke
 
-- Aufgabe: Sam (ausgedacht) war von 01/2026 bis 06/2026 krank und hat in dieser Zeit keine Schule besucht. Was ist gut?
+- Aufgabe: Kim (ausgedacht) hat die Schule im 07/2025 beendet und erst im 02/2026 eine Ausbildung begonnen. Dazwischen hat Kim in einem Café ausgeholfen. Was gehört in den Lebenslauf?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Kurz und sachlich eintragen: 01/2026 – 06/2026 Genesung nach Krankheit – Die Zeit ist erklärt, mehr muss man nicht verraten.
-  - ✗ Die Zeiten davor und danach so umschreiben, dass es aussieht, als ob gar nichts fehlt – Erfundene Daten fallen auf und sind unehrlich.
-  - ✗ Die Lücke lassen, weil niemand nach Daten schaut – Frau Mondschein sieht die Lücke und fragt sich, was war.
-  - ✗ Die ganze Krankengeschichte mit Arztterminen aufschreiben – Das ist privat und gehört nicht in den Lebenslauf.
-- Lösung: Kurz und sachlich eintragen: 01/2026 – 06/2026 Genesung nach Krankheit
-- Erklärung: Eine Lücke erklärt man kurz und ehrlich, ohne private Einzelheiten.
+  - ✓ Eine Zeile: 08/2025 – 01/2026 Aushilfe in einem Café – Die Zeit ist kurz und ehrlich erklärt.
+  - ✗ Das Ende der Schule auf 01/2026 verschieben, damit es passt – Erfundene Daten fallen auf und sind unehrlich.
+  - ✗ Nichts, denn eine Aushilfe ist kein richtiger Beruf – Dann bleibt ein halbes Jahr offen, obwohl Kim etwas getan hat.
+  - ✗ Nur einen Satz darunter: „Danach habe ich eine Weile gejobbt.“ – Ohne Zeitraum und außerhalb der Tabelle erklärt der Satz die Lücke nicht.
+- Lösung: Eine Zeile: 08/2025 – 01/2026 Aushilfe in einem Café
+- Erklärung: Eine Lücke über zwei Monate füllst du mit dem, was du in der Zeit getan hast.
 - Link: [../?via=tutor#luecke](../?via=tutor#luecke)
 
 ### Aufgabe zeitleiste-reparieren
@@ -197,16 +195,3 @@ Viele Betriebe kennen es so. Wenn du unsicher bist, setz es darunter.
 - Lösung: Der Ferienjob von 2026 steht unter dem Praktikum von 2025. – Die beiden Einträge tauschen.; Einmal steht 09/2025, darunter „im Frühling“. – Auch dort Monat und Jahr schreiben.; Zwischen zwei Schulzeiten fehlen fünf Monate. – Die Zeit kurz und ehrlich eintragen.; Unter dem letzten Eintrag steht gar nichts mehr. – Ort, Datum und Unterschrift ergänzen.
 - Erklärung: Prüfe Reihenfolge, Form, Lücken und das Ende des Blattes nacheinander.
 - Link: [../?via=tutor#zeitleiste-reparieren](../?via=tutor#zeitleiste-reparieren)
-
-### Aufgabe unterschrift
-
-- Aufgabe: Ein Freund sagt: „Ohne Unterschrift ist der Lebenslauf ungültig.“ Was stimmt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie ist nicht unbedingt notwendig, aber eine sichere Wahl. – So rät es auch die Bundesagentur für Arbeit.
-  - ✗ Er hat recht, ohne Unterschrift wird er nicht gelesen. – Eine Pflicht gibt es nicht.
-  - ✗ Eine Unterschrift ist verboten, weil sie zu privat ist. – Verboten ist sie nicht.
-  - ✗ Nur der Name des Betriebs gehört ganz unten hin. – Unten stehen, wenn überhaupt, Ort, Datum und die eigene Unterschrift.
-- Lösung: Sie ist nicht unbedingt notwendig, aber eine sichere Wahl.
-- Erklärung: Ort, Datum und Unterschrift sind üblich, aber keine Pflicht.
-- Link: [../?via=tutor#unterschrift](../?via=tutor#unterschrift)

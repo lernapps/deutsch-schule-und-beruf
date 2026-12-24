@@ -45,7 +45,8 @@ Was oben ins Protokoll gehört und wie sich Ergebnis- und Verlaufsprotokoll unte
 
 ### Tom war krank
 
-Die Klasse wertet das Praktikum aus. Tom war krank. Juna führt das Protokoll (ausgedacht).
+Die Klasse wertet mit Herrn Kaya das Praktikum aus und plant einen Vortragsabend, an dem auch Juna erzählt.
+Tom war krank. Juna führt das Protokoll (ausgedacht).
 
 - Aufgabe `was-braucht-tom` (unten)
 
@@ -59,15 +60,17 @@ Zwei Formen des Protokolls.:
 - Verlaufsprotokoll | auch Vorschläge, Gründe und den Ablauf
 
 Beide beginnen mit demselben **Kopf**. Am häufigsten steht ein Protokoll im **Präsens**; manchmal ist auch die
-Vergangenheit üblich. Halte dich an eine Zeit.
+Vergangenheit üblich. Halte dich an eine Zeit. Am Ende unterschreibt, wer das Protokoll geführt hat, mit Datum.
 
 ### Kopf und Formen
 
 - Aufgabe `kopf-legen` (unten)
 
+- Aufgabe `kopf-nutzen` (unten)
+
 - Aufgabe `form-waehlen` (unten)
 
-- Aufgabe `anwesende` (unten)
+- Aufgabe `unklar` (unten)
 
 ### Aufgabe was-braucht-tom
 
@@ -150,26 +153,38 @@ Vergangenheit üblich. Halte dich an eine Zeit.
   - Nr. 55: Junas Protokollkopf: Leg jede Angabe an ihren Platz. Zwei Zettel gehören nicht in den Kopf. Anlass · Datum, Beginn und Ende · Ort · Anwesende · Protokollführung · Tagesordnung · gehört nicht in den Kopf - 1. Liste der Betriebe, 2. Vortragsabend - Juna Berg - Alle waren gut gelaunt - Draußen regnet es - Raum 12 - 05.05.2027, 8.00 bis 8.45 Uhr - Auswertung des Schülerpraktikums - Klasse 9b, Herr Kaya; es fehlt: Tom → Lösung: - **Anlass:** Auswertung des Schülerpraktikums - **Datum, Beginn und Ende:** 05.05.2027, 8.00 bis 8.45 Uhr - **Ort:** Raum 12 - **Anwesende:** Klasse 9b, Herr Kaya; es fehlt: Tom - **Protokollführung:** Juna Berg - **Tagesordnung:** 1. Liste der Betriebe, 2. Vortragsabend - **gehört nicht in den Kopf:** Alle waren gut gelaunt / Draußen regnet es
   - Nr. 56: Junas Protokollkopf: Leg jede Angabe an ihren Platz. Zwei Zettel gehören nicht in den Kopf. Anlass · Datum, Beginn und Ende · Ort · Anwesende · Protokollführung · Tagesordnung · gehört nicht in den Kopf - 1. Liste der Betriebe, 2. Vortragsabend - Juna Berg - Raum 12 - Auswertung des Schülerpraktikums - 05.05.2027, 8.00 bis 8.45 Uhr - Alle waren gut gelaunt - Draußen regnet es - Klasse 9b, Herr Kaya; es fehlt: Tom → Lösung: - **Anlass:** Auswertung des Schülerpraktikums - **Datum, Beginn und Ende:** 05.05.2027, 8.00 bis 8.45 Uhr - **Ort:** Raum 12 - **Anwesende:** Klasse 9b, Herr Kaya; es fehlt: Tom - **Protokollführung:** Juna Berg - **Tagesordnung:** 1. Liste der Betriebe, 2. Vortragsabend - **gehört nicht in den Kopf:** Alle waren gut gelaunt / Draußen regnet es
   - Nr. 57: Junas Protokollkopf: Leg jede Angabe an ihren Platz. Zwei Zettel gehören nicht in den Kopf. Anlass · Datum, Beginn und Ende · Ort · Anwesende · Protokollführung · Tagesordnung · gehört nicht in den Kopf - Raum 12 - Alle waren gut gelaunt - 05.05.2027, 8.00 bis 8.45 Uhr - 1. Liste der Betriebe, 2. Vortragsabend - Auswertung des Schülerpraktikums - Juna Berg - Draußen regnet es - Klasse 9b, Herr Kaya; es fehlt: Tom → Lösung: - **Anlass:** Auswertung des Schülerpraktikums - **Datum, Beginn und Ende:** 05.05.2027, 8.00 bis 8.45 Uhr - **Ort:** Raum 12 - **Anwesende:** Klasse 9b, Herr Kaya; es fehlt: Tom - **Protokollführung:** Juna Berg - **Tagesordnung:** 1. Liste der Betriebe, 2. Vortragsabend - **gehört nicht in den Kopf:** Alle waren gut gelaunt / Draußen regnet es
-  - Nr. 58: Junas Protokollkopf: Leg jede Angabe an ihren Platz. Zwei Zettel gehören nicht in den Kopf. Anlass · Datum, Beginn und Ende · Ort · Anwesende · Protokollführung · Tagesordnung · gehört nicht in den Kopf - Klasse 9b, Herr Kaya; es fehlt: Tom - Alle waren gut gelaunt - 1. Liste der Betriebe, 2. Vortragsabend - Raum 12 - Draußen regnet es - Juna Berg - 05.05.2027, 8.00 bis 8.45 Uhr - Auswertung des Schülerpraktikums → Lösung: - **Anlass:** Auswertung des Schülerpraktikums - **Datum, Beginn und Ende:** 05.05.2027, 8.00 bis 8.45 Uhr - **Ort:** Raum 12 - **Anwesende:** Klasse 9b, Herr Kaya; es fehlt: Tom - **Protokollführung:** Juna Berg - **Tagesordnung:** 1. Liste der Betriebe, 2. Vortragsabend - **gehört nicht in den Kopf:** Alle waren gut gelaunt / Draußen regnet es
-- Hier stehen die Nummern 1 bis 58 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 57 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe kopf-nutzen
+
+- Aufgabe: Tom liest den Kopf. Was erfährt er aus welchem Teil?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Datum – ob eine Frist schon vorbei ist; Anwesende und Fehlende – wer noch informiert werden muss; Protokollführung – bei wem er nachfragen kann; Tagesordnung – welche Themen in welcher Folge dran waren
+- Erklärung: Jeder Teil des Kopfes beantwortet eine Frage der Person, die gefehlt hat.
+- Link: [../?via=tutor#kopf-nutzen](../?via=tutor#kopf-nutzen)
 
 ### Aufgabe form-waehlen
 
-- Aufgabe: Welche Form passt?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Die Klasse will nur wissen, was beschlossen ist. – Ergebnisprotokoll; Man will nachlesen, warum die Aula gewählt wurde. – Verlaufsprotokoll
-- Erklärung: Das Ziel entscheidet über die Form.
-- Link: [../?via=tutor#form-waehlen](../?via=tutor#form-waehlen)
-
-### Aufgabe anwesende
-
-- Aufgabe: Warum notiert Juna, wer fehlt?
+- Aufgabe: Protokoll A: „Die Klasse beschließt: Der Vortragsabend findet in der Aula statt.“ Protokoll B: „Sam schlägt die Pausenhalle vor. Leo wendet ein, sie sei zu klein. Die Klasse beschließt die Aula.“ Welche Frage kann nur B beantworten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Damit klar ist, wen man noch informieren muss. – Tom braucht die Ergebnisse noch.
-  - ✗ Damit die Lehrkraft die Noten dazu aufschreiben kann. – Das Protokoll ist keine Notenliste.
-  - ✗ Damit das Protokoll länger und wichtiger aussieht. – Länge ist kein Ziel.
-  - ✗ Damit die Fehlenden später kritisiert werden können. – Es geht um Information, nicht um Vorwürfe.
-- Lösung: Damit klar ist, wen man noch informieren muss.
-- Erklärung: Ein Protokoll soll auch den Fehlenden helfen.
-- Link: [../?via=tutor#anwesende](../?via=tutor#anwesende)
+  - ✗ Wo findet der Vortragsabend statt? – Das steht in beiden.
+  - ✗ Wer hat den Vortragsabend beschlossen? – Auch A sagt, dass die Klasse beschließt.
+  - ✓ Warum wurde es nicht die Pausenhalle? – Nur das Verlaufsprotokoll nennt Vorschlag und Einwand.
+  - ✗ Was kostet die Miete der Aula? – Das steht in keinem der beiden.
+- Lösung: Warum wurde es nicht die Pausenhalle?
+- Erklärung: Das Ergebnisprotokoll hält fest, was gilt, das Verlaufsprotokoll auch, wie es dazu kam.
+- Link: [../?via=tutor#form-waehlen](../?via=tutor#form-waehlen)
+
+### Aufgabe unklar
+
+- Aufgabe: Junas Mitschrift zum Ausflug: „26.9.?? / Leo: super / nächstes Mal“. Welcher Satz gehört ins Ergebnisprotokoll?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Der Ausflug findet am 26.09. statt. – Die Fragezeichen zeigen, dass nichts beschlossen ist.
+  - ✗ Leo findet den Ausflug am 26.09. super. – Eine Meinung ist kein Ergebnis.
+  - ✗ Zum Ausflug wurde nichts gesagt. – Es wurde gesprochen, nur noch nicht entschieden.
+  - ✓ Über den Termin, etwa den 26.09., wird nächstes Mal entschieden. – Der Satz gibt den Stand wieder, ohne mehr zu behaupten.
+- Lösung: Über den Termin, etwa den 26.09., wird nächstes Mal entschieden.
+- Erklärung: Ein Protokoll macht aus Unsicherem keinen Beschluss. Im Zweifel fragst du nach.
+- Link: [../?via=tutor#unklar](../?via=tutor#unklar)

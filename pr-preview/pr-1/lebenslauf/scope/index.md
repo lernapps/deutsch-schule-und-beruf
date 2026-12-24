@@ -17,7 +17,7 @@ In jeder Rubrik eines tabellarischen Lebenslaufs steht das Neueste zuerst. Zeitr
 zum Beispiel Monat/Jahr. Längere Lücken (über zwei Monate) erklärt man kurz. Ort, Datum und Unterschrift am Ende
 sind nicht unbedingt notwendig, aber eine sichere Wahl.
 
-## Prüfen und selbst schreiben
+## Lebenslauf prüfen und schreiben
 
 Du planst einen tabellarischen Lebenslauf mit dem Schreibfahrplan, prüfst Fassungen mit zwei Fragen (Nützt jede
 Angabe? Stimmen Form, Lücken und Reihenfolge der Zeiträume?) und schreibst einen Lebenslauf für eine ausgedachte Person.

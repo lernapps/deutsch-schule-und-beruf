@@ -44,7 +44,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier“
 - „Die Rubriken des Lebenslaufs“ · Aufgaben A1, A2
 - „Reihenfolge und Datum“ · Aufgaben A3, A4
-- „Prüfen und selbst schreiben“ · Aufgaben A5, A6
+- „Lebenslauf prüfen und schreiben“ · Aufgaben A5, A6
 
 ### Kapitel „Das Bewerbungsschreiben“
 
@@ -52,7 +52,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier“
 - „Teile und Form“
 - „Belege statt Behauptungen“
-- „Prüfen und selbst schreiben“
+- „Anschreiben prüfen und schreiben“
 
 ### Kapitel „Das Vorstellungsgespräch“
 
@@ -75,7 +75,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier“
 - „Kopf und Formen“
 - „Auswählen und wiedergeben“
-- „Prüfen und selbst schreiben“
+- „Protokoll prüfen und schreiben“
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
@@ -83,5 +83,5 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A2: Aufgabe mail-adresse der Seite „Die Rubriken des Lebenslaufs“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe eintraege-ordnen der Seite „Reihenfolge und Datum“
 - A4: Aufgabe zeitleiste-reparieren der Seite „Reihenfolge und Datum“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe lebenslauf-pruefen der Seite „Prüfen und selbst schreiben“
-- A6: Aufgabe lebenslauf-pruefen der Seite „Prüfen und selbst schreiben“
+- A5: Aufgabe lebenslauf-pruefen der Seite „Lebenslauf prüfen und schreiben“
+- A6: Aufgabe lebenslauf-pruefen der Seite „Lebenslauf prüfen und schreiben“

@@ -14,7 +14,7 @@ Ergebnisprotokoll hält Beschlüsse und Ergebnisse fest, ein Verlaufsprotokoll a
 Ins Ergebnisprotokoll kommen Ergebnisse, Beschlüsse und verteilte Aufgaben, keine Nebensachen und keine Wertungen.
 Aussagen werden sachlich wiedergegeben, oft in indirekter Rede, ohne wörtliche Rede.
 
-## Prüfen und selbst schreiben
+## Protokoll prüfen und schreiben
 
 Du planst ein Ergebnisprotokoll mit dem Schreibfahrplan, prüfst Fassungen mit drei Fragen (Kopf, Sachlichkeit,
 Wiedergabe) und schreibst aus einer Mitschrift ein eigenes.

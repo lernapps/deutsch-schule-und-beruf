@@ -18,7 +18,7 @@ Im Hauptteil eines Bewerbungsschreibens steht zu jeder Stärke ein Beleg: etwas,
 nachfragen kann. Die Einleitung sagt, worum es geht und woher du die Stelle kennst. Der Schluss bittet um ein
 Gespräch.
 
-## Prüfen und selbst schreiben
+## Anschreiben prüfen und schreiben
 
 Du planst ein Bewerbungsschreiben mit dem Schreibfahrplan, prüfst Entwürfe mit zwei neuen Fragen (Belege? Form?) und
 schreibst ein eigenes Anschreiben für eine ausgedachte Person.

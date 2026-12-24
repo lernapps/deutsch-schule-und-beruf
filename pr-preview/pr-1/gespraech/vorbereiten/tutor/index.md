@@ -59,9 +59,14 @@ Junas Plan bis Dienstag.:
 - Sprechen | Antworten laut in ganzen Sätzen formulieren
 - Probe | Mit jemandem üben und ändern, was stockt
 
+Am Tag selbst: Plane den Weg so, dass du **pünktlich** bist, und zieh saubere, ordentliche Kleidung an, die zum
+Betrieb passt.
+
+Im Gespräch ist mit der Station „Schreiben“ das Sprechen gemeint.
+
 **Merke: Gespräch per Video**
 
-Prüfe vorher Ton und Bild, such einen ruhigen Ort und schau beim Antworten in die Kamera.
+Manche Betriebe laden per Video ein. Prüfe dann vorher Ton und Bild, such einen ruhigen Ort und schau beim Antworten in die Kamera.
 
 ### Plane und prüfe
 
@@ -129,8 +134,7 @@ Prüfe vorher Ton und Bild, such einen ruhigen Ort und schau beim Antworten in d
   - Nr. 33: An welche Station gehört jede Karte? Anlass: Juna ist zum Gespräch eingeladen (ausgedacht). Gegenüber: Frau Mondschein, Bäckerei Mondschein Form: Vorstellungsgespräch 1. Ziel und Adressat: Betrieb und Stelle 2. Plan: Beispiele und Fragen 3. Schreiben: Sprechen 4. Überarbeiten: Probe - „Ich spreche deutlich und lasse kurze Pausen.“ - „Ich ändere nach der Rückmeldung eine Antwort, die stockt.“ - „Ich überlege, was Frau Mondschein über mich wissen will.“ - „Ich spiele das Gespräch mit jemandem durch.“ - „Ich schreibe zwei Fragen an den Betrieb auf.“ → Lösung: - „Ich spreche deutlich und lasse kurze Pausen.“ → 3 Schreiben - „Ich ändere nach der Rückmeldung eine Antwort, die stockt.“ → 4 Überarbeiten - „Ich überlege, was Frau Mondschein über mich wissen will.“ → 1 Ziel und Adressat - „Ich spiele das Gespräch mit jemandem durch.“ → 4 Überarbeiten - „Ich schreibe zwei Fragen an den Betrieb auf.“ → 2 Plan
   - Nr. 34: An welche Station gehört jede Karte? Anlass: Juna ist zum Gespräch eingeladen (ausgedacht). Gegenüber: Frau Mondschein, Bäckerei Mondschein Form: Vorstellungsgespräch 1. Ziel und Adressat: Betrieb und Stelle 2. Plan: Beispiele und Fragen 3. Schreiben: Sprechen 4. Überarbeiten: Probe - „Ich sage meine Antworten laut in ganzen Sätzen.“ - „Ich überlege, was Frau Mondschein über mich wissen will.“ - „Ich schreibe zwei Fragen an den Betrieb auf.“ - „Ich spreche deutlich und lasse kurze Pausen.“ - „Ich spiele das Gespräch mit jemandem durch.“ → Lösung: - „Ich sage meine Antworten laut in ganzen Sätzen.“ → 3 Schreiben - „Ich überlege, was Frau Mondschein über mich wissen will.“ → 1 Ziel und Adressat - „Ich schreibe zwei Fragen an den Betrieb auf.“ → 2 Plan - „Ich spreche deutlich und lasse kurze Pausen.“ → 3 Schreiben - „Ich spiele das Gespräch mit jemandem durch.“ → 4 Überarbeiten
   - Nr. 35: An welche Station gehört jede Karte? Anlass: Juna ist zum Gespräch eingeladen (ausgedacht). Gegenüber: Frau Mondschein, Bäckerei Mondschein Form: Vorstellungsgespräch 1. Ziel und Adressat: Betrieb und Stelle 2. Plan: Beispiele und Fragen 3. Schreiben: Sprechen 4. Überarbeiten: Probe - „Ich überlege, was Frau Mondschein über mich wissen will.“ - „Ich informiere mich, was die Bäckerei herstellt.“ - „Ich sage meine Antworten laut in ganzen Sätzen.“ - „Ich ändere nach der Rückmeldung eine Antwort, die stockt.“ - „Ich schreibe zwei Fragen an den Betrieb auf.“ → Lösung: - „Ich überlege, was Frau Mondschein über mich wissen will.“ → 1 Ziel und Adressat - „Ich informiere mich, was die Bäckerei herstellt.“ → 1 Ziel und Adressat - „Ich sage meine Antworten laut in ganzen Sätzen.“ → 3 Schreiben - „Ich ändere nach der Rückmeldung eine Antwort, die stockt.“ → 4 Überarbeiten - „Ich schreibe zwei Fragen an den Betrieb auf.“ → 2 Plan
-  - Nr. 36: An welche Station gehört jede Karte? Anlass: Juna ist zum Gespräch eingeladen (ausgedacht). Gegenüber: Frau Mondschein, Bäckerei Mondschein Form: Vorstellungsgespräch 1. Ziel und Adressat: Betrieb und Stelle 2. Plan: Beispiele und Fragen 3. Schreiben: Sprechen 4. Überarbeiten: Probe - „Ich schreibe zwei Fragen an den Betrieb auf.“ - „Ich spiele das Gespräch mit jemandem durch.“ - „Ich ändere nach der Rückmeldung eine Antwort, die stockt.“ - „Ich informiere mich, was die Bäckerei herstellt.“ - „Ich spreche deutlich und lasse kurze Pausen.“ → Lösung: - „Ich schreibe zwei Fragen an den Betrieb auf.“ → 2 Plan - „Ich spiele das Gespräch mit jemandem durch.“ → 4 Überarbeiten - „Ich ändere nach der Rückmeldung eine Antwort, die stockt.“ → 4 Überarbeiten - „Ich informiere mich, was die Bäckerei herstellt.“ → 1 Ziel und Adressat - „Ich spreche deutlich und lasse kurze Pausen.“ → 3 Schreiben
-- Hier stehen die Nummern 1 bis 36 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 35 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ablauf-ordnen
 
@@ -176,7 +180,8 @@ Prüfe vorher Ton und Bild, such einen ruhigen Ort und schau beim Antworten in d
   - Nr. 33: Junas Gespräch ist durcheinander. Ordne die Teile in die übliche Reihenfolge. - Juna stellt ihre eigenen Fragen - Begrüßung mit Namen und Handschlag - Frau Mondschein fragt nach Gründen und Stärken - Juna stellt sich kurz vor - Dank und Verabschiedung → Lösung: 1. Begrüßung mit Namen und Handschlag 2. Juna stellt sich kurz vor 3. Frau Mondschein fragt nach Gründen und Stärken 4. Juna stellt ihre eigenen Fragen 5. Dank und Verabschiedung
   - Nr. 34: Junas Gespräch ist durcheinander. Ordne die Teile in die übliche Reihenfolge. - Dank und Verabschiedung - Frau Mondschein fragt nach Gründen und Stärken - Juna stellt ihre eigenen Fragen - Juna stellt sich kurz vor - Begrüßung mit Namen und Handschlag → Lösung: 1. Begrüßung mit Namen und Handschlag 2. Juna stellt sich kurz vor 3. Frau Mondschein fragt nach Gründen und Stärken 4. Juna stellt ihre eigenen Fragen 5. Dank und Verabschiedung
   - Nr. 35: Junas Gespräch ist durcheinander. Ordne die Teile in die übliche Reihenfolge. - Juna stellt ihre eigenen Fragen - Dank und Verabschiedung - Begrüßung mit Namen und Handschlag - Juna stellt sich kurz vor - Frau Mondschein fragt nach Gründen und Stärken → Lösung: 1. Begrüßung mit Namen und Handschlag 2. Juna stellt sich kurz vor 3. Frau Mondschein fragt nach Gründen und Stärken 4. Juna stellt ihre eigenen Fragen 5. Dank und Verabschiedung
-- Hier stehen die Nummern 1 bis 35 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 36: Junas Gespräch ist durcheinander. Ordne die Teile in die übliche Reihenfolge. - Frau Mondschein fragt nach Gründen und Stärken - Juna stellt sich kurz vor - Begrüßung mit Namen und Handschlag - Dank und Verabschiedung - Juna stellt ihre eigenen Fragen → Lösung: 1. Begrüßung mit Namen und Handschlag 2. Juna stellt sich kurz vor 3. Frau Mondschein fragt nach Gründen und Stärken 4. Juna stellt ihre eigenen Fragen 5. Dank und Verabschiedung
+- Hier stehen die Nummern 1 bis 36 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe eigene-fragen
 
@@ -184,9 +189,9 @@ Prüfe vorher Ton und Bild, such einen ruhigen Ort und schau beim Antworten in d
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „Wobei darf ich in den zwei Wochen mithelfen?“ – Juna will wissen, was sie tun und lernen kann.
-  - ✗ „Wann ist endlich Feierabend?“ – Das klingt, als wolle sie schnell wieder gehen.
+  - ✗ „Wie oft darf ich früher gehen?“ – Das klingt, als wolle sie schnell wieder gehen.
   - ✓ „Wie setzen Sie den Sauerteig an?“ – Eine Frage zum Handwerk, die zum Betrieb passt.
-  - ✗ „Gibt es hier auch Freibrot für mich?“ – Es geht zuerst darum, was Juna selbst geben will.
+  - ✗ „Wie viel Geld bekomme ich für die zwei Wochen?“ – Ein Schülerpraktikum wird in der Regel nicht bezahlt.
 - Lösung: „Wobei darf ich in den zwei Wochen mithelfen?“; „Wie setzen Sie den Sauerteig an?“
 - Erklärung: Gute Fragen drehen sich um Arbeit, Aufgaben und den Betrieb.
 - Link: [../?via=tutor#eigene-fragen](../?via=tutor#eigene-fragen)

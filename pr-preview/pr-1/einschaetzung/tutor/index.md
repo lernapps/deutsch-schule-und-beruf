@@ -44,7 +44,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier“
 - „Die Rubriken des Lebenslaufs“ · Aufgaben A1, A2
 - „Reihenfolge und Datum“ · Aufgaben A3, A4
-- „Prüfen und selbst schreiben“ · Aufgaben A5, A6
+- „Lebenslauf prüfen und schreiben“ · Aufgaben A5, A6
 
 ### Kapitel „Das Bewerbungsschreiben“
 
@@ -52,7 +52,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier“
 - „Teile und Form“ · Aufgaben A7, A8
 - „Belege statt Behauptungen“ · Aufgaben A9, A10
-- „Prüfen und selbst schreiben“ · Aufgaben A11, A12
+- „Anschreiben prüfen und schreiben“ · Aufgaben A11, A12
 
 ### Kapitel „Das Vorstellungsgespräch“
 
@@ -75,7 +75,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier“
 - „Kopf und Formen“ · Aufgaben A23, A24
 - „Auswählen und wiedergeben“ · Aufgaben A25, A26
-- „Prüfen und selbst schreiben“ · Aufgaben A27, A28
+- „Protokoll prüfen und schreiben“ · Aufgaben A27, A28
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
@@ -83,27 +83,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A2: Aufgabe mail-adresse der Seite „Die Rubriken des Lebenslaufs“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe eintraege-ordnen der Seite „Reihenfolge und Datum“
 - A4: Aufgabe zeitleiste-reparieren der Seite „Reihenfolge und Datum“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe lebenslauf-pruefen der Seite „Prüfen und selbst schreiben“
-- A6: Aufgabe lebenslauf-pruefen der Seite „Prüfen und selbst schreiben“
+- A5: Aufgabe lebenslauf-pruefen der Seite „Lebenslauf prüfen und schreiben“
+- A6: Aufgabe lebenslauf-pruefen der Seite „Lebenslauf prüfen und schreiben“
 - A7: Aufgabe teile-ordnen der Seite „Teile und Form“
 - A8: Aufgabe zeichen der Seite „Teile und Form“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A9: Aufgabe belege-sortieren der Seite „Belege statt Behauptungen“
 - A10: Aufgabe absaetze-sortieren der Seite „Belege statt Behauptungen“
-- A11: Aufgabe anschreiben-pruefen der Seite „Prüfen und selbst schreiben“
-- A12: Aufgabe anschreiben-pruefen der Seite „Prüfen und selbst schreiben“
+- A11: Aufgabe anschreiben-pruefen der Seite „Anschreiben prüfen und schreiben“
+- A12: Aufgabe anschreiben-pruefen der Seite „Anschreiben prüfen und schreiben“
 - A13: Aufgabe ablauf-ordnen der Seite „Sich vorbereiten“
 - A14: Aufgabe eigene-fragen der Seite „Sich vorbereiten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A15: Aufgabe schwaechen-sortieren der Seite „Auf Fragen antworten“
 - A16: Aufgabe frage-antwort der Seite „Auf Fragen antworten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A17: Aufgabe register-sortieren der Seite „Ton treffen und proben“
-- A18: Aufgabe verhalten der Seite „Ton treffen und proben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A18: Aufgabe mitschnitt der Seite „Ton treffen und proben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A19: Aufgabe beste-folie der Seite „Folien prüfen“
 - A20: Aufgabe was-stoert der Seite „Folien prüfen“
 - A21: Aufgabe folie-teilen der Seite „Teilen und vortragen“
-- A22: Aufgabe folie-teilen der Seite „Teilen und vortragen“
+- A22: Aufgabe zu-voll der Seite „Teilen und vortragen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A23: Aufgabe kopf-legen der Seite „Kopf und Formen“
 - A24: Aufgabe form-waehlen der Seite „Kopf und Formen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A25: Aufgabe mitschrift-sortieren der Seite „Auswählen und wiedergeben“
 - A26: Aufgabe wertungsfrei der Seite „Auswählen und wiedergeben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A27: Aufgabe protokoll-pruefen der Seite „Prüfen und selbst schreiben“
-- A28: Aufgabe protokoll-pruefen der Seite „Prüfen und selbst schreiben“
+- A27: Aufgabe protokoll-pruefen der Seite „Protokoll prüfen und schreiben“
+- A28: Aufgabe protokoll-pruefen der Seite „Protokoll prüfen und schreiben“

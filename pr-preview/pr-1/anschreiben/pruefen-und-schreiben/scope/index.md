@@ -1,4 +1,4 @@
-# Prüfen und selbst schreiben
+# Anschreiben prüfen und schreiben
 
 Du planst ein Bewerbungsschreiben mit dem Schreibfahrplan, prüfst Entwürfe mit zwei neuen Fragen (Belege? Form?) und
 schreibst ein eigenes Anschreiben für eine ausgedachte Person.

@@ -44,7 +44,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier“
 - „Die Rubriken des Lebenslaufs“
 - „Reihenfolge und Datum“
-- „Prüfen und selbst schreiben“
+- „Lebenslauf prüfen und schreiben“
 
 ### Kapitel „Das Bewerbungsschreiben“
 
@@ -52,7 +52,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier“
 - „Teile und Form“
 - „Belege statt Behauptungen“
-- „Prüfen und selbst schreiben“
+- „Anschreiben prüfen und schreiben“
 
 ### Kapitel „Das Vorstellungsgespräch“
 
@@ -75,7 +75,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier“
 - „Kopf und Formen“ · Aufgaben A1, A2
 - „Auswählen und wiedergeben“ · Aufgaben A3, A4
-- „Prüfen und selbst schreiben“ · Aufgaben A5, A6
+- „Protokoll prüfen und schreiben“ · Aufgaben A5, A6
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
@@ -83,5 +83,5 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A2: Aufgabe form-waehlen der Seite „Kopf und Formen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe mitschrift-sortieren der Seite „Auswählen und wiedergeben“
 - A4: Aufgabe wertungsfrei der Seite „Auswählen und wiedergeben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe protokoll-pruefen der Seite „Prüfen und selbst schreiben“
-- A6: Aufgabe protokoll-pruefen der Seite „Prüfen und selbst schreiben“
+- A5: Aufgabe protokoll-pruefen der Seite „Protokoll prüfen und schreiben“
+- A6: Aufgabe protokoll-pruefen der Seite „Protokoll prüfen und schreiben“

@@ -88,7 +88,7 @@ noch macht er sich schlecht.
 
 ### Aufgabe schwaeche
 
-- Aufgabe: Juna wird nach ihrer Schwäche gefragt. Welche Antwort ist ehrlich, ohne sie zu schönen oder sich abzuwerten?
+- Aufgabe: Juna wird nach ihrer Schwäche gefragt. Welche Antwort ist ehrlich, ohne sie zu beschönigen oder sich abzuwerten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Eigentlich habe ich keine Schwächen, da fällt mir nichts ein.“ – Niemand glaubt das, und es wirkt, als denke Juna nicht nach.

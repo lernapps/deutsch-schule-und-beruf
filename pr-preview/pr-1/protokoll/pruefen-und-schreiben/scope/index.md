@@ -1,4 +1,4 @@
-# Prüfen und selbst schreiben
+# Protokoll prüfen und schreiben
 
 Du planst ein Ergebnisprotokoll mit dem Schreibfahrplan, prüfst Fassungen mit drei Fragen (Kopf, Sachlichkeit,
 Wiedergabe) und schreibst aus einer Mitschrift ein eigenes.

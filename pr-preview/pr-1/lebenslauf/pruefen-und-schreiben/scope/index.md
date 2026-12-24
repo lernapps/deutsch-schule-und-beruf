@@ -1,4 +1,4 @@
-# Prüfen und selbst schreiben
+# Lebenslauf prüfen und schreiben
 
 Du planst einen tabellarischen Lebenslauf mit dem Schreibfahrplan, prüfst Fassungen mit zwei Fragen (Nützt jede
 Angabe? Stimmen Form, Lücken und Reihenfolge der Zeiträume?) und schreibst einen Lebenslauf für eine ausgedachte Person.

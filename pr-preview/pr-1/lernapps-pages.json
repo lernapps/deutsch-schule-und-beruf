@@ -24,7 +24,7 @@
     },
     {
       "path": "lebenslauf/pruefen-und-schreiben/",
-      "title": "Prüfen und selbst schreiben",
+      "title": "Lebenslauf prüfen und schreiben",
       "competencies": [
         "lebenslauf"
       ]
@@ -50,7 +50,7 @@
     },
     {
       "path": "anschreiben/pruefen-und-schreiben/",
-      "title": "Prüfen und selbst schreiben",
+      "title": "Anschreiben prüfen und schreiben",
       "competencies": [
         "bewerbungsschreiben"
       ]
@@ -121,7 +121,7 @@
     },
     {
       "path": "protokoll/pruefen-und-schreiben/",
-      "title": "Prüfen und selbst schreiben",
+      "title": "Protokoll prüfen und schreiben",
       "competencies": [
         "protokoll"
       ]
