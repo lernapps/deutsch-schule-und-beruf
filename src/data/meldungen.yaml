@@ -1,0 +1,50 @@
+# Texte der kopierten Komponenten Checkliste und ChecklisteAnzeige (aus E20, angepasst auf Zeilen).
+- { id: chk.liste, text: Checkliste für deine Bewerbung }
+- { id: chk.neu, text: neu }
+- { id: chk.hinweis, text: Woran erkenne ich das? }
+- {
+    id: chk.auftrag,
+    text: "Prüfe den Text mit der Checkliste. Urteile bei jeder Frage und zeige bei „nicht erfüllt“ die Zeile.",
+  }
+- { id: chk.plan, text: "Das liegt dazu vor:" }
+- { id: chk.erfuellt, text: erfüllt }
+- { id: chk.nicht-erfuellt, text: nicht erfüllt }
+- { id: chk.stelle.zeigen, text: "Wähle die Zeile:" }
+- { id: chk.stellen.zeigen, text: "Wähle alle Zeilen, die nicht passen:" }
+- { id: chk.fehlt, text: "Du hast richtig gewählt, aber noch nicht alles: Eine weitere Zeile passt nicht." }
+- {
+    id: chk.stelle.falsch,
+    text: "Zeile {satz} ist bei Frage {nr} in Ordnung. Wähle sie wieder ab und lies die anderen Zeilen noch einmal.",
+  }
+- { id: chk.stelle.text, text: "Gewählt: Zeile {satz}" }
+- { id: chk.saetze, text: Der Text }
+- { id: chk.satz, text: "Zeile {satz}" }
+- {
+    id: chk.unanswered,
+    text: "Entscheide bei jeder Frage: erfüllt oder nicht erfüllt? Wähle bei „nicht erfüllt“ die Zeile.",
+  }
+- {
+    id: chk.uebersehen,
+    text: "Bei Frage {nr} stimmt in einer Zeile etwas nicht. Lies jede Zeile noch einmal mit dieser Frage. Hinweis: {hinweis}",
+  }
+- {
+    id: chk.zuviel,
+    text: "Bei Frage {nr} stimmt alles. Lies die Zeilen noch einmal mit dieser Frage. Hinweis: {hinweis}",
+  }
+- {
+    id: chk.stelle,
+    text: "Frage {nr} ist richtig als „nicht erfüllt“ beurteilt, aber nicht in Zeile {satz}. Such den Mangel in einer anderen Zeile.",
+  }
+- {
+    id: chk.alle.auftrag,
+    text: "Prüfe jede Zeile mit jeder Frage. Es können zwei Zeilen einen Mangel haben, eine oder auch keine.",
+  }
+- { id: chk.alle.erfuellt, text: erfüllt }
+- { id: chk.alle.nicht-erfuellt, text: nicht erfüllt }
+- { id: chk.alle.unanswered, text: "Urteile bei jeder Frage. Wähle bei „nicht erfüllt“ alle Zeilen, die nicht passen." }
+- {
+    id: chk.alle.uebersehen,
+    text: "Bei Frage {nr} stimmt nicht jede Zeile. Lies Zeile für Zeile noch einmal mit dieser Frage.",
+  }
+- { id: chk.alle.zuviel, text: "Bei Frage {nr} passt jede Zeile. Lies die Frage noch einmal genau." }
+- { id: chk.template, text: "Prüfe den Text mit der Checkliste: {Text}" }

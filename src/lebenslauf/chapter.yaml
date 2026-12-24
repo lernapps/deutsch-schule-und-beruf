@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Der Lebenslauf
 summary: Was in welche Rubrik kommt, in welcher Reihenfolge es steht und wie du den Lebenslauf prüfst.
-pages: [das-brauchst-du, rubriken]
+pages: [das-brauchst-du, rubriken, reihenfolge, pruefen-und-schreiben]

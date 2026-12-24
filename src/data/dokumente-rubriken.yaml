@@ -85,7 +85,7 @@
         id: kanu,
         gruppe: freizeit,
         feld: interessen,
-        text: "seit 2021: Kanufahren im Verein",
+        text: "seit 09/2021: Kanufahren im Verein",
         hinweis: "Das macht Juna gern in ihrer Freizeit.",
       }
     - {
@@ -93,14 +93,14 @@
         gruppe: freizeit,
         feld: interessen,
         auch: [praxis],
-        text: "seit 2025: Trainerin der Kindergruppe im Kanu-Verein",
+        text: "seit 03/2025: Trainerin der Kindergruppe im Kanu-Verein",
         hinweis: "Juna macht das freiwillig für andere.",
       }
     - {
         id: klassensprecherin,
         gruppe: freizeit,
         feld: interessen,
-        text: "seit 2025: Klassensprecherin",
+        text: "seit 08/2025: Klassensprecherin",
         hinweis: "Juna übernimmt freiwillig eine Aufgabe für andere.",
       }
     - {

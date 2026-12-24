@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 6 }
+failedChecks: { checks-pass: 7 }
 ---
 
 # Plan: deutsch-schule-und-beruf, first version
@@ -198,9 +198,10 @@ Neues Kapitel: Ordner in `src/`, Daten in `src/data/`, Komponenten wiederverwend
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Kapitel 1 Lebenslauf: Wiederholung, reihenfolge, pruefen-und-schreiben
+      Creator: Orchestrator: Ja, der Rest folgt diesem Muster, nach zwei Korrekturen (Einstiegsfrage: Ferienjob; Interessen dürfen stehen, passende nach vorn).
+- [x] Kapitel 1 Lebenslauf: Wiederholung, reihenfolge, pruefen-und-schreiben
 - [ ] Kapitel 2 Anschreiben: vier Seiten
 - [ ] Kapitel 3 Vorstellungsgespräch: vier Seiten
 - [ ] Folienpruefer bauen und Kapitel 4 Folien: drei Seiten

@@ -18,14 +18,14 @@ blocks:
           Tabelle, in der links steht, wann etwas war, und rechts, was es war.
       - type: single-choice
         id: was-sucht-sie
-        text: Frau Mondschein sucht das letzte Praktikum. In welcher Fassung findet sie es am schnellsten, und warum?
+        text: Frau Mondschein will wissen, wann Juna zuletzt einen Ferienjob hatte. In welcher Fassung findet sie das am schnellsten, und warum?
         material:
           - type: table
             caption: "Fassung A: ein Absatz"
             header: ["Text"]
             rows:
               - [
-                  "Ich bin zuerst in die Grundschule gegangen und dann aufs Gymnasium. In den Ferien habe ich Zeitungen ausgetragen.",
+                  "Ich bin zuerst in die Grundschule gegangen und 2022 aufs Gymnasium gekommen. Im Juli 2026 habe ich in den Ferien Zeitungen ausgetragen.",
                 ]
           - type: table
             caption: "Fassung B: eine Tabelle"
@@ -68,9 +68,10 @@ blocks:
           - ["Interessen und Engagement", "Was machst du freiwillig?"]
       - type: text
         text: |
-          Prüfe jede Angabe mit zwei Fragen. **Beantwortet sie eine der fünf Fragen?** Und **hilft sie bei genau dieser
-          Stelle?** Erst wenn beides stimmt, kommt sie in die passende Rubrik. Für eine Bäckerei zählt, dass du gern
-          backst oder früh aufstehen kannst. Die Reihenfolge in einer Rubrik lernst du auf der nächsten Seite.
+          Prüfe jede Angabe mit zwei Fragen. **Beantwortet sie eine der fünf Fragen?** Und **sagt sie der Bäckerei etwas
+          über dich?** Interessen dürfen stehen, oft zwei oder drei. Was zur Stelle passt, etwa Backen oder frühes
+          Aufstehen, kommt nach vorn. Was nichts darüber sagt, wie du bei der Arbeit bist, lässt du weg. Die
+          Reihenfolge in einer Rubrik lernst du auf der nächsten Seite.
       - type: example
         title: Die zwei Prüffragen an drei Angaben
         blocks:
@@ -78,10 +79,10 @@ blocks:
             text: |
               Leo (ausgedacht) hat ein Praktikum in einer Gärtnerei gemacht. Beides stimmt: Praktika und Erfahrungen.
 
-              Leo schläft gern lange. Keine der Fragen passt: weglassen.
+              Leo schläft gern lange. Das sagt der Bäckerei nichts Gutes über ihn: weglassen.
 
-              Leo spielt am liebsten Strategiespiele. Das sagt, was er freiwillig macht, hilft in einer Bäckerei aber
-              nicht: weglassen.
+              Leo spielt gern Strategiespiele und backt jeden Sonntag. Beides darf unter Interessen stehen, das Backen
+              steht zuerst.
       - type: note
         title: Darauf achten viele nicht
         blocks:
@@ -119,9 +120,9 @@ blocks:
           - text: "Backt seit zwei Jahren jeden Sonntag mit der Oma Brot"
             correct: true
             info: Ein Interesse, das genau zur Stelle passt.
-          - text: "Sammelt Bilder von Sportwagen"
+          - text: "Hat sich gestern über den verspäteten Bus geärgert"
             correct: false
-            info: Freizeit, aber ohne Bezug zur Bäckerei.
+            info: Das ist ein Erlebnis von einem Tag. Es sagt nicht, was Leo kann oder gern tut.
           - text: "Seit 2025 Kassenwart im Sportverein"
             correct: true
             info: Zeigt Verantwortung und Umgang mit Geld. Das hilft an der Theke.

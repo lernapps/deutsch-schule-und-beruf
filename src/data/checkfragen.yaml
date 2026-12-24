@@ -1,0 +1,11 @@
+# Die wachsende Checkliste der Bewerbung (K-02). Je Kapitel kommen Fragen dazu.
+- id: stelle
+  nr: 1
+  kapitel: 1
+  text: Sagt jede Angabe etwas über die Person, das der Bäckerei nützt?
+  hinweis: "Frag bei jeder Zeile: Was erfährt Frau Mondschein hier über die Person und ihre Arbeit?"
+- id: ordnung
+  nr: 2
+  kapitel: 1
+  text: Sind die Zeiträume gleich geschrieben, ohne große Lücke und mit dem Neuesten oben?
+  hinweis: "Lies nur die Zeitangaben: gleiche Form? Passt das Ende zum nächsten Anfang? Steht in jeder Rubrik das Spätere oben?"

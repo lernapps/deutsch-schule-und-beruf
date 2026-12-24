@@ -1,0 +1,154 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Reihenfolge und Datum
+description: Das Neueste steht oben, alle Zeiträume sehen gleich aus, Lücken werden erklärt.
+competencies: [lebenslauf]
+scope: |
+  In jeder Rubrik eines tabellarischen Lebenslaufs steht das Neueste zuerst. Zeiträume haben überall dieselbe Form,
+  zum Beispiel Monat/Jahr. Längere Lücken (über zwei Monate) erklärt man kurz. Ort, Datum und Unterschrift am Ende
+  sind nicht unbedingt notwendig, aber eine sichere Wahl.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was liest man zuerst?
+    blocks:
+      - type: text
+        text: Frau Mondschein liest von oben nach unten. Sie will wissen, was Juna **jetzt** macht.
+      - type: single-choice
+        id: welche-oben
+        text: Welche Schulbildung hilft ihr am schnellsten?
+        material:
+          - type: table
+            caption: "Fassung A"
+            header: ["Wann", "Was"]
+            rows:
+              - ["08/2018 – 07/2022", "Grundschule am Stadtpark"]
+              - ["seit 08/2022", "Gymnasium Neustadt, Klasse 9b"]
+          - type: table
+            caption: "Fassung B"
+            header: ["Wann", "Was"]
+            rows:
+              - ["seit 08/2022", "Gymnasium Neustadt, Klasse 9b"]
+              - ["08/2018 – 07/2022", "Grundschule am Stadtpark"]
+        options:
+          - text: Fassung B, weil die heutige Schule gleich oben steht
+            correct: true
+            info: Die wichtigste Angabe ist die erste, die Frau Mondschein liest.
+          - text: Fassung A, weil man das Leben von Anfang an erzählt
+            correct: false
+            info: Ein Lebenslauf ist keine Geschichte. Die Leserin sucht zuerst den heutigen Stand.
+          - text: Fassung A, weil die kürzere Zeile oben stehen soll
+            correct: false
+            info: Die Länge der Zeile spielt keine Rolle.
+          - text: Beide gleich, weil darin dieselben Angaben stehen
+            correct: false
+            info: Die Angaben sind gleich, aber man findet sie nicht gleich schnell.
+        explanation: In jeder Rubrik steht das Neueste oben.
+  - type: section
+    id: regel
+    title: Drei Regeln für die Zeiträume
+    blocks:
+      - type: table
+        caption: So bleibt die Zeitleiste lesbar.
+        header: ["Regel", "Beispiel"]
+        rows:
+          - ["Das Neueste steht oben.", "07/2026 vor 04/2026"]
+          - ["Alle Zeiträume haben dieselbe Form.", "08/2018 – 07/2022, nicht einmal „Sommer 2022“"]
+          - ["Eine Lücke über zwei Monate erklärst du kurz.", "02/2025 – 06/2025 Kur und Erholung"]
+      - type: note
+        title: Ort, Datum, Unterschrift
+        blocks:
+          - type: text
+            text: |
+              Am Ende stehen oft **Ort, Datum und Unterschrift**. Das ist nicht unbedingt notwendig, schadet aber nicht:
+              Viele Betriebe kennen es so. Wenn du unsicher bist, setz es darunter.
+  - type: section
+    id: uebung
+    title: Ordne und prüfe
+    blocks:
+      - type: vue-component
+        id: eintraege-ordnen
+        component: Ordnen
+        props:
+          runden: { data: ordnen-lebenslauf }
+          texte:
+            frage: "Welche Reihenfolge ist richtig?"
+            hoch: nach oben
+            runter: nach unten
+            falsch: "„{karte}“ steht zu weit oben. {hinweis}"
+            unbeantwortet: Bring die Einträge in eine Reihenfolge.
+        examples:
+          accepted:
+            - { "seed": 1, "answer": ["gaertnerei", "eis", "feuer", "flohmarkt"] }
+          rejected:
+            - { "seed": 1, "answer": ["flohmarkt", "feuer", "eis", "gaertnerei"] }
+      - type: single-choice
+        id: datumsform
+        text: Welche Liste schreibt die Zeiträume überall gleich?
+        options:
+          - text: "07/2026 · 09.2025 · April 2025"
+            correct: false
+            info: Drei Formen in drei Zeilen. Das Auge muss jedes Mal neu lesen.
+          - text: "07/2026 · 09/2025 · 04/2025"
+            correct: true
+            info: Immer Monat, Schrägstrich, Jahr.
+          - text: "Sommer 2026 · 09/2025 · 04/2025"
+            correct: false
+            info: "„Sommer“ ist ungenau und passt nicht zu den anderen Zeilen."
+          - text: "2026 · 09/2025 · im Frühling"
+            correct: false
+            info: Einmal nur das Jahr, einmal Monat und Jahr, einmal eine Jahreszeit.
+        explanation: Wähl eine Form und bleib dabei.
+      - type: single-choice
+        id: luecke
+        text: |
+          Sam (ausgedacht) war von 01/2026 bis 06/2026 krank und hat in dieser Zeit keine Schule besucht. Was ist gut?
+        options:
+          - text: "Kurz und sachlich eintragen: 01/2026 – 06/2026 Genesung nach Krankheit"
+            correct: true
+            info: Die Zeit ist erklärt, mehr muss man nicht verraten.
+          - text: Die Zeiten davor und danach so ändern, dass nichts fehlt
+            correct: false
+            info: Erfundene Daten fallen auf und sind unehrlich.
+          - text: Die Lücke lassen, weil niemand nach Daten schaut
+            correct: false
+            info: Frau Mondschein sieht die Lücke und fragt sich, was war.
+          - text: Die ganze Krankengeschichte mit Arztterminen aufschreiben
+            correct: false
+            info: Das ist privat und gehört nicht in den Lebenslauf.
+        explanation: Eine Lücke erklärt man kurz und ehrlich, ohne private Einzelheiten.
+      - type: matching
+        id: zeitleiste-reparieren
+        text: |
+          Sam (ausgedacht) hat vier Probleme in der Zeitleiste. Was hilft jeweils?
+        pairs:
+          - {
+              left: "Der Ferienjob von 2026 steht unter dem Praktikum von 2025.",
+              right: "Die beiden Einträge tauschen.",
+            }
+          - { left: "Einmal steht 09/2025, darunter „im Frühling“.", right: "Auch dort Monat und Jahr schreiben." }
+          - { left: "Zwischen zwei Schulzeiten fehlen fünf Monate.", right: "Die Zeit kurz und ehrlich eintragen." }
+          - { left: "Unter dem letzten Eintrag steht gar nichts mehr.", right: "Ort, Datum und Unterschrift ergänzen." }
+        distractors:
+          - Die älteren Einträge ganz streichen.
+        explanation: Prüfe Reihenfolge, Form, Lücken und das Ende des Blattes nacheinander.
+      - type: single-choice
+        id: unterschrift
+        text: |
+          Ein Freund sagt: „Ohne Unterschrift ist der Lebenslauf ungültig.“ Was stimmt?
+        options:
+          - text: Sie ist nicht unbedingt notwendig, aber eine sichere Wahl.
+            correct: true
+            info: So rät es auch die Bundesagentur für Arbeit.
+          - text: Er hat recht, ohne Unterschrift wird er nicht gelesen.
+            correct: false
+            info: Eine Pflicht gibt es nicht.
+          - text: Eine Unterschrift ist verboten, weil sie zu privat ist.
+            correct: false
+            info: Verboten ist sie nicht.
+          - text: Nur der Name des Betriebs gehört ganz unten hin.
+            correct: false
+            info: Unten stehen, wenn überhaupt, Ort, Datum und die eigene Unterschrift.
+        explanation: Ort, Datum und Unterschrift sind üblich, aber keine Pflicht.
+        links:
+          - title: Lebenslauf (Bundesagentur für Arbeit)
+            url: "https://www.arbeitsagentur.de/bildung/bewerbung/lebenslauf"

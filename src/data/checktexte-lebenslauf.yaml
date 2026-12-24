@@ -1,0 +1,157 @@
+# Lebensläufe mit Mängelkatalog. Alle Personen, Betriebe, Schulen und Anschriften sind ausgedacht.
+- id: juna
+  auftrag: "Junas Lebenslauf für die Bäckerei Mondschein, Zeile für Zeile (ausgedacht)."
+  fragen: [stelle, ordnung]
+  saetze:
+    - "Persönliche Daten: Juna Berg, Ahornweg 5, 12345 Neustadt"
+    - "Persönliche Daten: E-Mail juna.berg@example.org, Telefon 01234 567890"
+    - "Schulbildung: seit 08/2022 Gymnasium Neustadt, Klasse 9b"
+    - "Schulbildung: 08/2018 – 07/2022 Grundschule am Stadtpark"
+    - "Praktika und Erfahrungen: 07/2026 Ferienjob, Zeitungen austragen"
+    - "Kenntnisse: Englisch gut, Textverarbeitung sicher"
+    - "Interessen und Engagement: seit 03/2025 Trainerin einer Kindergruppe im Kanu-Verein"
+  varianten:
+    - { satz: 6, text: "Kenntnisse: Englisch gut, Französisch Grundkenntnisse" }
+    - { satz: 7, text: "Interessen und Engagement: seit 09/2021 Kanufahren im Verein" }
+  maengel:
+    - {
+        frage: stelle,
+        satz: 1,
+        text: "Persönliche Daten: Juna Berg, Ahornweg 5, 12345 Neustadt, Vater Dachdecker",
+        grund: "Der Beruf des Vaters sagt nichts über Juna.",
+      }
+    - {
+        frage: stelle,
+        satz: 2,
+        text: "Persönliche Daten: E-Mail pizza-queen99@example.org, Telefon 01234 567890",
+        grund: "Die Adresse ist ein Spitzname und wirkt unsachlich.",
+      }
+    - {
+        frage: stelle,
+        satz: 7,
+        text: "Interessen und Engagement: lange schlafen, am liebsten bis mittags",
+        grund: "Das nützt der Bäckerei nicht.",
+      }
+    - {
+        frage: ordnung,
+        satz: 3,
+        text: "Schulbildung: seit dem Sommer vor vier Jahren Gymnasium Neustadt, Klasse 9b",
+        grund: "Der Zeitraum ist anders geschrieben als die anderen.",
+      }
+    - {
+        frage: ordnung,
+        satz: 4,
+        text: "Schulbildung: 08/2018 – 07/2020 Grundschule am Stadtpark",
+        grund: "Zwischen 07/2020 und 08/2022 fehlen zwei Jahre.",
+      }
+    - {
+        frage: ordnung,
+        satz: 5,
+        neu: true,
+        text: "Praktika und Erfahrungen: 03/2024 Aushilfe beim Schulfest",
+        grund: "Der ältere Eintrag steht über dem neueren.",
+      }
+- id: leo
+  auftrag: "Leos Lebenslauf für die Bäckerei Mondschein, Zeile für Zeile (ausgedacht)."
+  fragen: [stelle, ordnung]
+  saetze:
+    - "Persönliche Daten: Leo Sommer, Birkenring 8, 12345 Neustadt"
+    - "Persönliche Daten: E-Mail leo.sommer@example.org, Telefon 01234 222333"
+    - "Schulbildung: seit 08/2021 Realschule Neustadt, Klasse 10a"
+    - "Schulbildung: 08/2017 – 07/2021 Lindenschule"
+    - "Praktika und Erfahrungen: 05/2026 Schülerpraktikum in der Gärtnerei Grünblatt"
+    - "Kenntnisse: Englisch gut, Tabellenkalkulation Grundkenntnisse"
+    - "Interessen und Engagement: seit 09/2024 jeden Sonntag Brot backen"
+  varianten:
+    - { satz: 6, text: "Kenntnisse: Englisch gut, Textverarbeitung sicher" }
+    - { satz: 7, text: "Interessen und Engagement: seit 01/2025 Kassenwart im Sportverein" }
+  maengel:
+    - {
+        frage: stelle,
+        satz: 1,
+        text: "Persönliche Daten: Leo Sommer, Birkenring 8, 12345 Neustadt, Tante Zahnärztin",
+        grund: "Der Beruf der Tante sagt nichts über Leo.",
+      }
+    - {
+        frage: stelle,
+        satz: 2,
+        text: "Persönliche Daten: E-Mail zocker-king@example.org, Telefon 01234 222333",
+        grund: "Die Adresse ist ein Spitzname und wirkt unsachlich.",
+      }
+    - {
+        frage: stelle,
+        satz: 6,
+        text: "Kenntnisse: kennt alle Folgen der Serie Die Raumpiraten",
+        grund: "Das ist keine Fähigkeit für die Arbeit.",
+      }
+    - {
+        frage: ordnung,
+        satz: 3,
+        text: "Schulbildung: ab Klasse 5 bis heute Realschule Neustadt",
+        grund: "Der Zeitraum ist anders geschrieben als die anderen.",
+      }
+    - {
+        frage: ordnung,
+        satz: 4,
+        text: "Schulbildung: 08/2017 – 07/2019 Lindenschule",
+        grund: "Zwischen 07/2019 und 08/2021 fehlen zwei Jahre.",
+      }
+    - {
+        frage: ordnung,
+        satz: 5,
+        neu: true,
+        text: "Praktika und Erfahrungen: 04/2024 Zukunftstag bei der Feuerwehr",
+        grund: "Der ältere Eintrag steht über dem neueren.",
+      }
+- id: mina
+  auftrag: "Minas Lebenslauf für die Bäckerei Mondschein, Zeile für Zeile (ausgedacht)."
+  fragen: [stelle, ordnung]
+  saetze:
+    - "Persönliche Daten: Mina Roth, Am Mühlbach 2, 12345 Neustadt"
+    - "Persönliche Daten: E-Mail mina.roth@example.org, Telefon 01234 444555"
+    - "Schulbildung: seit 08/2022 Gesamtschule Neustadt, Klasse 9c"
+    - "Schulbildung: 08/2018 – 07/2022 Sonnenschule"
+    - "Praktika und Erfahrungen: 04/2026 Zukunftstag in der Konditorei Zuckerhut"
+    - "Kenntnisse: Türkisch sehr gut, Englisch gut"
+    - "Interessen und Engagement: seit 08/2025 Klassensprecherin"
+  varianten:
+    - { satz: 6, text: "Kenntnisse: Englisch gut, Textverarbeitung sicher" }
+    - { satz: 7, text: "Interessen und Engagement: seit 02/2024 Mitglied im Schulsanitätsdienst" }
+  maengel:
+    - {
+        frage: stelle,
+        satz: 1,
+        text: "Persönliche Daten: Mina Roth, Am Mühlbach 2, 12345 Neustadt, Mutter Busfahrerin",
+        grund: "Der Beruf der Mutter sagt nichts über Mina.",
+      }
+    - {
+        frage: stelle,
+        satz: 2,
+        text: "Persönliche Daten: E-Mail mini-maus@example.org, Telefon 01234 444555",
+        grund: "Die Adresse ist ein Kosename und wirkt unsachlich.",
+      }
+    - {
+        frage: stelle,
+        satz: 7,
+        text: "Interessen und Engagement: Lieblingsfarbe Türkis",
+        grund: "Das sagt nichts darüber, wie Mina arbeitet.",
+      }
+    - {
+        frage: ordnung,
+        satz: 3,
+        text: "Schulbildung: seit ungefähr vier Jahren Gesamtschule Neustadt, Klasse 9c",
+        grund: "Der Zeitraum ist anders geschrieben als die anderen.",
+      }
+    - {
+        frage: ordnung,
+        satz: 4,
+        text: "Schulbildung: 08/2018 – 07/2020 Sonnenschule",
+        grund: "Zwischen 07/2020 und 08/2022 fehlen zwei Jahre.",
+      }
+    - {
+        frage: ordnung,
+        satz: 5,
+        neu: true,
+        text: "Praktika und Erfahrungen: 03/2024 Aushilfe beim Flohmarkt der Schule",
+        grund: "Der ältere Eintrag steht über dem neueren.",
+      }

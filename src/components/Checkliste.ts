@@ -1,4 +1,5 @@
 // Kopie in lernapps/deutsch-schule-und-beruf (E27) aus lernapps/deutsch-sachlich-schreiben (E20, work, Commit b65d70c): src/components/Checkliste.ts.
+// Geändert für E27: Geprüft werden Zeilen (Lebenslauf, Brief, Protokoll); die festen Wörter heißen „Zeile“ statt „Satz“.
 // Kopie in lernapps/deutsch-sachlich-schreiben (E20) aus deutsch-schreiben-planen-beschreiben (work, Commit 006c1c7), src/components/Checkliste.ts.
 // Erweiterung dieser App (E20), Schalter `alle`: Eine Aufgabe hat 0, 1 oder 2 Mängel, auch zweimal zur selben Frage,
 // und bei „nicht erfüllt“ zeigt das Kind alle betroffenen Sätze. Ohne `alle` ist alles wie zuvor. Dazu: `varianten`
@@ -227,10 +228,10 @@ export const unanswered = (d: PropsCheckliste, _lang?: string) =>
 
 /** Mit `alle`: Urteil und Gründe in Sätzen. */
 function inWorten(task: Aufgabe, saetze: number[]): string {
-  if (saetze.length === 0) return "Jeder Satz passt.";
-  const kopf = `Satz ${saetze.join(" und ")} ${saetze.length === 1 ? "passt" : "passen"} nicht.`;
+  if (saetze.length === 0) return "Jede Zeile passt.";
+  const kopf = `${saetze.length === 1 ? "Zeile" : "Zeilen"} ${saetze.join(" und ")} ${saetze.length === 1 ? "passt" : "passen"} nicht.`;
   const gruende = task.maengel.filter((m) => saetze.includes(m.satz) && m.grund);
-  return [kopf, ...gruende.map((m) => `Satz ${m.satz}: ${m.grund}`)].join(" ");
+  return [kopf, ...gruende.map((m) => `Zeile ${m.satz}: ${m.grund}`)].join(" ");
 }
 
 export function describe(task: Aufgabe, d: PropsCheckliste, _lang?: string) {
@@ -238,9 +239,12 @@ export function describe(task: Aufgabe, d: PropsCheckliste, _lang?: string) {
     text(d, task.alle ? "chk.alle.auftrag" : "chk.auftrag"),
     task.auftrag,
     ...(task.plan ? [`${text(d, "chk.plan")} ${task.plan}`] : []),
-    ...task.saetze.map((s, i) => `Satz ${i + 1}: ${s}`),
+    ...task.saetze.map((s, i) => `Zeile ${i + 1}: ${s}`),
     ...task.fragen.map((f) => `Frage ${f.nr}: ${f.text}`),
-  ].join("\n");
+  ]
+    .join("\n")
+    // Sonst liest der Explainer eine ausgedachte E-Mail-Adresse als Link.
+    .replaceAll("@", " (at) ");
   const loesung = task.alle
     ? inWorten(
         task,
@@ -251,7 +255,7 @@ export function describe(task: Aufgabe, d: PropsCheckliste, _lang?: string) {
           const s = stellenVon(task, f.id)[0];
           return s === undefined
             ? `Frage ${f.nr}: erfüllt`
-            : `Frage ${f.nr}: nicht erfüllt, Satz ${stellenVon(task, f.id).join(" und ")}`;
+            : `Frage ${f.nr}: nicht erfüllt, Zeile ${stellenVon(task, f.id).join(" und ")}`;
         })
         .join("; ");
   return { task: aufgabe, solution: loesung };
@@ -266,25 +270,28 @@ export const show = (answer: Antwort, task: Aufgabe, _d?: PropsCheckliste, _lang
     : task.fragen
         .map((f) => {
           const u = answer[f.id];
-          return `Frage ${f.nr}: ${u?.urteil === "nicht-erfuellt" ? `nicht erfüllt, Satz ${gezeigt(u).join(" und ") || "?"}` : "erfüllt"}`;
+          return `Frage ${f.nr}: ${u?.urteil === "nicht-erfuellt" ? `nicht erfüllt, Zeile ${gezeigt(u).join(" und ") || "?"}` : "erfüllt"}`;
         })
         .join("; ");
 
 export const about = {
-  task: "Das Kind liest einen kurzen Text aus mehreren Sätzen und prüft ihn Frage für Frage mit der Schreib-Checkliste. Zu jeder Frage urteilt es „erfüllt“ oder „nicht erfüllt“. Bei „nicht erfüllt“ zeigt es den Satz, in dem es den Mangel findet (bei manchen Übungen alle solchen Sätze). Danach drückt es „Prüfen“.",
-  answer: "Je Frage ein Urteil und bei „nicht erfüllt“ die Nummer des Satzes (bei manchen Übungen alle Nummern).",
+  task: "Das Kind liest einen kurzen Text aus mehreren Zeilen und prüft ihn Frage für Frage mit der Schreib-Checkliste. Zu jeder Frage urteilt es „erfüllt“ oder „nicht erfüllt“. Bei „nicht erfüllt“ zeigt es die Zeile, in der es den Mangel findet (bei manchen Übungen alle solchen Zeilen). Danach drückt es „Prüfen“.",
+  answer: "Je Frage ein Urteil und bei „nicht erfüllt“ die Nummer der Zeile (bei manchen Übungen alle Nummern).",
   correct:
-    "Bei jeder Frage stimmt das Urteil. Bei „nicht erfüllt“ zeigt das Kind einen Satz, in dem der Mangel zu dieser Frage wirklich steht (bei manchen Übungen genau alle solchen Sätze).",
+    "Bei jeder Frage stimmt das Urteil. Bei „nicht erfüllt“ zeigt das Kind eine Zeile, in der der Mangel zu dieser Frage wirklich steht (bei manchen Übungen genau alle solchen Zeilen).",
   mistakes: [
     "Einen Mangel übersehen und die Frage mit „erfüllt“ beantwortet.",
     "Aus Vorsicht „nicht erfüllt“ gewählt, obwohl die Frage erfüllt ist.",
-    "Richtig „nicht erfüllt“ gewählt, aber den falschen Satz gezeigt.",
+    "Richtig „nicht erfüllt“ gewählt, aber die falsche Zeile gezeigt.",
   ],
 };
 
 export const template = (d: PropsCheckliste, _lang?: string) => text(d, "chk.template", { text: "{Text}" });
 export const params = (task: Aufgabe, _d?: PropsCheckliste, _lang?: string) => ({
-  Text: task.saetze.map((s, i) => `Satz ${i + 1}: ${s}`).join(" "),
+  Text: task.saetze
+    .map((s, i) => `Zeile ${i + 1}: ${s}`)
+    .join(" ")
+    .replaceAll("@", " (at) "),
 });
 
 /** Die Antworten zu den typischen Fehlern von `about`, in dieser Reihenfolge (undefined: kein Beispiel). */
