@@ -5,59 +5,62 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
-
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+- Lernlandkarte Deutsch (https://lernapps.net/apps/map/deutsch/), KMK-Bildungsstandards Deutsch; Auftrag lernapps/apps#1502.
+- Stufe 9-10 nur intern; Titel und Texte der App nennen keine Klassenstufe.
+- Einheiten-App `subject: deutsch`: Kapitel 1, 2, 5 Strang Schreiben; 3, 4 Strang Sprechen und Zuhören.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+- `lebenslauf`: Ich kann einen tabellarischen Lebenslauf schreiben. Kapitel `lebenslauf`.
+- `bewerbungsschreiben`: Ich kann ein Bewerbungsschreiben für ein Praktikum verfassen. Kapitel `anschreiben`.
+- `bewerbungsgespraech`: Ich kann mich auf ein Vorstellungsgespräch vorbereiten und mich darin angemessen verhalten. Kapitel `gespraech`.
+- `praesentation-mit-folien`: Ich kann Folien so gestalten, dass sie meinen Vortrag unterstützen und nicht ablenken. Kapitel `folien`.
+- `protokoll`: Ich kann ein Verlaufs- oder Ergebnisprotokoll einer Unterrichtsstunde oder Sitzung schreiben. Kapitel `protokoll`.
+
+Wiederholt am Kapitelanfang (nicht geübt): textverarbeitung, formeller-brief, sprachregister-waehlen, referat, mitschreiben.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- Je Kapitel: Seite `das-brauchst-du` (recap, höchstens zwei Kontrollfragen), dann Inhaltsseiten.
+- Inhaltsseite: `einstieg` (erste Frage vor der Erklärung), `regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler), `uebung` (leicht nach schwer, mindestens vier Übungen, mindestens eine Frage).
+- Die letzte Seite jedes Kapitels endet mit einer offenen Aufgabe (`open-task`, Punkte als Checkliste, Musterlösung).
+- Geschichte: Juna (ausgedacht) bewirbt sich um ein Praktikum in der ausgedachten Bäckerei Mondschein bei Frau Mondschein in Neustadt. Jede Seite kennzeichnet Juna als ausgedacht, wo Daten vorkommen.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- Anrede „du“; in Briefen an Erwachsene „Sie“. Begriffe wie in „Sachlich schreiben“ (Kapitel brief): Absender, Ort und Datum, Empfänger, Betreff, Anrede, Grußformel, Unterschrift.
+- Lebenslauf-Rubriken: Persönliche Daten, Schulbildung, Praktika und Erfahrungen, Kenntnisse, Interessen und Engagement.
+- Anschreiben = Bewerbungsschreiben (beim ersten Auftreten erklären). Protokoll: Ergebnisprotokoll, Verlaufsprotokoll.
+- Daten im Format TT.MM.JJJJ bzw. MM/JJJJ, je Dokument einheitlich.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Legen (`Dokumentlegen`, Daten `src/data/dokumente-*.yaml`): Bausteine auf Felder; Ablenker „gehört nicht hinein“; in geordneten Feldern Reihenfolge. Beispiel: lebenslauf/rubriken.
+- Folien (`Folienpruefer`): beste Folie wählen; störendes Merkmal nennen.
+- Mängel prüfen (`Checkliste`, K-02): 0 bis 2 Mängel, Zahl erst nach dem ersten Prüfen.
+- Ordnen (`Ordnen`), Sortieren (`Sortieren`).
+- Schreibfahrplan (K-01): Karten an vier Stationen.
+- Feste Fragen (`single-choice`, `multiple-choice`, `matching`): gleich viele Optionen, Lösungsposition wechselt, Ablenker aus demselben Text.
+- Offene Aufgabe (`open-task`).
+- Absurde Sätze nur in generierten Übungen, etwa einer von sieben; Erklärungen alltäglich.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- SVG selbst gezeichnet (CC0-1.0), mit `alt` und Bildunterschrift; keine Fotos, keine Logos. Eine Figur zeigt nie die Lösung der Übung daneben.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+- Amtliches Regelwerk 2024 (rechtschreibrat.com): Anrede und Grußformel (§ 53 (3), Hinweis): Komma nach der Anrede üblich, Ausrufezeichen möglich, ohne Zeichen Schweiz; Grußformel meist ohne Zeichen.
+- Bundesagentur für Arbeit (arbeitsagentur.de/bildung/bewerbung: lebenslauf, anschreiben, bewerbungsgespraech): Unterschrift nicht unbedingt nötig, Foto kein Muss, Neuestes zuerst, Lücken über zwei Monate erklären, seriöse E-Mail.
+- DIN 5008 nicht geprüft: keine Maße, keine Berufung darauf.
+- Protokoll: Präsens als übliche Form, nicht als einzige (Issue).
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+- Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten; in `src/app.yaml` eintragen; Daten in `src/data/`; vorhandene Komponenten verwenden; Test `src/components/*.test.ts` erweitern; `npx --no -- lernapps check`; committen.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+None yet.
