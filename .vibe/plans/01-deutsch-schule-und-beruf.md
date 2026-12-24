@@ -60,7 +60,13 @@ Jugendliche üben Lebenslauf, Anschreiben, Vorstellungsgespräch, Folien und Pro
 ### Prüfungen (2026-12-24)
 - Ganze App (Prüfer als Kind): widersprüchliche Daten zu Juna vereinheitlicht, Leo und Juna backen nicht mehr beide, Sprung zum Praktikum erklärt, Aushang und Personen eingeführt, gleiche Seitentitel unterscheidbar, doppelte Aufgabe in der Selbsteinschätzung ersetzt, Protokoll-Widersprüche behoben.
 - Fach (Prüfer als Lehrkraft): fehlende Fehlende im Protokoll, mehrdeutige Mängel (`offen`), Kleinschreibung nach der Anrede, Einstieg mit Betriebsbezug, Sams Klasse und Kontaktdaten, Konjunktiv I/II, Lücke ohne Krankheit, Bildrechte vorsichtiger, triviale Aufgaben ersetzt.
-- Offen: Stationsname „Schreiben“ beim Sprechen (fest nach K-01, auf der Seite erklärt); § 60a UrhG nicht geprüft.
+- § 60a UrhG nicht geprüft.
+
+### Fable-Prüfung und Nachprüfungen (2026-12-24)
+- Fable fand: richtige Lösungen abgelehnt (Reihenfolge, Lücke), Muster-Anschreiben gegen die eigene Regel, indirekte Rede zu knapp und nie selbst gebildet, kleine Vorräte, Schreibfahrplan zu gleich, Antworten am Wortlaut ablesbar, leichte Fragen nach den schweren.
+- Behoben: Paar-Mängel; Fragen „Inhalt“ (Anschreiben) und „Tagesordnung“ (Protokoll); Regeltabellen und Beispiele; offene Zwischenaufgaben; weitere Vorlagen und Runden; Stationen „Sprechen“ und „Probe“; Ablenker und Reihenfolge der Übungen.
+- Nachprüfung Fach und Kind: Wertung offener Zeilen, Paar-Mängel bei Lücke, widersprüchliche Daten, Wortlaut; behoben.
+- Offen: Vorräte sind fest und endlich, die Person wird nicht aus Listen neu zusammengesetzt; die Folienaufgabe zeigt keine Folie mit zwei Mängeln (Folienpruefer kann das nicht).
 
 ## Explore
 
@@ -260,12 +266,15 @@ Neues Kapitel: Ordner in `src/`, Daten in `src/data/`, Komponenten wiederverwend
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit bis zur Vorschau; Checkpoints Recherche, Plan und Musterseite bestanden (beantwortet vom Orchestrator). Noch nicht veröffentlicht.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Keine Nachricht des Menschen. Vom Orchestrator eine: Musterseite, mit zwei Korrekturen.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Online-Bewerbungsportale draußen, Video-Gespräch nur als Hinweis und eine Frage.
+- Suchwörter zum Finden der App.
+- Briefform ohne Maße nach DIN 5008.
+- Fragen „Inhalt“ und „Tagesordnung“ der Checklisten nach dem Wortlaut des Issues selbst formuliert.
