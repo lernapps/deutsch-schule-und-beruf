@@ -171,7 +171,7 @@ Nr. | Text | Lösung | F1 | F2 | F3
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Sie liest nur die Zeitangaben und vergleicht Ende und nächsten Anfang. – So sieht man jeden Sprung, ohne sich im Text zu verlieren.
   - ✗ Sie liest das Blatt einmal schnell ganz durch. – Beim schnellen Lesen überspringt man die Daten.
-  - ✗ Sie lässt die Rechtschreibprüfung über den Text laufen. – Die Prüfung findet Schreibfehler, keine fehlenden Monate.
+  - ✗ Sie lässt die Rechtschreibprüfung des Programms über den ganzen Text laufen. – Die Prüfung findet Schreibfehler, keine fehlenden Monate.
   - ✗ Sie zählt, ob jede Rubrik gleich viele Zeilen hat. – Die Zahl der Zeilen sagt nichts über Lücken.
 - Lösung: Sie liest nur die Zeitangaben und vergleicht Ende und nächsten Anfang.
 - Erklärung: Lies beim Überarbeiten jeweils nur auf eine Sache.

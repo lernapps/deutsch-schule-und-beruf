@@ -183,7 +183,7 @@ Viele Betriebe kennen es so. Wenn du unsicher bist, setz es darunter.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Kurz und sachlich eintragen: 01/2026 – 06/2026 Genesung nach Krankheit – Die Zeit ist erklärt, mehr muss man nicht verraten.
-  - ✗ Die Zeiten davor und danach so ändern, dass nichts fehlt – Erfundene Daten fallen auf und sind unehrlich.
+  - ✗ Die Zeiten davor und danach so umschreiben, dass es aussieht, als ob gar nichts fehlt – Erfundene Daten fallen auf und sind unehrlich.
   - ✗ Die Lücke lassen, weil niemand nach Daten schaut – Frau Mondschein sieht die Lücke und fragt sich, was war.
   - ✗ Die ganze Krankengeschichte mit Arztterminen aufschreiben – Das ist privat und gehört nicht in den Lebenslauf.
 - Lösung: Kurz und sachlich eintragen: 01/2026 – 06/2026 Genesung nach Krankheit

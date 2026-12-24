@@ -1,0 +1,13 @@
+# Prüfen und selbst schreiben
+
+Du planst ein Ergebnisprotokoll mit dem Schreibfahrplan, prüfst Fassungen mit drei Fragen (Kopf, Sachlichkeit,
+Wiedergabe) und schreibst aus einer Mitschrift ein eigenes.
+
+## Gehört nicht dazu
+
+- Textverarbeitung bedienen
+- Referat vorbereiten
+- Online-Bewerbungsportale
+- Maße und Abstände nach DIN 5008
+
+Alle Seiten des Kapitels: [Scope des Kapitels](../../scope/)
