@@ -1,0 +1,109 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Auswählen und wiedergeben
+description: Aus der Mitschrift das Richtige wählen und Aussagen sachlich wiedergeben.
+competencies: [protokoll]
+scope: |
+  Ins Ergebnisprotokoll kommen Ergebnisse, Beschlüsse und verteilte Aufgaben, keine Nebensachen und keine Wertungen.
+  Aussagen werden sachlich wiedergegeben, oft in indirekter Rede, ohne wörtliche Rede.
+blocks:
+  - type: section
+    id: einstieg
+    title: Junas Mitschrift
+    blocks:
+      - type: text
+        text: |
+          In Junas Mitschrift steht: „Aula 20.5.!!“, „Leo: Halle zu klein“, „Mina + Leo Einladungen“, „Stunde lang“.
+      - type: single-choice
+        id: ins-protokoll
+        text: Welcher Eintrag gehört sicher ins Ergebnisprotokoll?
+        options:
+          - text: "„Leo: Halle zu klein“"
+            correct: false
+            info: Ein Argument auf dem Weg, kein Ergebnis.
+          - text: "„Stunde lang“"
+            correct: false
+            info: Eine Meinung über die Stunde.
+          - text: "„Mina + Leo Einladungen“"
+            correct: true
+            info: Eine verteilte Aufgabe gehört hinein.
+          - text: "„Aula gefällt Leo“"
+            correct: false
+            info: Wem etwas gefällt, ist kein Ergebnis.
+        explanation: Ergebnisse, Beschlüsse und Aufgaben zählen.
+  - type: section
+    id: regel
+    title: Sachlich wiedergeben
+    blocks:
+      - type: table
+        caption: Vom Gesagten zum Protokollsatz.
+        header: ["Gesagt", "Protokollsatz"]
+        rows:
+          - ["„Ich mach die Einladungen!“", "Mina übernimmt die Einladungen."]
+          - ["„Die Halle ist doch viel zu klein.“", "Leo wendet ein, die Halle sei zu klein."]
+      - type: text
+        text: |
+          Gib wieder, ohne zu werten. In **indirekter Rede** erkennt man am Wort „sei“ oder „wolle“, dass jemand anderes
+          spricht.
+  - type: section
+    id: uebung
+    title: Auswählen und umformen
+    blocks:
+      - type: vue-component
+        id: mitschrift-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-protokoll }
+          anzahl: 6
+          texte:
+            karte: Wohin gehört dieser Satz?
+            falsch: "„{karte}“ liegt bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Ordne jede Karte einem Fach zu.
+            grenzfall: Ein Grenzfall
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "e2": "ergebnis",
+                    "k1": "keins",
+                    "e3": "ergebnis",
+                    "v3": "verlauf",
+                    "v2": "verlauf",
+                    "k2": "keins",
+                  },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  { "e2": "keins", "k1": "keins", "e3": "ergebnis", "v3": "verlauf", "v2": "verlauf", "k2": "keins" },
+              }
+      - type: matching
+        id: indirekt
+        text: Welcher Protokollsatz gibt die Aussage richtig wieder?
+        pairs:
+          - { left: "Herr Kaya: „Der Raum ist frei.“", right: "Herr Kaya erklärt, der Raum sei frei." }
+          - { left: "Sam: „Ich habe keine Zeit.“", right: "Sam sagt, er habe keine Zeit." }
+          - { left: "Mina: „Wir brauchen Stühle.“", right: "Mina weist darauf hin, dass Stühle fehlen." }
+        distractors:
+          - "Mina jammert, dass alles fehlt."
+          - "Herr Kaya: „Alles frei!“"
+        explanation: Sachlich, mit Namen und ohne Wertung.
+      - type: multiple-choice
+        id: wertungsfrei
+        text: Welche Sätze sind sachlich genug für ein Protokoll?
+        options:
+          - text: Die Klasse stimmt für die Aula.
+            correct: true
+            info: Nur, was geschehen ist.
+          - text: Zum Glück stimmt die Klasse für die Aula.
+            correct: false
+            info: "„Zum Glück“ wertet."
+          - text: Sam schlägt einen zweiten Abend vor.
+            correct: true
+            info: Ein Vorschlag, sachlich berichtet.
+          - text: Leo nervt mit seiner Sorge um die Stühle.
+            correct: false
+            info: "„Nervt“ ist eine Meinung über Leo."
+        explanation: Ein Protokoll berichtet, es urteilt nicht.

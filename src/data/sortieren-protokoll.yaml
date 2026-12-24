@@ -1,0 +1,57 @@
+# Sätze aus Junas Mitschrift der Auswertungsstunde (ausgedacht).
+- id: mitschrift
+  auftrag: "Junas Mitschrift: Welcher Satz gehört wohin?"
+  faecher:
+    - { id: ergebnis, name: ins Ergebnisprotokoll }
+    - { id: verlauf, name: nur ins Verlaufsprotokoll }
+    - { id: keins, name: in kein Protokoll }
+  karten:
+    - {
+        id: e1,
+        fach: ergebnis,
+        text: "Beschluss: Die Klasse legt eine Liste mit Praktikumsbetrieben an.",
+        hinweis: "Wird hier etwas beschlossen oder festgelegt?",
+      }
+    - {
+        id: e2,
+        fach: ergebnis,
+        text: "Der Vortragsabend findet am 20. Mai in der Aula statt.",
+        hinweis: "Ist das ein Ergebnis, das später gilt?",
+      }
+    - {
+        id: e3,
+        fach: ergebnis,
+        text: "Mina und Leo übernehmen die Einladungen.",
+        hinweis: "Wird eine Aufgabe verteilt?",
+      }
+    - {
+        id: v1,
+        fach: verlauf,
+        text: "Zuerst schlägt Sam die Pausenhalle vor, dann wirft Leo die Aula ein.",
+        hinweis: "Sagt der Satz, wie man zum Ergebnis kam?",
+      }
+    - {
+        id: v2,
+        fach: verlauf,
+        text: "Mina hält die Pausenhalle für zu klein.",
+        hinweis: "Ist das ein Argument auf dem Weg oder ein Ergebnis?",
+      }
+    - {
+        id: v3,
+        fach: verlauf,
+        text: "Nach kurzer Diskussion stimmen die Schülerinnen und Schüler ab.",
+        hinweis: "Beschreibt der Satz den Ablauf?",
+        grenzfall: "Die Abstimmung selbst gehört zum Verlauf. Ihr Ergebnis, etwa „20 zu 4 für die Aula“, gehört ins Ergebnisprotokoll.",
+      }
+    - {
+        id: k1,
+        fach: keins,
+        text: "Tom erzählt, dass sein Hamster Gouda heißt.",
+        hinweis: "Hat das mit dem Anlass zu tun?",
+      }
+    - {
+        id: k2,
+        fach: keins,
+        text: "Die Stunde war total langweilig.",
+        hinweis: "Gibt der Satz wieder, was geschah, oder wertet er?",
+      }

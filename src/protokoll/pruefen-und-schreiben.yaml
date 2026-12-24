@@ -1,0 +1,142 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Prüfen und selbst schreiben
+description: Plane dein Protokoll, finde Mängel und schreib ein eigenes Ergebnisprotokoll.
+competencies: [protokoll]
+scope: |
+  Du planst ein Ergebnisprotokoll mit dem Schreibfahrplan, prüfst Fassungen mit drei Fragen (Kopf, Sachlichkeit,
+  Wiedergabe) und schreibst aus einer Mitschrift ein eigenes.
+blocks:
+  - type: section
+    id: plan
+    title: Plane deinen Weg
+    blocks:
+      - type: text
+        text: Ein Protokoll entsteht in vier Stationen. Tipp eine Karte an, dann eine Station.
+      - type: vue-component
+        id: fahrplan-protokoll
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen-protokoll }
+          anzahl: 5
+          texte:
+            aufgabe: "An welche Station gehört jede Karte?"
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+            vorrat: Schritte
+            station: "Station {nr}, {name}, Karten: {n}"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder unten"
+            falsch: "„{karte}“ passt nicht zu {gewaehltName}. Diese Station fragt: {gewaehltFrage} Welche Frage beantwortet die Karte?"
+            unbeantwortet: Leg jede Karte an eine Station.
+        examples:
+          accepted:
+            - { "seed": 1, "answer": { "pruefen": 4, "mitschrift": 2, "kopf": 2, "wozu": 1, "reihen": 3 } }
+          rejected:
+            - { "seed": 1, "answer": { "pruefen": 1, "mitschrift": 2, "kopf": 2, "wozu": 1, "reihen": 3 } }
+  - type: section
+    id: regel
+    title: Drei Fragen zum Protokoll
+    blocks:
+      - type: vue-component
+        id: liste-5
+        component: ChecklisteAnzeige
+        props:
+          fragen: { data: checkfragen-protokoll }
+          bisKapitel: 5
+          texte: { data: meldungen }
+        nojs: |
+          Drei Fragen: Steht im Kopf alles Nötige? Steht nur Wichtiges drin, ohne Wertung? Sind Aussagen sachlich
+          wiedergegeben?
+  - type: section
+    id: uebung
+    title: Finde die Mängel
+    blocks:
+      - type: vue-component
+        id: protokoll-pruefen
+        component: Checkliste
+        props:
+          fragen: { data: checkfragen-protokoll }
+          vorlagen: { data: checktexte-protokoll }
+          bisKapitel: 5
+          alle: true
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "kopf": { "urteil": "erfuellt" },
+                    "sachlich": { "urteil": "erfuellt" },
+                    "rede": { "urteil": "erfuellt" },
+                  },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "kopf": { "urteil": "nicht-erfuellt", "stellen": [1] },
+                    "sachlich": { "urteil": "erfuellt" },
+                    "rede": { "urteil": "erfuellt" },
+                  },
+              }
+      - type: single-choice
+        id: wann-schreiben
+        text: Wann arbeitet Juna ihre Mitschrift am besten aus?
+        options:
+          - text: In einem Monat, wenn alles in Ruhe vorbei ist.
+            correct: false
+            info: Dann weiß sie viele Zusammenhänge nicht mehr.
+          - text: Bald nach der Sitzung, solange die Stichpunkte noch klar sind.
+            correct: true
+            info: Die Erinnerung ergänzt, was nur angedeutet ist.
+          - text: Vor der Sitzung, damit sie schneller fertig ist.
+            correct: false
+            info: Ergebnisse stehen erst nach der Sitzung fest.
+          - text: Gar nicht, die Stichpunkte genügen für Tom.
+            correct: false
+            info: Tom kann Kürzel oft nicht deuten.
+        explanation: Aus Stichpunkten wird bald ein vollständiges Protokoll.
+  - type: section
+    id: schreiben
+    title: Jetzt du
+    blocks:
+      - type: text
+        text: |
+          **Mitschrift einer Sitzung der Kanu-AG (ausgedacht):** 14.09.2026, 15.00–15.40, Bootshaus. Da: Juna, Leo, Mina,
+          Frau Lorenz. Es fehlt: Sam. Punkte: Bootspflege, Ausflug. „Boote samstags putzen, alle 2 Wochen“, „Juna macht
+          die Liste“, „Ausflug 26.9.?? Leo findet's super“, „Entscheidung nächstes Mal“.
+      - type: open-task
+        id: eigenes-protokoll
+        task: |
+          Schreib das Ergebnisprotokoll mit Kopf. Plane zuerst, schreib dann und prüf ihn mit den drei Fragen.
+        points:
+          - {
+              text: "Der Kopf nennt Anlass, Zeit, Ort, Anwesende, Fehlende und Protokollführung.",
+              source: /protokoll/kopf-und-formen/#regel,
+            }
+          - {
+              text: "Ich habe nur Ergebnisse und Aufgaben notiert.",
+              source: /protokoll/ergebnisse-und-wiedergabe/#regel,
+            }
+          - {
+              text: "Nichts ist gewertet, niemand wird wörtlich zitiert.",
+              source: /protokoll/ergebnisse-und-wiedergabe/#regel,
+            }
+        solution: |
+          **Anlass:** Sitzung der Kanu-AG · 14.09.2026, 15.00 bis 15.40 Uhr, Bootshaus
+
+          **Anwesend:** Juna, Leo, Mina, Frau Lorenz · **Es fehlt:** Sam · **Protokoll:** Juna
+
+          **Tagesordnung:** 1. Bootspflege, 2. Ausflug
+
+          1. Die AG putzt die Boote alle zwei Wochen samstags. Juna führt die Liste.
+          2. Als Termin für den Ausflug ist der 26.09. im Gespräch. Die Entscheidung fällt in der nächsten Sitzung.

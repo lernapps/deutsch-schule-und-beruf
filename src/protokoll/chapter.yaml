@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Protokoll
+summary: Kopf und Formen, Ergebnisse auswählen und wiedergeben, prüfen und selbst schreiben.
+pages: [das-brauchst-du, kopf-und-formen, ergebnisse-und-wiedergabe, pruefen-und-schreiben]

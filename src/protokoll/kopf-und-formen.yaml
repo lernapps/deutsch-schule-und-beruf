@@ -1,0 +1,129 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Kopf und Formen
+description: Was oben ins Protokoll gehört und wie sich Ergebnis- und Verlaufsprotokoll unterscheiden.
+competencies: [protokoll]
+scope: |
+  Der Kopf nennt Anlass, Datum, Ort, Beginn und Ende, Anwesende, Protokollführung und Tagesordnung. Ein
+  Ergebnisprotokoll hält Beschlüsse und Ergebnisse fest, ein Verlaufsprotokoll auch den Weg dorthin.
+blocks:
+  - type: section
+    id: einstieg
+    title: Tom war krank
+    blocks:
+      - type: text
+        text: Die Klasse wertet das Praktikum aus. Tom war krank. Juna führt das Protokoll (ausgedacht).
+      - type: single-choice
+        id: was-braucht-tom
+        text: Tom will wissen, was beschlossen wurde. Was hilft ihm am meisten?
+        options:
+          - text: Eine Zusammenfassung mit Ergebnissen und wer was tut.
+            correct: true
+            info: Er findet das Wichtige, ohne alles zu lesen.
+          - text: Jeder Redebeitrag wörtlich, in der Reihenfolge des Gesprächs.
+            correct: false
+            info: Er müsste lange suchen.
+          - text: Junas Meinung, wie gut die Stunde war.
+            correct: false
+            info: Eine Meinung sagt nicht, was beschlossen ist.
+          - text: Ein Foto von der Tafel ohne Erklärung.
+            correct: false
+            info: Ohne Sätze bleibt unklar, was gilt.
+        explanation: Ein Protokoll hält fest, was für später gilt.
+  - type: section
+    id: regel
+    title: Kopf und zwei Formen
+    blocks:
+      - type: definition
+        term: Tagesordnung
+        explanation: Die Tagesordnung ist die Liste der Punkte, über die gesprochen wird.
+      - type: table
+        caption: Zwei Formen des Protokolls.
+        header: ["Form", "Enthält"]
+        rows:
+          - ["Ergebnisprotokoll", "Ergebnisse, Beschlüsse, Aufgaben"]
+          - ["Verlaufsprotokoll", "auch Vorschläge, Gründe und den Ablauf"]
+      - type: text
+        text: |
+          Beide beginnen mit demselben **Kopf**. Am häufigsten steht ein Protokoll im **Präsens**; manchmal ist auch die
+          Vergangenheit üblich. Halte dich an eine Zeit.
+  - type: section
+    id: uebung
+    title: Kopf und Formen
+    blocks:
+      - type: vue-component
+        id: kopf-legen
+        component: Dokumentlegen
+        props:
+          vorlagen: { data: dokumente-protokollkopf }
+          texte:
+            aufgabe: Tipp einen Zettel an und wähle darunter seinen Platz.
+            bank: Zettel
+            raus: gehört nicht in den Kopf
+            rausFrage: Was braucht niemand, der gefehlt hat?
+            hierhin: "Wohin?"
+            hoch: nach oben
+            runter: nach unten
+            gelegt: "„{karte}“ liegt jetzt bei {feld}"
+            zurueck: "„{karte}“ liegt wieder unten"
+            leer: leer
+            falsch: "„{karte}“ liegt bei {feld}. Dieser Platz beantwortet: {frage} {hinweis}"
+            falschRaus: "„{karte}“ liegt bei {feld}. {hinweis}"
+            fehltRaus: "„{karte}“ liegt bei „gehört nicht in den Kopf“. {hinweis}"
+            ordnung: "Bei {feld} stimmt die Reihenfolge nicht. {hinweis}"
+            unbeantwortet: Leg jeden Zettel an einen Platz.
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "raus": ["laune", "wetter"],
+                    "tagesordnung": ["tagesordnung"],
+                    "fuehrung": ["fuehrung"],
+                    "zeit": ["zeit"],
+                    "anlass": ["anlass"],
+                    "ort": ["ort"],
+                    "anwesend": ["anwesend"],
+                  },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "raus": ["wetter"],
+                    "tagesordnung": ["tagesordnung"],
+                    "fuehrung": ["fuehrung"],
+                    "zeit": ["zeit"],
+                    "anlass": ["anlass", "laune"],
+                    "ort": ["ort"],
+                    "anwesend": ["anwesend"],
+                  },
+              }
+      - type: matching
+        id: form-waehlen
+        text: Welche Form passt?
+        pairs:
+          - { left: "Die Klasse will nur wissen, was beschlossen ist.", right: Ergebnisprotokoll }
+          - { left: "Man will nachlesen, warum die Aula gewählt wurde.", right: Verlaufsprotokoll }
+        distractors:
+          - Inhaltsangabe
+          - Erlebnisbericht
+        explanation: Das Ziel entscheidet über die Form.
+      - type: single-choice
+        id: anwesende
+        text: Warum notiert Juna, wer fehlt?
+        options:
+          - text: Damit klar ist, wen man noch informieren muss.
+            correct: true
+            info: Tom braucht die Ergebnisse noch.
+          - text: Damit die Lehrkraft die Noten dazu aufschreiben kann.
+            correct: false
+            info: Das Protokoll ist keine Notenliste.
+          - text: Damit das Protokoll länger und wichtiger aussieht.
+            correct: false
+            info: Länge ist kein Ziel.
+          - text: Damit die Fehlenden später kritisiert werden können.
+            correct: false
+            info: Es geht um Information, nicht um Vorwürfe.
+        explanation: Ein Protokoll soll auch den Fehlenden helfen.

@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Mitschreiben in Stichpunkten, kurz wiederholt, bevor du ein Protokoll schreibst.
+recap: deutsch/mitschreiben
+scope: |
+  Wiederholung: Beim Zuhören notiert man nur das Wichtigste in Stichpunkten, mit Abkürzungen und ohne ganze Sätze.
+blocks:
+  - type: text
+    text: |
+      **Mitschreiben beim Zuhören:** Ich kann beim Zuhören Notizen machen und das Wichtigste festhalten.
+  - type: table
+    caption: So wird aus Gesagtem eine Mitschrift.
+    header: ["Gesagt", "Notiert"]
+    rows:
+      - ["Also, ich finde, der Abend sollte am 20. Mai in der Aula sein.", "Vortragsabend: 20.5., Aula?"]
+      - ["Okay, dann machen Mina und Leo die Einladungen.", "Einladungen → Mina + Leo"]
+  - type: self-test
+    question: Die Lehrkraft spricht schnell. Was notierst du?
+    options:
+      - text: Jedes Wort, damit nichts verloren geht.
+        correct: false
+        info: Dann kommst du nicht mit.
+      - text: Stichpunkte zu Ergebnissen, Namen und Terminen.
+        correct: true
+        info: Das ist, was man später braucht.
+      - text: Erst hinterher, aus dem Gedächtnis.
+        correct: false
+        info: Namen und Termine vergisst man schnell.
+    right: Genau, das Wichtige in Kürze.
+    wrong: Überleg, was man später nachschlagen will.

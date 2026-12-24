@@ -1,5 +1,5 @@
 # Texte der kopierten Komponenten Checkliste und ChecklisteAnzeige (aus E20, angepasst auf Zeilen).
-- { id: chk.liste, text: Checkliste für deine Bewerbung }
+- { id: chk.liste, text: Deine Checkliste }
 - { id: chk.neu, text: neu }
 - { id: chk.hinweis, text: Woran erkenne ich das? }
 - {

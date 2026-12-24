@@ -205,7 +205,7 @@ Neues Kapitel: Ordner in `src/`, Daten in `src/data/`, Komponenten wiederverwend
 - [x] Kapitel 2 Anschreiben: vier Seiten
 - [x] Kapitel 3 Vorstellungsgespräch: vier Seiten
 - [x] Folienpruefer bauen und Kapitel 4 Folien: drei Seiten
-- [ ] Kapitel 5 Protokoll: vier Seiten
+- [x] Kapitel 5 Protokoll: vier Seiten
 - [ ] Selbsteinschätzung je Kapitel, README, Tests aller Generatoren über viele Seeds
 - [ ] Tests für die kopierten Checkliste, Ordnen, Sortieren mit den Daten dieser App
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->

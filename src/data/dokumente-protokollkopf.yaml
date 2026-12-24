@@ -1,0 +1,30 @@
+# Der Kopf eines Protokolls (ausgedacht).
+- id: auswertung
+  auftrag: "Junas Protokollkopf: Leg jede Angabe an ihren Platz. Zwei Zettel gehören nicht in den Kopf."
+  ablenker: 2
+  felder:
+    - { id: anlass, name: Anlass, frage: "Worum ging es?", anzahl: 1 }
+    - { id: zeit, name: "Datum, Beginn und Ende", frage: "Wann war es?", anzahl: 1 }
+    - { id: ort, name: Ort, frage: "Wo war es?", anzahl: 1 }
+    - { id: anwesend, name: Anwesende, frage: "Wer war da?", anzahl: 1 }
+    - { id: fuehrung, name: Protokollführung, frage: "Wer schreibt mit?", anzahl: 1 }
+    - { id: tagesordnung, name: Tagesordnung, frage: "Welche Punkte standen auf dem Plan?", anzahl: 1 }
+  bausteine:
+    - { id: anlass, feld: anlass, text: "Auswertung des Schülerpraktikums", hinweis: "Er nennt das Thema." }
+    - { id: zeit, feld: zeit, text: "05.05.2027, 8.00 bis 8.45 Uhr", hinweis: "Zahlen mit Tag und Uhrzeit." }
+    - { id: ort, feld: ort, text: "Raum 12", hinweis: "Er nennt den Raum." }
+    - {
+        id: anwesend,
+        feld: anwesend,
+        text: "Klasse 9b, Herr Kaya; es fehlt: Tom",
+        hinweis: "Er nennt Personen, auch Fehlende.",
+      }
+    - { id: fuehrung, feld: fuehrung, text: "Juna Berg", hinweis: "Eine Person führt das Protokoll." }
+    - {
+        id: tagesordnung,
+        feld: tagesordnung,
+        text: "1. Liste der Betriebe, 2. Vortragsabend",
+        hinweis: "Nummerierte Punkte.",
+      }
+    - { id: wetter, gruppe: a, text: "Draußen regnet es", hinweis: "Sagt das etwas über die Sitzung?" }
+    - { id: laune, gruppe: b, text: "Alle waren gut gelaunt", hinweis: "Ein Protokoll wertet nicht." }

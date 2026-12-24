@@ -1,0 +1,16 @@
+# Die Fragen für das Protokoll (K-02).
+- id: kopf
+  nr: 1
+  kapitel: 5
+  text: Steht im Kopf, worum es ging, wann, wo, wer da war und wer schreibt?
+  hinweis: "Könnte jemand, der gefehlt hat, die Sitzung einordnen? Sind Datum und Ort genau?"
+- id: sachlich
+  nr: 2
+  kapitel: 5
+  text: Steht nur Wichtiges drin, ohne Wertung?
+  hinweis: "Such Wörter wie „leider“, „toll“ oder „total“ und Sätze, die nichts beschließen."
+- id: rede
+  nr: 3
+  kapitel: 5
+  text: Sind Aussagen sachlich wiedergegeben, ohne wörtliche Rede?
+  hinweis: "Stehen Anführungszeichen da? Weiß man, wer etwas gesagt hat?"
