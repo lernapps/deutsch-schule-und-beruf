@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Textverarbeitung in Kürze: Tabelle, Absatz und Auszeichnung, bevor du den Lebenslauf schreibst."
+recap: deutsch/textverarbeitung
+scope: |
+  Wiederholung: In einem Textverarbeitungsprogramm kann man Tabellen einfügen, Absätze gliedern und Wörter durch Fett
+  auszeichnen. Die Bedienung eines bestimmten Programms lehrt die App nicht.
+blocks:
+  - type: text
+    text: |
+      Den Lebenslauf schreibst du später mit einem Textverarbeitungsprogramm, nicht in dieser App. Prüfe kurz die
+      **Textverarbeitung**: Ich kann mit einem Textverarbeitungsprogramm einen Text schreiben, gliedern und formatieren.
+  - type: table
+    caption: Drei Werkzeuge, die du für den Lebenslauf brauchst.
+    header: ["Werkzeug", "Wofür"]
+    rows:
+      - ["Tabelle mit zwei Spalten", "links Zeitraum oder Name, rechts die Angabe"]
+      - ["Absatz und Abstand", "Rubriken trennen sich sichtbar"]
+      - ["Fettdruck", "Überschriften der Rubriken finden sich schnell"]
+  - type: self-test
+    question: Du willst, dass alle Jahreszahlen genau untereinander stehen. Womit geht das am saubersten?
+    options:
+      - text: mit vielen Leerzeichen
+        correct: false
+        info: Leerzeichen verschieben sich, wenn sich die Schrift ändert.
+      - text: mit einer Tabelle
+        correct: true
+        info: In einer Spalte stehen alle Einträge an derselben Kante.
+      - text: mit der Leertaste und dem Lineal am Bildschirm
+        correct: false
+        info: Das geht bei jeder Änderung wieder schief.
+    right: Genau, eine Tabellenspalte hält alles ausgerichtet.
+    wrong: Lies die Erklärungen und denk an die Spalten.

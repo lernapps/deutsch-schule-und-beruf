@@ -1,10 +1,23 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+subject: deutsch
+title: Schule und Beruf
+intro: |
+  Juna möchte ein Schülerpraktikum in der Bäckerei Mondschein machen. Juna, die Bäckerei und alle Personen und Daten
+  in dieser App sind ausgedacht.
+
+  Du hilfst Juna Schritt für Schritt: Lebenslauf, Bewerbungsschreiben, Vorstellungsgespräch, Präsentation mit Folien
+  und Protokoll. Jedes Mal fragst du zuerst: Wer liest oder hört das, und was sucht dieser Mensch?
+
+  Deine eigenen Daten gibst du hier nirgends ein.
 languages: [de]
-chapters: [thema]
+chapters: [lebenslauf]
+scope:
+  text: |
+    Lebenslauf, Bewerbungsschreiben, Vorstellungsgespräch, Präsentation mit Folien und Protokoll, an der ausgedachten
+    Juna und ihrer Bewerbung bei der ausgedachten Bäckerei Mondschein.
+  out:
+    - Textverarbeitung bedienen
+    - Referat vorbereiten
+    - Online-Bewerbungsportale
+    - Maße und Abstände nach DIN 5008

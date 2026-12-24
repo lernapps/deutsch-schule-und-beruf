@@ -1,0 +1,169 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Rubriken des Lebenslaufs
+description: Was in einen tabellarischen Lebenslauf gehört, in welche Rubrik es kommt und was nicht hineingehört.
+competencies: [lebenslauf]
+scope: |
+  Ein tabellarischer Lebenslauf hat die Rubriken Persönliche Daten, Schulbildung, Praktika und Erfahrungen,
+  Kenntnisse sowie Interessen und Engagement. Jede Rubrik beantwortet eine Frage der Person, die ihn liest. Ein Foto
+  ist kein Muss. Die Angaben über die Familie braucht man nicht.
+blocks:
+  - type: section
+    id: einstieg
+    title: Juna will das Praktikum
+    blocks:
+      - type: text
+        text: |
+          Juna ist ausgedacht und möchte im April ein Schülerpraktikum in der Bäckerei Mondschein machen. Frau
+          Mondschein bekommt viele Bewerbungen und liest jede nur kurz. Deshalb schickt Juna einen **Lebenslauf**
+          mit: eine Seite, auf der in kurzen Zeilen steht, was Juna bisher gemacht hat und kann.
+      - type: single-choice
+        id: was-sucht-sie
+        text: Frau Mondschein hat nur wenig Zeit. Wie sollte Junas Lebenslauf aussehen, damit sie alles schnell findet?
+        options:
+          - text: Ein langer Text, der Junas Leben von Geburt an erzählt
+            correct: false
+            info: In einem langen Text muss man suchen. Frau Mondschein will auf einen Blick finden.
+          - text: Eine Tabelle mit Überschriften und kurzen Zeilen
+            correct: true
+            info: Überschriften führen das Auge, und kurze Zeilen liest man schnell.
+          - text: Eine Liste aller Dinge, die Juna mag, in beliebiger Folge
+            correct: false
+            info: Was Juna mag, sagt wenig darüber, was Juna kann. Ohne Überschriften findet man nichts.
+          - text: Ein Blatt voller Bilder und Aufkleber, damit er auffällt
+            correct: false
+            info: Schmuck lenkt ab. Gesucht sind Angaben, die man schnell findet.
+        explanation: "Ein **tabellarischer Lebenslauf** ist eine Tabelle: links steht, wann oder was, rechts die Angabe."
+  - type: section
+    id: regel
+    title: Jede Rubrik beantwortet eine Frage
+    blocks:
+      - type: definition
+        term: Rubrik
+        explanation: Eine Rubrik ist ein Abschnitt mit eigener Überschrift, zum Beispiel „Schulbildung“.
+      - type: table
+        caption: Wer den Lebenslauf liest, sucht in jeder Rubrik eine Antwort.
+        header: ["Rubrik", "Frage der Leserin"]
+        rows:
+          - ["Persönliche Daten", "Wer bist du, und wie erreiche ich dich?"]
+          - ["Schulbildung", "Welche Schulen hast du besucht?"]
+          - ["Praktika und Erfahrungen", "Was hast du schon in der Arbeitswelt ausprobiert?"]
+          - ["Kenntnisse", "Was kannst du?"]
+          - ["Interessen und Engagement", "Was machst du freiwillig?"]
+      - type: text
+        text: |
+          Die Probe lautet deshalb: **Beantwortet die Angabe eine dieser Fragen?** Wenn ja, kommt sie in die passende
+          Rubrik. Wenn nein, lässt du sie weg.
+      - type: example
+        title: Die Probe an zwei Angaben
+        blocks:
+          - type: text
+            text: |
+              Leo (ausgedacht) hat in den Ferien Zeitungen ausgetragen. Das beantwortet die Frage nach der
+              Arbeitswelt, also: Praktika und Erfahrungen.
+
+              Leo schläft gern lange. Das beantwortet keine Frage, also: weglassen.
+      - type: note
+        title: Typische Fehler
+        blocks:
+          - type: text
+            text: |
+              Privates, das nichts über dich als Praktikantin oder Praktikanten sagt, lenkt ab: Lieblingsessen,
+              Haustiere, die Berufe der Eltern. Ein **Foto** ist kein Muss. Die E-Mail-Adresse sollte ernst klingen,
+              am besten dein Name.
+  - type: section
+    id: uebung
+    title: Junas Lebenslauf füllen
+    blocks:
+      - type: vue-component
+        id: rubriken-legen
+        component: Dokumentlegen
+        props:
+          vorlagen: { data: dokumente-rubriken }
+          texte:
+            aufgabe: Tipp eine Angabe an und dann „hierhin“. Jede Angabe braucht einen Platz.
+            bank: Junas Angaben
+            raus: gehört nicht hinein
+            rausFrage: Was beantwortet keine Frage der Leserin?
+            hierhin: hierhin
+            hoch: nach oben
+            runter: nach unten
+            gelegt: "„{karte}“ liegt jetzt in {feld}"
+            zurueck: "„{karte}“ liegt wieder unten"
+            leer: leer
+            falsch: "„{karte}“ liegt in {feld}. Diese Rubrik beantwortet die Frage: {frage} {hinweis}"
+            falschRaus: "„{karte}“ liegt in {feld}. {hinweis}"
+            fehltRaus: "„{karte}“ liegt bei „gehört nicht hinein“. {hinweis}"
+            ordnung: "In {feld} stimmt die Reihenfolge nicht. {hinweis}"
+            unbeantwortet: Leg jede Angabe in eine Rubrik oder zu „gehört nicht hinein“.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                person: [mail, telefon]
+                schule: [gymnasium, grundschule]
+                praxis: [zeitung]
+                kenntnisse: [englisch, franzoesisch]
+                interessen: [trainerin]
+                raus: [hamster, eltern]
+          rejected:
+            - seed: 1
+              answer:
+                person: [mail, telefon]
+                schule: [gymnasium, grundschule]
+                kenntnisse: [englisch, franzoesisch]
+                interessen: [trainerin]
+                raus: [hamster, eltern, zeitung]
+      - type: single-choice
+        id: mail-adresse
+        text: Junas Freundin Mina (ausgedacht) hat vier E-Mail-Adressen. Welche gehört in ihren Lebenslauf?
+        options:
+          - text: kuschelmaus2011@example.org
+            correct: false
+            info: Ein Spitzname mit Zahlen wirkt wie für Freunde, nicht für eine Bewerbung.
+          - text: chef.der.klasse@example.org
+            correct: false
+            info: Die Adresse klingt wie ein Scherz. Eine Leserin weiß auch nicht, wer schreibt.
+          - text: mina.roth@example.org
+            correct: true
+            info: Vorname und Nachname, sachlich. So erkennt man, wer schreibt.
+          - text: gamerqueen-ohne-gnade@example.org
+            correct: false
+            info: Die Adresse stellt Mina als Spielerin vor, das sagt hier nichts Nützliches.
+        explanation: Eine ernste Adresse aus Vor- und Nachname ist die sichere Wahl.
+      - type: multiple-choice
+        id: nicht-rein
+        text: Leo (ausgedacht) sammelt Angaben für seinen Lebenslauf. Welche lässt er weg?
+        options:
+          - text: "Schülerpraktikum in einer Gärtnerei, 2025"
+            correct: false
+            info: Das ist eine Erfahrung aus der Arbeitswelt.
+          - text: "Mein Onkel ist Zahnarzt."
+            correct: true
+            info: Das sagt nichts über Leo.
+          - text: "Leiter einer Jugendgruppe seit 2025"
+            correct: false
+            info: Das zeigt Engagement, also etwas, das Leo für andere tut.
+          - text: "Meine Lieblingsfarbe ist Grün."
+            correct: true
+            info: Das beantwortet keine Frage der Leserin.
+        explanation: Weg lassen heißt nicht, dass es unwichtig ist. Nur in einer Bewerbung hilft es nicht.
+      - type: single-choice
+        id: foto
+        text: Juna überlegt, ob ein Foto auf den Lebenslauf muss. Was stimmt?
+        options:
+          - text: Ohne Foto wird der Lebenslauf nicht gelesen.
+            correct: false
+            info: Ein Foto ist kein Muss. Ein Lebenslauf ohne Foto ist vollständig.
+          - text: Ein Foto ist freiwillig. Juna kann es weglassen.
+            correct: true
+            info: So sagt es auch die Bundesagentur für Arbeit, die bei der Berufswahl berät.
+          - text: Ein Foto muss nur bei Praktika dabei sein.
+            correct: false
+            info: Auch für ein Praktikum gibt es keine Pflicht zum Foto.
+          - text: Ein Foto ist verboten und wird zurückgeschickt.
+            correct: false
+            info: Verboten ist es nicht. Wer mag, legt eines bei.
+        explanation: Ein Foto kann, muss aber nicht. Die Bewerbung steht für sich auch ohne.
+        links:
+          - title: Lebenslauf (Bundesagentur für Arbeit)
+            url: "https://www.arbeitsagentur.de/bildung/bewerbung/lebenslauf"
