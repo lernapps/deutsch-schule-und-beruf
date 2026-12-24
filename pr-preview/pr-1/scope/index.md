@@ -49,7 +49,7 @@ Gespräch.
 
 ### Anschreiben prüfen und schreiben
 
-Du planst ein Bewerbungsschreiben mit dem Schreibfahrplan, prüfst Entwürfe mit zwei neuen Fragen (Belege? Form?) und
+Du planst ein Bewerbungsschreiben mit dem Schreibfahrplan, prüfst Entwürfe mit drei neuen Fragen (Belege? Form? Inhalt?) und
 schreibst ein eigenes Anschreiben für eine ausgedachte Person.
 
 ## Das Vorstellungsgespräch
@@ -110,8 +110,8 @@ Aussagen werden sachlich wiedergegeben, oft in indirekter Rede, ohne wörtliche 
 
 ### Protokoll prüfen und schreiben
 
-Du planst ein Ergebnisprotokoll mit dem Schreibfahrplan, prüfst Fassungen mit drei Fragen (Kopf, Sachlichkeit,
-Wiedergabe) und schreibst aus einer Mitschrift ein eigenes.
+Du planst ein Ergebnisprotokoll mit dem Schreibfahrplan, prüfst Fassungen mit vier Fragen (Kopf, Sachlichkeit,
+Wiedergabe, Tagesordnung) und schreibst aus einer Mitschrift ein eigenes.
 
 ## Gehört nicht dazu
 

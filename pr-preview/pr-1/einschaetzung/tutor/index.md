@@ -83,13 +83,13 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A2: Aufgabe mail-adresse der Seite „Die Rubriken des Lebenslaufs“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe eintraege-ordnen der Seite „Reihenfolge und Datum“
 - A4: Aufgabe zeitleiste-reparieren der Seite „Reihenfolge und Datum“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe lebenslauf-pruefen der Seite „Lebenslauf prüfen und schreiben“
+- A5: Aufgabe fahrplan-lebenslauf der Seite „Lebenslauf prüfen und schreiben“
 - A6: Aufgabe lebenslauf-pruefen der Seite „Lebenslauf prüfen und schreiben“
 - A7: Aufgabe teile-ordnen der Seite „Teile und Form“
 - A8: Aufgabe zeichen der Seite „Teile und Form“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A9: Aufgabe belege-sortieren der Seite „Belege statt Behauptungen“
 - A10: Aufgabe absaetze-sortieren der Seite „Belege statt Behauptungen“
-- A11: Aufgabe anschreiben-pruefen der Seite „Anschreiben prüfen und schreiben“
+- A11: Aufgabe fahrplan-anschreiben der Seite „Anschreiben prüfen und schreiben“
 - A12: Aufgabe anschreiben-pruefen der Seite „Anschreiben prüfen und schreiben“
 - A13: Aufgabe ablauf-ordnen der Seite „Sich vorbereiten“
 - A14: Aufgabe eigene-fragen der Seite „Sich vorbereiten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
@@ -105,5 +105,5 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A24: Aufgabe form-waehlen der Seite „Kopf und Formen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A25: Aufgabe mitschrift-sortieren der Seite „Auswählen und wiedergeben“
 - A26: Aufgabe wertungsfrei der Seite „Auswählen und wiedergeben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A27: Aufgabe protokoll-pruefen der Seite „Protokoll prüfen und schreiben“
+- A27: Aufgabe fahrplan-protokoll der Seite „Protokoll prüfen und schreiben“
 - A28: Aufgabe protokoll-pruefen der Seite „Protokoll prüfen und schreiben“

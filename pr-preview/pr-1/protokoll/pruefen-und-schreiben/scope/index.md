@@ -1,7 +1,7 @@
 # Protokoll prüfen und schreiben
 
-Du planst ein Ergebnisprotokoll mit dem Schreibfahrplan, prüfst Fassungen mit drei Fragen (Kopf, Sachlichkeit,
-Wiedergabe) und schreibst aus einer Mitschrift ein eigenes.
+Du planst ein Ergebnisprotokoll mit dem Schreibfahrplan, prüfst Fassungen mit vier Fragen (Kopf, Sachlichkeit,
+Wiedergabe, Tagesordnung) und schreibst aus einer Mitschrift ein eigenes.
 
 ## Gehört nicht dazu
 

@@ -83,5 +83,5 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A2: Aufgabe form-waehlen der Seite „Kopf und Formen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe mitschrift-sortieren der Seite „Auswählen und wiedergeben“
 - A4: Aufgabe wertungsfrei der Seite „Auswählen und wiedergeben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe protokoll-pruefen der Seite „Protokoll prüfen und schreiben“
+- A5: Aufgabe fahrplan-protokoll der Seite „Protokoll prüfen und schreiben“
 - A6: Aufgabe protokoll-pruefen der Seite „Protokoll prüfen und schreiben“

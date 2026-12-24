@@ -20,7 +20,7 @@ Gespräch.
 
 ## Anschreiben prüfen und schreiben
 
-Du planst ein Bewerbungsschreiben mit dem Schreibfahrplan, prüfst Entwürfe mit zwei neuen Fragen (Belege? Form?) und
+Du planst ein Bewerbungsschreiben mit dem Schreibfahrplan, prüfst Entwürfe mit drei neuen Fragen (Belege? Form? Inhalt?) und
 schreibst ein eigenes Anschreiben für eine ausgedachte Person.
 
 ## Gehört nicht dazu

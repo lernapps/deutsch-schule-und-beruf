@@ -83,5 +83,5 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A2: Aufgabe mail-adresse der Seite „Die Rubriken des Lebenslaufs“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe eintraege-ordnen der Seite „Reihenfolge und Datum“
 - A4: Aufgabe zeitleiste-reparieren der Seite „Reihenfolge und Datum“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe lebenslauf-pruefen der Seite „Lebenslauf prüfen und schreiben“
+- A5: Aufgabe fahrplan-lebenslauf der Seite „Lebenslauf prüfen und schreiben“
 - A6: Aufgabe lebenslauf-pruefen der Seite „Lebenslauf prüfen und schreiben“
