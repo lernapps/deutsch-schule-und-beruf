@@ -1,0 +1,165 @@
+# Ergebnisprotokolle mit Mängelkatalog. Alle Personen und Gruppen sind ausgedacht.
+- id: auswertung
+  auftrag: "Junas Protokoll der Auswertungsstunde zum Praktikum, Zeile für Zeile (ausgedacht)."
+  fragen: [kopf, sachlich, rede, ablauf]
+  saetze:
+    - "Anlass: Auswertung des Schülerpraktikums der Klasse 9b"
+    - "Zeit und Ort: 05.05.2027, 8.00 bis 8.45 Uhr, Raum 12"
+    - "Anwesend: Klasse 9b, Herr Kaya. Es fehlt: Tom. Protokoll: Juna Berg"
+    - "Tagesordnung: 1. Liste der Betriebe, 2. Vortragsabend"
+    - "1. Die Klasse legt eine Liste mit Praktikumsbetrieben für die achten Klassen an."
+    - "2. Der Vortragsabend findet am 20.05.2027 in der Aula statt."
+    - "Mina und Leo übernehmen die Einladungen."
+  maengel:
+    - { frage: kopf, satz: 1, text: "Anlass: Stunde am Mittwoch", grund: "Man erfährt nicht, worum es ging." }
+    - { frage: kopf, satz: 2, text: "Zeit und Ort: irgendwann im Mai, im Klassenraum", grund: "Datum und Raum fehlen." }
+    - {
+        frage: kopf,
+        satz: 3,
+        text: "Anwesend: alle, die da waren. Protokoll: Juna",
+        grund: "Wer fehlt, lässt sich so nicht erkennen.",
+      }
+    - {
+        frage: sachlich,
+        satz: 5,
+        text: "1. Die Klasse hatte eine total spannende Diskussion über Praktika.",
+        offen: [ablauf],
+        grund: "Eine Wertung, und das Ergebnis fehlt.",
+      }
+    - {
+        frage: sachlich,
+        satz: 6,
+        text: "2. Leider findet der Vortragsabend erst am 20.05.2027 statt.",
+        offen: [ablauf],
+        grund: "„Leider“ ist eine Wertung.",
+      }
+    - {
+        frage: sachlich,
+        satz: 5,
+        neu: true,
+        text: "Leo erzählt, dass sein Hamster Gouda heißt.",
+        grund: "Das gehört nicht in ein Protokoll.",
+      }
+    - {
+        frage: rede,
+        satz: 7,
+        text: "Mina sagt: „Die machen Leo und ich, kein Problem!“",
+        offen: [sachlich],
+        grund: "Wörtliche Rede und Alltagssprache.",
+      }
+    - {
+        frage: rede,
+        satz: 6,
+        text: "2. Herr Kaya ruft: „Am 20. Mai in der Aula!“",
+        offen: [sachlich, ablauf],
+        grund: "Ein Protokoll gibt wieder, es zitiert keine Ausrufe.",
+      }
+    - {
+        frage: rede,
+        satz: 7,
+        text: "Irgendwer meinte, man könne ja Einladungen machen.",
+        offen: [sachlich],
+        grund: "Man erfährt nicht, wer was übernimmt.",
+      }
+    - {
+        frage: rede,
+        satz: 5,
+        text: "1. Die Klasse legte eine Liste mit Praktikumsbetrieben für die achten Klassen an.",
+        grund: "Vergangenheit, der Rest steht im Präsens.",
+      }
+    - {
+        frage: ablauf,
+        satz: 4,
+        paar: [5, 6],
+        text: "Tagesordnung: 1. Vortragsabend, 2. Liste der Betriebe",
+        grund: "Die Punkte darunter folgen einer anderen Reihenfolge.",
+      }
+    - {
+        frage: ablauf,
+        satz: 6,
+        text: "2. Die Klasse spricht über den Vortragsabend.",
+        offen: [sachlich],
+        grund: "Das Ergebnis zu diesem Punkt fehlt.",
+      }
+- id: schuelervertretung
+  auftrag: "Ein Protokoll der Schülervertretung, Zeile für Zeile (ausgedacht)."
+  fragen: [kopf, sachlich, rede, ablauf]
+  saetze:
+    - "Anlass: Sitzung der Schülervertretung zur Gestaltung des Pausenhofs"
+    - "Zeit und Ort: 12.10.2026, 13.15 bis 14.00 Uhr, Raum 3"
+    - "Anwesend: alle 9 Klassensprecherinnen und Klassensprecher, Frau Albers. Protokoll: Mina Roth"
+    - "Tagesordnung: 1. Sitzbänke, 2. Fahrradständer"
+    - "1. Die Schülervertretung beantragt zwei neue Bänke bei der Schulleitung."
+    - "2. Frau Albers erkundigt sich nach den Kosten für weitere Fahrradständer."
+    - "Die nächste Sitzung ist am 09.11.2026."
+  maengel:
+    - { frage: kopf, satz: 1, text: "Anlass: Treffen", grund: "Man erfährt nicht, worum es ging." }
+    - { frage: kopf, satz: 2, text: "Zeit und Ort: nachmittags in der Schule", grund: "Datum und Raum fehlen." }
+    - {
+        frage: kopf,
+        satz: 3,
+        text: "Anwesend: die meisten. Protokoll: ich",
+        grund: "Wer da war und wer schreibt, bleibt offen.",
+      }
+    - {
+        frage: sachlich,
+        satz: 5,
+        text: "1. Endlich gibt es die längst überfälligen Bänke für alle!",
+        offen: [ablauf],
+        grund: "„Endlich“ und „überfällig“ werten.",
+      }
+    - {
+        frage: sachlich,
+        satz: 6,
+        text: "2. Die Fahrradständer sind sowieso das langweiligste Thema.",
+        offen: [ablauf],
+        grund: "Eine Wertung ohne Ergebnis.",
+      }
+    - {
+        frage: sachlich,
+        satz: 5,
+        neu: true,
+        text: "Leo möchte irgendwann ins Käsemuseum.",
+        grund: "Das hat nichts mit der Sitzung zu tun.",
+      }
+    - {
+        frage: rede,
+        satz: 6,
+        text: "2. Frau Albers: „Keine Ahnung, was die kosten, ich frag mal.“",
+        offen: [sachlich, ablauf],
+        grund: "Wörtliche Rede und Alltagssprache.",
+      }
+    - {
+        frage: rede,
+        satz: 5,
+        text: "1. Jemand fände Bänke irgendwie gut.",
+        offen: [sachlich, ablauf],
+        grund: "Wer beantragt was? Das bleibt offen.",
+      }
+    - {
+        frage: rede,
+        satz: 7,
+        text: "Frau Albers ruft: „Bis in vier Wochen!“",
+        offen: [sachlich],
+        grund: "Ein Protokoll nennt den Termin, es zitiert keine Ausrufe.",
+      }
+    - {
+        frage: rede,
+        satz: 6,
+        text: "2. Frau Albers erkundigte sich nach den Kosten für weitere Fahrradständer.",
+        grund: "Vergangenheit, der Rest steht im Präsens.",
+      }
+    - {
+        frage: ablauf,
+        satz: 4,
+        paar: [5, 6],
+        text: "Tagesordnung: 1. Fahrradständer, 2. Sitzbänke",
+        grund: "Die Punkte darunter folgen einer anderen Reihenfolge.",
+      }
+    - {
+        frage: ablauf,
+        satz: 5,
+        text: "1. Die Schülervertretung spricht lange über Bänke.",
+        offen: [sachlich],
+        grund: "Das Ergebnis zu diesem Punkt fehlt.",
+      }

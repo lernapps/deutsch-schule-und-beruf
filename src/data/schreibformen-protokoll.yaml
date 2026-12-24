@@ -1,0 +1,24 @@
+# Schreibfahrplan (K-01) für das Ergebnisprotokoll.
+- id: protokoll
+  name: Ergebnisprotokoll
+  checkliste:
+    - Steht im Kopf alles Nötige?
+    - Steht nur Wichtiges drin, ohne Wertung?
+    - Weiß man, wer was tut oder meint, ohne wörtliche Rede?
+    - Folgt das Protokoll der Tagesordnung mit allen Ergebnissen?
+  auftraege:
+    - {
+        id: stunde,
+        anlass: "Die Klasse wertet das Praktikum aus (ausgedacht).",
+        adressat: "Tom, der gefehlt hat",
+        schreibform: Ergebnisprotokoll,
+      }
+  karten:
+    - { id: wozu, text: "Ich kläre, wer das Protokoll liest und wozu.", stationen: [1] }
+    - { id: form, text: "Ich frage Herrn Kaya, ob Tom auch die Gründe braucht.", stationen: [1] }
+    - { id: kopf, text: "Ich notiere Anlass, Datum, Ort und Anwesende.", stationen: [2, 3] }
+    - { id: mitschrift, text: "Ich schreibe in der Sitzung Stichpunkte zu jedem Punkt mit.", stationen: [2, 3] }
+    - { id: ausformen, text: "Ich forme aus den Stichpunkten ganze Sätze.", stationen: [3] }
+    - { id: reihen, text: "Ich schreibe die Ergebnisse nach der Tagesordnung.", stationen: [2, 3] }
+    - { id: werten, text: "Ich lösche den Satz über Leos Hamster.", stationen: [4] }
+    - { id: pruefen, text: "Ich prüfe Namen, Daten und wer was übernimmt.", stationen: [4] }

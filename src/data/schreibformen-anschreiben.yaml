@@ -1,0 +1,23 @@
+# Schreibfahrplan (K-01) für das Bewerbungsschreiben.
+- id: anschreiben
+  name: Bewerbungsschreiben
+  checkliste:
+    - Steht zu jeder Behauptung über dich ein Beleg?
+    - Stimmen Betreff, Anrede, Grußformel und ihre Zeichen?
+    - Nenne ich Praktikum, Zeitraum und den Grund für diesen Betrieb, und bitte ich um ein Gespräch?
+  auftraege:
+    - {
+        id: sam,
+        anlass: "Sam möchte ein Schülerpraktikum machen (ausgedacht).",
+        adressat: "Frau Mondschein, Bäckerei Mondschein",
+        schreibform: Bewerbungsschreiben,
+      }
+  karten:
+    - { id: betrieb, text: "Ich rufe an und frage, wie die Ansprechperson heißt.", stationen: [1] }
+    - { id: ziel, text: "Ich lege fest, dass ich zu einem Gespräch eingeladen werden will.", stationen: [1] }
+    - { id: belege, text: "Ich sammle zu jeder Stärke ein Beispiel aus meinem Leben.", stationen: [2] }
+    - { id: folge, text: "Ich verteile meine Punkte auf Einleitung, Hauptteil und Schluss.", stationen: [2] }
+    - { id: kopf, text: "Ich schreibe Absender, Empfänger, Datum und Betreff.", stationen: [3] }
+    - { id: saetze, text: "Ich formuliere meinen Plan in ganzen Sätzen.", stationen: [3] }
+    - { id: woher, text: "Ich streiche „Ich bin teamfähig“ und setze ein, was ich im Verein tue.", stationen: [4] }
+    - { id: zeichen, text: "Ich prüfe Komma, Namen und Grußformel.", stationen: [4] }

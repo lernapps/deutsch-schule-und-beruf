@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Sprache passend zur Situation wählen, kurz wiederholt, bevor du ins Gespräch gehst.
+recap: deutsch/sprachregister-waehlen
+scope: |
+  Wiederholung: Wie man spricht, richtet sich nach Gesprächspartner und Situation. Mit Freunden locker, mit fremden
+  Erwachsenen im Betrieb in Standardsprache und mit „Sie“.
+blocks:
+  - type: text
+    text: |
+      **Sprachregister wählen:** Ich kann je nach Gesprächspartner und Situation die passende Sprache wählen. Ein
+      **Register** ist eine Art zu sprechen, die zu einer Situation passt.
+  - type: table
+    caption: Zwei Register an einem Beispiel.
+    header: ["Situation", "So klingt es"]
+    rows:
+      - ["mit Freunden", "Jo, bin gleich da!"]
+      - ["mit einer fremden Erwachsenen im Betrieb", "Ich komme gleich, einen Moment bitte."]
+  - type: self-test
+    question: Du fragst in der Stadtbücherei eine Mitarbeiterin nach einem Buch. Was passt?
+    options:
+      - text: "„Entschuldigen Sie, wo finde ich die Krimis?“"
+        correct: true
+        info: Höflich, mit „Sie“ und in ganzen Worten.
+      - text: "„Ey, wo sind die Krimis?“"
+        correct: false
+        info: So redet man vielleicht mit Freunden.
+      - text: "„Wäre es Ihnen möglich, mir die Lage der Kriminalromane zu offenbaren?“"
+        correct: false
+        info: So gestelzt spricht niemand, und es klingt fast nach Spott.
+    right: Genau, höflich und natürlich.
+    wrong: Stell dir vor, die Person kennt dich nicht.

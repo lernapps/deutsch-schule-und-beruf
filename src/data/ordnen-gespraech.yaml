@@ -1,0 +1,36 @@
+# Ablauf eines Vorstellungsgesprächs.
+- id: ablauf
+  auftrag: "Junas Gespräch ist durcheinandergeraten."
+  saetze:
+    - { id: gruss, platz: 1, text: "Begrüßung mit Namen und Handschlag", hinweis: "Womit beginnt jede Begegnung?" }
+    - {
+        id: vorstellen,
+        platz: 3,
+        text: "Juna stellt sich kurz vor",
+        hinweis: "Zuerst lernt man sich kennen, dann kommen die Einzelheiten.",
+      }
+    - {
+        id: fragen,
+        platz: 4,
+        text: "Frau Mondschein fragt nach Gründen und Stärken",
+        hinweis: "Erst muss Frau Mondschein wissen, wer Juna ist.",
+      }
+    - {
+        id: eigene,
+        platz: 5,
+        text: "Juna stellt ihre eigenen Fragen",
+        hinweis: "Die eigenen Fragen kommen nach den Fragen des Betriebs.",
+      }
+    - { id: dank, platz: 7, text: "Dank und Verabschiedung", hinweis: "Womit endet ein Gespräch?" }
+    - {
+        id: platz,
+        platz: 2,
+        text: "Juna setzt sich, als Frau Mondschein sie darum bittet",
+        hinweis: "Wann nimmt man Platz?",
+      }
+    - {
+        id: weiter,
+        platz: 6,
+        text: "Juna fragt, wann sie eine Antwort bekommt",
+        hinweis: "Was klärt man, kurz bevor man sich verabschiedet?",
+      }

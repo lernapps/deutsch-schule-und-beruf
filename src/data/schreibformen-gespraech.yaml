@@ -1,0 +1,23 @@
+# Schreibfahrplan (K-01) als Sprechform: Station 3 und 4 tragen den Zusatz „Sprechen“ und „Probe“.
+- id: gespraech
+  name: Vorstellungsgespräch
+  checkliste:
+    - Antworte ich auf die Frage und nenne ein Beispiel?
+    - Passt meine Sprache zu einem Gespräch im Betrieb?
+  auftraege:
+    - {
+        id: juna,
+        anlass: "Juna ist zum Gespräch eingeladen (ausgedacht).",
+        adressat: "Frau Mondschein, Bäckerei Mondschein",
+        schreibform: Vorstellungsgespräch,
+        zusatz: ["Betrieb und Stelle", "Beispiele und Fragen", "Sprechen", "Probe"],
+      }
+  karten:
+    - { id: betrieb, text: "Ich sehe mir an, was die Bäckerei anbietet.", stationen: [1] }
+    - { id: sucht, text: "Ich überlege, was Frau Mondschein über mich wissen will.", stationen: [1] }
+    - { id: beispiele, text: "Ich notiere zu jeder Stärke ein Beispiel.", stationen: [2] }
+    - { id: fragen, text: "Ich schreibe zwei Fragen an den Betrieb auf.", stationen: [2] }
+    - { id: saetze, text: "Ich sage meine Antworten laut in ganzen Sätzen.", stationen: [3] }
+    - { id: nachfragen, text: "Ich spreche deutlich und lasse kurze Pausen.", stationen: [3] }
+    - { id: partner, text: "Ich spiele das Gespräch mit jemandem durch.", stationen: [4] }
+    - { id: aendern, text: "Ich formuliere eine Antwort neu, bei der ich beim Üben hängen blieb.", stationen: [4] }

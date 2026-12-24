@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Was zu einem Referat gehört, kurz wiederholt, bevor du Folien dazu gestaltest.
+recap: deutsch/referat
+scope: |
+  Wiederholung: Für ein Referat sammelt man Informationen, ordnet sie, gliedert sie und trägt frei vor. Folien kommen
+  erst danach: Sie stützen den Vortrag.
+blocks:
+  - type: text
+    text: |
+      **Referat:** Ich kann ein Referat vorbereiten: Informationen sammeln, ordnen, gliedern und frei vortragen.
+  - type: table
+    caption: Vom Stoff zum Vortrag.
+    header: ["Schritt", "Frage"]
+    rows:
+      - ["sammeln", "Was weiß ich und was finde ich heraus?"]
+      - ["ordnen und gliedern", "In welcher Reihenfolge verstehen es die anderen?"]
+      - ["vortragen", "Wie spreche ich frei zu den Leuten?"]
+  - type: self-test
+    question: Was tust du, bevor du die erste Folie gestaltest?
+    options:
+      - text: Ich ordne, was ich sagen will, in eine Reihenfolge.
+        correct: true
+        info: Die Folien folgen der Gliederung, nicht umgekehrt.
+      - text: Ich suche viele schöne Bilder, die ich zeigen kann.
+        correct: false
+        info: Bilder ohne Plan lenken ab.
+      - text: Ich schreibe den ganzen Vortrag Wort für Wort auf die Folien.
+        correct: false
+        info: Dann liest du ab, und die anderen lesen mit.
+    right: Genau, zuerst die Gliederung.
+    wrong: Denk daran, wozu Folien da sind.

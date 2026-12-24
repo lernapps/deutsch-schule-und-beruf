@@ -1,0 +1,126 @@
+# Teile eines Anschreibens von oben nach unten. Alles ist ausgedacht.
+- id: juna
+  auftrag: "Junas Anschreiben ist durcheinander. Ordne die Teile von oben nach unten."
+  saetze:
+    - {
+        id: absender,
+        platz: 1,
+        text: "Juna Berg, Ahornweg 5, 12345 Neustadt, mit Telefonnummer und E-Mail-Adresse",
+        hinweis: "Wer schreibt, steht ganz oben.",
+      }
+    - {
+        id: empfaenger,
+        platz: 2,
+        text: "Bäckerei Mondschein, Frau Mondschein, Marktplatz 3, 12345 Neustadt",
+        hinweis: "Wohin der Brief geht, steht noch vor dem Anliegen.",
+      }
+    - {
+        id: datum,
+        platz: 2,
+        text: "Neustadt, 03.09.2026",
+        hinweis: "Ort und Datum stehen beim Briefkopf, noch vor dem Betreff.",
+      }
+    - {
+        id: betreff,
+        platz: 3,
+        text: "Bewerbung um ein Schülerpraktikum im April 2027",
+        hinweis: "Die Zeile nennt das Thema und steht über der Anrede.",
+      }
+    - {
+        id: anrede,
+        platz: 4,
+        text: "Sehr geehrte Frau Mondschein,",
+        hinweis: "Erst wird die Person angesprochen, dann folgt der Text.",
+      }
+    - {
+        id: text,
+        platz: 5,
+        text: "ich möchte gern Ihre Bäckerei kennenlernen.",
+        hinweis: "Der Text steht zwischen Anrede und Abschied.",
+      }
+    - { id: gruss, platz: 6, text: "Mit freundlichen Grüßen", hinweis: "Sie beendet den Text." }
+    - { id: unterschrift, platz: 7, text: "Juna Berg (mit der Hand)", hinweis: "Sie steht unter der Grußformel." }
+    - { id: anlagen, platz: 8, text: "Anlagen: Lebenslauf, Zeugnis", hinweis: "Was beiliegt, steht ganz unten." }
+- id: leo-brief
+  auftrag: "Leos Brief ist durcheinander. Ordne die Teile von oben nach unten."
+  saetze:
+    - {
+        id: absender,
+        platz: 1,
+        text: "Leo Sommer, Birkenring 8, 12345 Neustadt, Telefon und E-Mail",
+        hinweis: "Wer schreibt, steht ganz oben.",
+      }
+    - {
+        id: empfaenger,
+        platz: 2,
+        text: "Bäckerei Mondschein, Frau Mondschein, Marktplatz 3",
+        hinweis: "Wohin der Brief geht, steht vor dem Anliegen.",
+      }
+    - { id: datum, platz: 2, text: "Neustadt, 05.09.2026", hinweis: "Ort und Datum gehören zum Briefkopf." }
+    - {
+        id: betreff,
+        platz: 3,
+        text: "Schülerpraktikum im April 2027",
+        hinweis: "Was nennt das Thema, noch vor der Anrede?",
+      }
+    - {
+        id: anrede,
+        platz: 4,
+        text: "Sehr geehrte Frau Mondschein,",
+        hinweis: "Erst wird angesprochen, dann folgt der Text.",
+      }
+    - {
+        id: einleitung,
+        platz: 5,
+        text: "auf Ihrer Internetseite habe ich von den Praktika gelesen.",
+        hinweis: "Wie beginnt der Text?",
+      }
+    - {
+        id: hauptteil,
+        platz: 6,
+        text: "Als Kassenwart rechne ich jeden Monat die Beiträge ab.",
+        hinweis: "Erst das Anliegen, dann die Belege.",
+      }
+    - {
+        id: schluss,
+        platz: 7,
+        text: "Über eine Einladung zum Gespräch freue ich mich.",
+        hinweis: "Die Bitte steht am Ende des Textes.",
+      }
+    - { id: gruss, platz: 8, text: "Mit freundlichen Grüßen", hinweis: "Sie beendet den Text." }
+- id: mina-brief
+  auftrag: "Minas Brief ist durcheinander. Ordne die Teile von oben nach unten."
+  saetze:
+    - {
+        id: empfaenger,
+        platz: 1,
+        text: "Bäckerei Mondschein, Frau Mondschein, Marktplatz 3",
+        hinweis: "Der Absender fehlt in diesem Ausschnitt.",
+      }
+    - {
+        id: betreff,
+        platz: 2,
+        text: "Praktikum in der Backstube, April 2027",
+        hinweis: "Was nennt das Thema, noch vor der Anrede?",
+      }
+    - {
+        id: anrede,
+        platz: 3,
+        text: "Sehr geehrte Frau Mondschein,",
+        hinweis: "Erst wird angesprochen, dann folgt der Text.",
+      }
+    - {
+        id: einleitung,
+        platz: 4,
+        text: "beim Zukunftstag habe ich gemerkt, dass mich das Backen begeistert.",
+        hinweis: "Womit führt Mina zum Anliegen?",
+      }
+    - {
+        id: hauptteil,
+        platz: 5,
+        text: "Dort habe ich zwei Stunden lang Törtchen verziert.",
+        hinweis: "Der Beleg folgt auf den Anfang.",
+      }
+    - { id: gruss, platz: 6, text: "Freundliche Grüße", hinweis: "Sie beendet den Text." }
+    - { id: unterschrift, platz: 7, text: "Mina Roth (mit der Hand)", hinweis: "Sie steht unter der Grußformel." }
+    - { id: anlagen, platz: 8, text: "Anlagen: Lebenslauf", hinweis: "Was beiliegt, steht ganz unten." }

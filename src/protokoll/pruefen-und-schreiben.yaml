@@ -1,0 +1,153 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Protokoll prüfen und schreiben
+description: Plane dein Protokoll, finde Mängel und schreib ein eigenes Ergebnisprotokoll.
+competencies: [protokoll]
+scope: |
+  Du planst ein Ergebnisprotokoll mit dem Schreibfahrplan, prüfst Fassungen mit vier Fragen (Kopf, Sachlichkeit,
+  Wiedergabe, Tagesordnung) und schreibst aus einer Mitschrift ein eigenes.
+blocks:
+  - type: section
+    id: plan
+    title: Plane deinen Weg
+    blocks:
+      - type: text
+        text: |
+          Ein Protokoll entsteht in vier Stationen, dem **Schreibfahrplan**: Ziel und Adressat (wer liest, und wozu?), Plan,
+          Schreiben, Überarbeiten. Tipp eine Karte an, dann eine Station.
+      - type: vue-component
+        id: fahrplan-protokoll
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen-protokoll }
+          anzahl: 5
+          texte:
+            aufgabe: "An welche Station gehört jede Karte?"
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+            vorrat: Schritte
+            station: "Station {nr}, {name}, Karten: {n}"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder unten"
+            falsch: "„{karte}“ passt nicht zu {gewaehltName}. Diese Station fragt: {gewaehltFrage} Welche Frage beantwortet die Karte?"
+            unbeantwortet: Leg jede Karte an eine Station.
+        examples:
+          accepted:
+            - { "seed": 1, "answer": { "pruefen": 4, "mitschrift": 2, "kopf": 2, "wozu": 1, "ausformen": 3 } }
+          rejected:
+            - { "seed": 1, "answer": { "pruefen": 1, "mitschrift": 2, "kopf": 2, "wozu": 1, "ausformen": 3 } }
+  - type: section
+    id: regel
+    title: Vier Fragen zum Protokoll
+    blocks:
+      - type: vue-component
+        id: liste-5
+        component: ChecklisteAnzeige
+        props:
+          fragen: { data: checkfragen-protokoll }
+          bisKapitel: 5
+          texte: { data: meldungen }
+        nojs: |
+          Vier Fragen: Steht im Kopf alles Nötige? Steht nur Wichtiges drin, ohne Wertung? Weiß man, wer was tut oder
+          meint, ohne wörtliche Rede und in derselben Zeit? Steht zu jedem Punkt der Tagesordnung das Ergebnis?
+  - type: section
+    id: uebung
+    title: Finde die Mängel
+    blocks:
+      - type: single-choice
+        id: wann-schreiben
+        text: Wann arbeitet Juna ihre Mitschrift am besten aus?
+        options:
+          - text: In einem Monat, wenn alles in Ruhe vorbei ist.
+            correct: false
+            info: Dann weiß sie viele Zusammenhänge nicht mehr.
+          - text: Bald danach, solange die Stichpunkte klar sind.
+            correct: true
+            info: Die Erinnerung ergänzt, was nur angedeutet ist.
+          - text: Vor der Sitzung, damit sie früher fertig ist als alle.
+            correct: false
+            info: Ergebnisse stehen erst nach der Sitzung fest.
+          - text: Gar nicht, die Stichpunkte genügen für Tom.
+            correct: false
+            info: Tom kann Kürzel oft nicht deuten.
+        explanation: Aus Stichpunkten wird bald ein vollständiges Protokoll.
+      - type: vue-component
+        id: protokoll-pruefen
+        component: Checkliste
+        props:
+          fragen: { data: checkfragen-protokoll }
+          vorlagen: { data: checktexte-protokoll }
+          bisKapitel: 5
+          alle: true
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "kopf": { "urteil": "erfuellt" },
+                    "sachlich": { "urteil": "erfuellt" },
+                    "rede": { "urteil": "erfuellt" },
+                    "ablauf": { "urteil": "erfuellt" },
+                  },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "kopf": { "urteil": "nicht-erfuellt", "stellen": [1] },
+                    "sachlich": { "urteil": "erfuellt" },
+                    "rede": { "urteil": "erfuellt" },
+                    "ablauf": { "urteil": "erfuellt" },
+                  },
+              }
+  - type: section
+    id: schreiben
+    title: Jetzt du
+    blocks:
+      - type: text
+        text: |
+          **Mitschrift einer Sitzung der Garten-AG (ausgedacht):** 14.09.2026, 15.00–15.40, Schulgarten. Da: Juna, Leo, Mina,
+          Frau Lorenz. Es fehlt: Sam. Punkte: Beetpflege, Ausflug. „Beete samstags jäten, alle 2 Wochen“, „Juna macht
+          die Liste“, „Ausflug 26.9.?? Leo findet's super“, „Entscheidung nächstes Mal“.
+      - type: open-task
+        id: eigenes-protokoll
+        task: |
+          Schreib das Ergebnisprotokoll mit Kopf. Plane zuerst, schreib dann und prüf es mit den vier Fragen.
+        points:
+          - {
+              text: "Der Kopf nennt Anlass, Zeit, Ort, Anwesende, Fehlende und Protokollführung.",
+              source: /protokoll/kopf-und-formen/#regel,
+            }
+          - {
+              text: "Ich habe nur Ergebnisse und Aufgaben notiert, in der Reihenfolge der Tagesordnung.",
+              source: /protokoll/ergebnisse-und-wiedergabe/#regel,
+            }
+          - {
+              text: "Nichts ist gewertet, niemand wird wörtlich zitiert.",
+              source: /protokoll/ergebnisse-und-wiedergabe/#regel,
+            }
+          - { text: "Am Ende stehen Datum und meine Unterschrift.", source: /protokoll/kopf-und-formen/#regel }
+        solution: |
+          **Anlass:** Sitzung der Garten-AG · 14.09.2026, 15.00 bis 15.40 Uhr, Schulgarten
+
+          **Anwesend:** Juna, Leo, Mina, Frau Lorenz · **Es fehlt:** Sam · **Protokoll:** Juna
+
+          **Tagesordnung:** 1. Beetpflege, 2. Ausflug
+
+          1. Die AG jätet die Beete alle zwei Wochen samstags. Juna führt die Liste.
+          2. Als Termin für den Ausflug ist der 26.09. im Gespräch. Die Entscheidung fällt in der nächsten Sitzung.
+
+          Neustadt, 14.09.2026, Juna Berg
+      - type: text
+        text: |
+          Damit hat Juna alle Stationen geschafft: Lebenslauf, Anschreiben, Gespräch, Praktikum, Vortrag und Protokoll.
+          Jedes Mal half dieselbe Frage: Wer liest oder hört das, und was sucht dieser Mensch?

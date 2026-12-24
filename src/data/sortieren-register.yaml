@@ -1,0 +1,99 @@
+# Sätze im Vorstellungsgespräch. Alle sind ausgedacht.
+- id: register
+  auftrag: "Juna übt Sätze für das Gespräch. Wie klingen sie?"
+  faecher:
+    - { id: locker, name: zu locker }
+    - { id: passt, name: angemessen }
+    - { id: steif, name: zu steif }
+  karten:
+    - {
+        id: l1,
+        fach: locker,
+        text: "Jo, ich hab voll Bock auf Backen.",
+        hinweis: "Würdest du so mit einer Chefin reden?",
+      }
+    - {
+        id: l2,
+        fach: locker,
+        text: "Keine Ahnung, schauen wir mal.",
+        hinweis: "Zeigt der Satz, dass es dir wichtig ist?",
+      }
+    - { id: l3, fach: locker, text: "Kannste das nochmal erklären?", hinweis: "Schau auf die Anrede und die Wortform." }
+    - {
+        id: p1,
+        fach: passt,
+        text: "Könnten Sie mir das bitte noch einmal erklären?",
+        hinweis: "Eine höfliche Bitte mit „Sie“.",
+      }
+    - {
+        id: p2,
+        fach: passt,
+        text: "Ich freue mich, dass ich heute kommen durfte.",
+        hinweis: "Ein klarer, höflicher Satz.",
+      }
+    - {
+        id: p3,
+        fach: passt,
+        text: "Ja, das habe ich schon einmal gemacht.",
+        hinweis: "Kurz und klar, ist das schlecht?",
+        grenzfall: "Kurz ist nicht locker: Ein knapper, vollständiger Satz ist im Gespräch angemessen.",
+      }
+    - {
+        id: s1,
+        fach: steif,
+        text: "Es wäre mir eine außerordentliche Ehre, Ihnen dienen zu dürfen.",
+        hinweis: "Spricht so jemand im Alltag?",
+      }
+    - {
+        id: s2,
+        fach: steif,
+        text: "Hiermit erkläre ich meine vollumfängliche Bereitschaft.",
+        hinweis: "Klingt das nach Gespräch oder nach Amtsblatt?",
+      }
+    - {
+        id: s3,
+        fach: steif,
+        text: "Ich beehre mich, Ihnen meine Kenntnisse darzulegen.",
+        hinweis: "Wie würdest du es einer Erwachsenen im Betrieb sagen?",
+      }
+- id: schritte
+  auftrag: "Von der Begrüßung bis zum Abschied: Wie klingen diese Sätze?"
+  faecher:
+    - { id: locker, name: zu locker }
+    - { id: passt, name: angemessen }
+    - { id: steif, name: zu steif }
+  karten:
+    - {
+        id: a1,
+        fach: passt,
+        text: "Hallo Frau Mondschein, danke für die Einladung.",
+        hinweis: "Name, Dank und ein ganzer Satz: Fehlt etwas?",
+        grenzfall: "„Hallo“ ist gesprochen mit Namen und Dank in Ordnung. Im Brief wäre es zu locker.",
+      }
+    - { id: a2, fach: locker, text: "Okay, passt.", hinweis: "Wie klingt das als Antwort auf ein Angebot?" }
+    - {
+        id: a3,
+        fach: locker,
+        text: "Ich würd gern mal reinschnuppern, so zum Gucken.",
+        hinweis: "Wie ernst klingt der Wunsch?",
+      }
+    - {
+        id: a4,
+        fach: passt,
+        text: "Darf ich fragen, wann ich Bescheid bekomme?",
+        hinweis: "Höflich, klar und mit einer Frage.",
+      }
+    - { id: a5, fach: locker, text: "Tschüss, bis dann!", hinweis: "So verabschiedet man sich von wem?" }
+    - { id: a6, fach: passt, text: "Vielen Dank für das Gespräch. Auf Wiedersehen.", hinweis: "Dank und Gruß." }
+    - {
+        id: a7,
+        fach: steif,
+        text: "Gestatten Sie, dass ich mich ergebenst empfehle.",
+        hinweis: "Sagt das heute jemand?",
+      }
+    - {
+        id: a8,
+        fach: steif,
+        text: "Ich sehe Ihrer geschätzten Rückäußerung mit Freude entgegen.",
+        hinweis: "Sprichst du so oder liest du so?",
+      }

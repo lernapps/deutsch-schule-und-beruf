@@ -1,0 +1,22 @@
+# Schreibfahrplan (K-01) für den tabellarischen Lebenslauf.
+- id: lebenslauf
+  name: Tabellarischer Lebenslauf
+  checkliste:
+    - Sagt jede Angabe etwas über die Person, das der Bäckerei nützt?
+    - Sind die Zeiträume gleich geschrieben, ohne große Lücke und mit dem Neuesten oben?
+  auftraege:
+    - {
+        id: sam,
+        anlass: "Sam möchte ein Schülerpraktikum machen (ausgedacht).",
+        adressat: "Frau Mondschein, Bäckerei Mondschein",
+        schreibform: tabellarischer Lebenslauf,
+      }
+  karten:
+    - { id: leser, text: "Ich überlege, was die Bäckerei über mich wissen will.", stationen: [1] }
+    - { id: zweck, text: "Ich lege fest, wofür ich den Lebenslauf brauche.", stationen: [1] }
+    - { id: sammeln, text: "Ich sammle meine Angaben mit Monat und Jahr.", stationen: [2] }
+    - { id: rubriken, text: "Ich verteile die gesammelten Angaben auf die Rubriken.", stationen: [2] }
+    - { id: tabelle, text: "Ich lege eine Tabelle mit zwei Spalten an.", stationen: [3] }
+    - { id: tippen, text: "Ich tippe die Rubriken mit ihren Einträgen ein.", stationen: [3] }
+    - { id: form, text: "Ich prüfe, ob alle Zeiträume gleich geschrieben sind.", stationen: [4] }
+    - { id: luecken, text: "Ich suche nach Lücken und überflüssigen Angaben.", stationen: [4] }

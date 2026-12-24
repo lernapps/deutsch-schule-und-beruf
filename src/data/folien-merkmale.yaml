@@ -1,0 +1,7 @@
+- { id: menge, name: zu viele Punkte, hinweis: "Wie viele Punkte kann man lesen und gleichzeitig zuhören?" }
+- { id: saetze, name: ganze Sätze statt Stichworte, hinweis: "Würde man das mitlesen, statt zuzuhören?" }
+- { id: klein, name: Schrift zu klein, hinweis: "Kann man das aus der letzten Reihe lesen?" }
+- { id: blass, name: zu wenig Kontrast, hinweis: "Hebt sich die Schrift deutlich vom Hintergrund ab?" }
+- { id: bild, name: Bild passt nicht zum Thema, hinweis: "Hilft das Bild, das Thema zu verstehen?" }
+- { id: quelle, name: Bildquelle fehlt, hinweis: "Weiß man, woher das Bild stammt?" }
+- { id: gedanken, name: zwei Gedanken auf einer Folie, hinweis: "Wie viele Themen nennt die Überschrift?" }

@@ -1,0 +1,110 @@
+# Junas Angaben (Juna ist ausgedacht). Je Aufgabe wählt Dokumentlegen aus jeder `gruppe` eine Fassung.
+- id: juna
+  auftrag: "Junas Lebenslauf: Leg jede Angabe in ihre Rubrik. Zwei Angaben gehören nicht hinein, denk an die Bäckerei. (Juna ist ausgedacht.)"
+  ablenker: 2
+  felder:
+    - { id: person, name: Persönliche Daten, frage: "Wer bist du, und wie erreiche ich dich?" }
+    - { id: schule, name: Schulbildung, frage: "Welche Schulen hast du besucht?" }
+    - {
+        id: praxis,
+        name: Praktika und Erfahrungen,
+        frage: "Was hast du schon in der Arbeitswelt ausprobiert?",
+        anzahl: 1,
+      }
+    - {
+        id: kenntnisse,
+        name: Kenntnisse,
+        frage: "Was kannst du, zum Beispiel am Computer oder in Sprachen?",
+        anzahl: 2,
+      }
+    - {
+        id: interessen,
+        name: Interessen und Engagement,
+        frage: "Was machst du freiwillig in deiner Freizeit, auch für andere?",
+        anzahl: 2,
+      }
+  bausteine:
+    - { id: name, feld: person, text: "Juna Berg", hinweis: "So weiß man, wer schreibt." }
+    - { id: anschrift, feld: person, text: "Ahornweg 5, 12345 Neustadt", hinweis: "Damit kann man dir schreiben." }
+    - {
+        id: geburt,
+        feld: person,
+        text: "geboren am 14.03.2012 in Neustadt",
+        hinweis: "Solche Angaben beschreiben, wer du bist.",
+      }
+    - { id: mail, feld: person, text: "E-Mail: juna.berg@example.org", hinweis: "Darüber kann man dich erreichen." }
+    - { id: telefon, feld: person, text: "Telefon: 01234 567890", hinweis: "Darüber kann man dich erreichen." }
+    - {
+        id: gymnasium,
+        feld: schule,
+        text: "seit 08/2022: Gymnasium Neustadt, Klasse 9b",
+        hinweis: "Hier lernt Juna jeden Schultag.",
+      }
+    - {
+        id: grundschule,
+        feld: schule,
+        text: "08/2018 – 07/2022: Grundschule am Stadtpark",
+        hinweis: "Juna ist dort zur Schule gegangen.",
+      }
+    - {
+        id: englisch,
+        feld: kenntnisse,
+        text: "Englisch: gut in Wort und Schrift",
+        hinweis: "Sprachen zeigen, was du kannst.",
+      }
+    - {
+        id: zeitung,
+        feld: praxis,
+        text: "07/2026: Ferienjob, Zeitungen austragen",
+        hinweis: "Ein Ferienjob ist Arbeit, die Juna schon gemacht hat.",
+      }
+    - {
+        id: franzoesisch,
+        feld: kenntnisse,
+        text: "Französisch: Grundkenntnisse",
+        hinweis: "Sprachen zeigen, was du kannst.",
+      }
+    - {
+        id: backen,
+        feld: interessen,
+        text: "seit 09/2024: sonntags Brot backen mit der Oma",
+        hinweis: "Das macht Juna gern, und es passt zur Bäckerei.",
+      }
+    - { id: text, feld: kenntnisse, text: "Textverarbeitung: sicher", hinweis: "Das ist eine Fähigkeit am Computer." }
+    - {
+        id: kanu,
+        gruppe: freizeit,
+        feld: interessen,
+        text: "seit 09/2021: Kanufahren im Verein",
+        hinweis: "Das macht Juna gern in ihrer Freizeit.",
+      }
+    - {
+        id: trainerin,
+        gruppe: freizeit,
+        feld: interessen,
+        auch: [praxis],
+        text: "seit 03/2025: Trainerin der Kindergruppe im Kanu-Verein",
+        hinweis: "Juna macht das freiwillig für andere.",
+      }
+    - {
+        id: essen,
+        gruppe: spass,
+        text: "Lieblingsessen: Spaghetti mit Zimt",
+        hinweis: "Frau Mondschein will wissen, ob Juna zum Betrieb passt. Sagt diese Angabe etwas dazu?",
+      }
+    - { id: eltern, text: "Beruf des Vaters: Dachdecker", hinweis: "Es geht um Juna, nicht um ihre Familie." }
+    - {
+        id: hamster,
+        gruppe: spass,
+        text: "Mag keine Montage",
+        hinweis: "Sagt das etwas darüber, was Juna kann oder gemacht hat?",
+      }
+    - {
+        id: serie,
+        gruppe: spass,
+        text: "Lieblingsserie: Die Raumpiraten",
+        hinweis: "Sagt das etwas darüber, was Juna kann oder gemacht hat?",
+      }
+    - { id: geschwister, text: "Geschwister: zwei Brüder", hinweis: "Es geht um Juna, nicht um ihre Familie." }
+    - { id: note, text: "Note in Sport: 2", hinweis: "Einzelne Noten stehen im Zeugnis. Braucht die Leserin sie hier?" }
+    - { id: abschluss, feld: schule, text: "angestrebter Abschluss: Abitur 2030", hinweis: "Es geht um die Schule." }

@@ -1,0 +1,106 @@
+# Antworten auf „Was ist deine Schwäche?“ Alle Sätze sind ausgedacht.
+- id: schwaeche
+  auftrag: "Was ist deine Schwäche? Vier ausgedachte Jugendliche antworten."
+  faecher:
+    - { id: ehrlich, name: ehrlich und hilfreich }
+    - { id: geschoent, name: geschönt }
+    - { id: schlecht, name: macht sich schlecht }
+  karten:
+    - {
+        id: leise,
+        fach: ehrlich,
+        text: "Vor Fremden rede ich anfangs leise, deshalb übe ich, zuerst zu grüßen.",
+        hinweis: "Wird eine echte Schwäche genannt und gesagt, was die Person tut?",
+      }
+    - {
+        id: merken,
+        fach: ehrlich,
+        text: "Namen vergesse ich schnell, darum schreibe ich sie mir auf.",
+        hinweis: "Nennt der Satz eine Schwäche und einen Umgang damit?",
+      }
+    - {
+        id: hektik,
+        fach: ehrlich,
+        text: "Bei viel Trubel werde ich hektisch, dann sortiere ich zuerst, was eilt.",
+        hinweis: "Ist die Schwäche echt und der Umgang damit genannt?",
+      }
+    - {
+        id: perfekt,
+        fach: geschoent,
+        text: "Ich bin einfach zu perfektionistisch.",
+        hinweis: "Ist das wirklich eine Schwäche?",
+      }
+    - {
+        id: ungeduld,
+        fach: geschoent,
+        text: "Ich bin zu gründlich, deshalb kontrolliere ich alles doppelt.",
+        hinweis: "Wäre das für den Betrieb wirklich ein Nachteil?",
+      }
+    - { id: keine, fach: geschoent, text: "Mir fällt wirklich keine ein.", hinweis: "Glaubt das jemand?" }
+    - {
+        id: hilfsbereit,
+        fach: geschoent,
+        text: "Ich helfe allen viel zu gern.",
+        hinweis: "Klingt das nach Schwäche oder nach Lob?",
+      }
+    - {
+        id: faul,
+        fach: schlecht,
+        text: "Ich bin eigentlich ziemlich faul und kriege nichts fertig.",
+        hinweis: "Was erfährt man außer, dass sich die Person schlechtmacht?",
+      }
+    - {
+        id: dumm,
+        fach: schlecht,
+        text: "Rechnen kann ich gar nicht, ich bin da echt dumm.",
+        hinweis: "Wird die Person sich selbst gerecht?",
+      }
+    - {
+        id: chaos,
+        fach: schlecht,
+        text: "Bei mir klappt nie was, so bin ich halt.",
+        hinweis: "Sagt der Satz etwas über einen Weg nach vorn?",
+        grenzfall: "„So bin ich halt“ klingt ehrlich, sagt aber: Ich will nichts ändern. Ehrlich und hilfreich ist, wer die Schwäche nennt und sagt, was er tut.",
+      }
+- id: fehlt
+  auftrag: "Frau Mondschein fragt: „Was kannst du gut?“ Fehlt den Antworten etwas, und was?"
+  faecher:
+    - { id: beispiel, name: ein Beispiel fehlt }
+    - { id: betrieb, name: der Bezug zum Betrieb fehlt }
+    - { id: ganz, name: nichts fehlt }
+  karten:
+    - {
+        id: f1,
+        fach: beispiel,
+        text: "Ich bin sehr ordentlich, das ist in einer Backstube sicher wichtig.",
+        hinweis: "Woran sieht man, dass es stimmt?",
+      }
+    - {
+        id: f2,
+        fach: beispiel,
+        text: "Ich kann gut mit Leuten umgehen und freue mich deshalb auf Ihre Kundschaft.",
+        hinweis: "Gibt es etwas, wonach man fragen kann?",
+      }
+    - {
+        id: f3,
+        fach: betrieb,
+        text: "Ich rechne gut, als Kassenwart zähle ich jeden Monat die Beiträge.",
+        hinweis: "Wozu nützt das Frau Mondschein?",
+      }
+    - {
+        id: f4,
+        fach: betrieb,
+        text: "Ich bin geduldig, ich bringe Sechsjährigen das Paddeln bei.",
+        hinweis: "Sagt der Satz, was das der Bäckerei bringt?",
+      }
+    - {
+        id: f5,
+        fach: ganz,
+        text: "Ich rechne gut, als Kassenwart zähle ich die Beiträge. Das hilft mir an Ihrer Kasse.",
+        hinweis: "Antwort, Beispiel und Betrieb: Was ist da?",
+      }
+    - id: f6
+      fach: beispiel
+      text: "Ich liebe Ihre Brötchen und backe bestimmt auch gut."
+      hinweis: "Ist eine Tätigkeit genannt?"
+      grenzfall: "Der Betrieb kommt vor, aber „bestimmt auch gut“ ist eine Hoffnung, kein Beispiel."

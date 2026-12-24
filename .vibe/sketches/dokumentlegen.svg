@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" font-family="sans-serif" font-size="13">
+  <title>Dokumentlegen: leeres Blatt mit Feldern, darunter die Bausteine</title>
+  <rect x="10" y="10" width="340" height="230" fill="none" stroke="#000"/>
+  <g fill="none" stroke="#000" stroke-dasharray="4 3"><rect x="20" y="20" width="320" height="40"/><rect x="20" y="68" width="320" height="50"/><rect x="20" y="126" width="320" height="50"/><rect x="20" y="184" width="320" height="46"/></g>
+  <text x="26" y="36">Persönliche Daten</text><text x="26" y="84">Schulbildung</text><text x="26" y="142">Praktika und Erfahrungen</text><text x="26" y="200">Interessen und Engagement</text>
+  <text x="10" y="262">1. Baustein antippen, 2. Feld antippen. Reihenfolge: ↑ ↓</text>
+  <g fill="none" stroke="#000"><rect x="10" y="274" width="340" height="34"/><rect x="10" y="314" width="340" height="34"/><rect x="10" y="354" width="340" height="34"/></g>
+  <text x="18" y="296">2023 – heute: Gymnasium Neustadt</text><text x="18" y="336">Lieblingsessen: Spaghetti mit Zimt</text><text x="18" y="376">seit 2024: Trainerin im Kanu-Verein</text>
+  <text x="10" y="410">Fach unten: „gehört nicht hinein“</text>
+</svg>

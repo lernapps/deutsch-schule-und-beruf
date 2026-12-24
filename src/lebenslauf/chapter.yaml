@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Lebenslauf
+summary: Was in welche Rubrik kommt, in welcher Reihenfolge es steht und wie du den Lebenslauf prüfst.
+pages: [das-brauchst-du, rubriken, reihenfolge, pruefen-und-schreiben]
+selfAssessment:
+  pages:
+    - exercises:
+        - /lebenslauf/rubriken/#rubriken-legen
+        - /lebenslauf/rubriken/#mail-adresse
+    - exercises:
+        - /lebenslauf/reihenfolge/#eintraege-ordnen
+        - /lebenslauf/reihenfolge/#zeitleiste-reparieren
+    - exercises:
+        - /lebenslauf/pruefen-und-schreiben/#fahrplan-lebenslauf
+        - /lebenslauf/pruefen-und-schreiben/#lebenslauf-pruefen

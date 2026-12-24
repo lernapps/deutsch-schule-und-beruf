@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Die Teile eines sachlichen Briefs, kurz wiederholt, bevor du dich bewirbst.
+recap: deutsch/formeller-brief
+scope: |
+  Wiederholung: Ein sachlicher Brief hat Absender, Ort und Datum, Empfänger, Betreff, Anrede, Text, Grußformel und
+  Unterschrift.
+blocks:
+  - type: text
+    text: |
+      **Sachlicher Brief und E-Mail:** Ich kann einen sachlichen Brief oder eine E-Mail mit Betreff, Anrede und
+      Grußformel schreiben. Ein Bewerbungsschreiben ist ein solcher Brief.
+  - type: table
+    caption: Die Teile eines sachlichen Briefs.
+    header: ["Teil", "Wozu"]
+    rows:
+      - ["Absender", "Die Leserin kann antworten."]
+      - ["Empfänger, Ort und Datum", "Für wen und von wann ist der Brief?"]
+      - ["Betreff", "Das Thema in wenigen Wörtern"]
+      - ["Anrede und Grußformel", "Höflich beginnen und schließen"]
+      - ["Unterschrift", "Du stehst für den Brief ein."]
+  - type: self-test
+    question: Eine E-Mail an ein Amt hat keinen Betreff. Was fehlt der Person, die sie liest?
+    options:
+      - text: Sie sieht nicht auf den ersten Blick, worum es geht.
+        correct: true
+        info: Der Betreff nennt das Thema, noch bevor der Text gelesen ist.
+      - text: Sie weiß nicht, wie lang die Nachricht ist.
+        correct: false
+        info: Die Länge sieht man auch ohne Betreff.
+      - text: Sie kann nicht erkennen, an wen sie antworten soll.
+        correct: false
+        info: Die Antwortadresse steht in jeder E-Mail.
+    right: Genau, dafür ist der Betreff da.
+    wrong: Denk an die Zeile, die man zuerst sieht.

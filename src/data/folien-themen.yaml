@@ -1,0 +1,34 @@
+# Junas Vortrag über ihr Praktikum in der (ausgedachten) Bäckerei Mondschein.
+- id: teig
+  titel: Sauerteig ansetzen
+  stichworte: [Mehl und Wasser mischen, jeden Tag füttern, nach einer Woche backen]
+  saetze:
+    - "Zuerst mischt man Mehl mit Wasser und stellt alles an einen warmen Ort."
+    - "Danach muss man den Teig jeden Tag mit frischem Mehl füttern."
+  viele: [Mehl, Wasser, Glas, warmer Ort, rühren, füttern, Blasen, saurer Geruch]
+  bild: brot
+  fremdesBild: rakete
+  doppelTitel: Sauerteig und Ladenschluss
+  doppelt: [jeden Tag füttern, nach einer Woche backen, Laden schließt um 18 Uhr, Kasse abrechnen]
+- id: ofen
+  titel: Arbeit am Ofen
+  stichworte: [Ofen vorheizen, Bleche einschieben, Zeit mit Uhr prüfen]
+  saetze:
+    - "Bevor die Brote hineinkommen, muss der Ofen richtig heiß vorgeheizt sein."
+    - "Dann schiebt man die Bleche hinein und achtet genau auf die Backzeit."
+  viele: [vorheizen, Bleche, Handschuhe, Dampf, Zeit, Farbe, klopfen, auskühlen]
+  bild: ofen
+  fremdesBild: katze
+  doppelTitel: Ofen und Berufswunsch
+  doppelt: [Ofen vorheizen, Bleche einschieben, später Konditorei, Ausbildung drei Jahre]
+- id: zeiten
+  titel: Mein Tag im Laden
+  stichworte: [Beginn um 6 Uhr, Brote einräumen, Kundschaft bedienen]
+  saetze:
+    - "Mein Tag hat schon um sechs Uhr begonnen, als es draußen noch dunkel war."
+    - "Danach habe ich die Brote in die Regale geräumt und die Kundschaft bedient."
+  viele: [6 Uhr, Schürze, Brote, Regale, Kasse, Grüßen, Wechselgeld, Putzen]
+  bild: brot
+  fremdesBild: ball
+  doppelTitel: Ladentag und Rezepte
+  doppelt: [Beginn um 6 Uhr, Kundschaft bedienen, Roggenbrot mit Sauerteig, Kuchen mit Hefe]

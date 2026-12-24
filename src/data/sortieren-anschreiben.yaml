@@ -1,0 +1,100 @@
+# Sätze für Junas und andere ausgedachte Anschreiben.
+- id: belege
+  auftrag: "Sätze aus Anschreiben: Welche Behauptung ist belegt?"
+  faecher:
+    - { id: belegt, name: mit Beleg }
+    - { id: ohne, name: nur behauptet }
+  karten:
+    - {
+        id: kanu,
+        fach: belegt,
+        text: "Ich leite seit März 2025 die Kindergruppe im Kanu-Verein und bin deshalb gewohnt, Verantwortung zu tragen.",
+        hinweis: "Steht da, was du getan hast, das man nachfragen kann?",
+      }
+    - {
+        id: brot,
+        fach: belegt,
+        text: "Mit meiner Oma backe ich jeden Sonntag Brot, darum kenne ich den Umgang mit Teig.",
+        hinweis: "Steht da eine Tätigkeit, die die Behauptung trägt?",
+      }
+    - {
+        id: frueh,
+        fach: belegt,
+        text: "Beim Zeitungsaustragen bin ich im Sommer jeden Morgen um sechs Uhr losgegangen.",
+        hinweis: "Steht da eine Tätigkeit mit Ort oder Zeit?",
+      }
+    - {
+        id: kasse,
+        fach: belegt,
+        text: "Als Kassenwart im Sportverein rechne ich jeden Monat die Beiträge ab.",
+        hinweis: "Steht da, was du genau machst?",
+      }
+    - {
+        id: team,
+        fach: ohne,
+        text: "Ich bin sehr teamfähig und flexibel.",
+        hinweis: "Was hast du getan, das das zeigt?",
+      }
+    - {
+        id: fleiss,
+        fach: ohne,
+        text: "Fleiß und Motivation sind meine größten Stärken.",
+        hinweis: "Woher weiß die Leserin das?",
+      }
+    - {
+        id: interesse,
+        fach: ohne,
+        text: "Ich habe ein großes Interesse an allem, was mit Ihrem Beruf zu tun hat.",
+        hinweis: "Welche eigene Erfahrung zeigt das Interesse?",
+      }
+    - {
+        id: alle,
+        fach: ohne,
+        text: "Ich bin total zuverlässig, das sagen alle über mich.",
+        hinweis: "Wer sind „alle“, und was hast du getan?",
+        grenzfall: "„Das sagen alle“ klingt nach Beleg, ist aber keiner: Man kann nichts nachfragen. Besser: ein Beispiel, etwa „Ich habe ein Jahr lang keine Trainingsstunde ausfallen lassen“.",
+      }
+- id: absaetze
+  auftrag: "Junas Anschreiben hat drei Teile. Wohin gehört jeder Satz?"
+  faecher:
+    - { id: einleitung, name: Einleitung }
+    - { id: hauptteil, name: Hauptteil }
+    - { id: schluss, name: Schluss }
+  karten:
+    - {
+        id: anzeige,
+        fach: einleitung,
+        text: "Am Marktplatz hängt Ihr Aushang zu den Praktikumsplätzen im April.",
+        hinweis: "Sagt der Satz, wie du auf den Betrieb gekommen bist?",
+      }
+    - {
+        id: zeit,
+        fach: einleitung,
+        text: "Meine Klasse macht vom 12. bis 23. April 2027 ein Schülerpraktikum, und ich möchte es bei Ihnen machen.",
+        hinweis: "Sagt der Satz, worum es geht?",
+      }
+    - {
+        id: backen,
+        fach: hauptteil,
+        text: "Seit zwei Jahren backe ich sonntags mit meiner Oma Brot.",
+        hinweis: "Zeigt der Satz, was du kannst?",
+      }
+    - {
+        id: verein,
+        fach: hauptteil,
+        text: "Als Trainerin im Kanu-Verein habe ich gelernt, ruhig zu bleiben, wenn es lebhaft wird.",
+        hinweis: "Zeigt der Satz, was du mitbringst?",
+      }
+    - {
+        id: gespraech,
+        fach: schluss,
+        text: "Über eine Einladung zu einem Gespräch freue ich mich sehr.",
+        hinweis: "Bittet der Satz um den nächsten Schritt?",
+      }
+    - {
+        id: fragen,
+        fach: schluss,
+        text: "Haben Sie Fragen, erreichen Sie mich nachmittags unter 01234 567890.",
+        hinweis: "Sagt der Satz, wie es weitergeht?",
+        grenzfall: "Der Satz nennt Daten wie der Briefkopf, lädt aber zum nächsten Schritt ein. Deshalb steht er am Schluss.",
+      }

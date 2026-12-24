@@ -1,0 +1,104 @@
+# Einträge einer Rubrik, das Neueste gehört nach oben (platz 1). Alles ist ausgedacht.
+- id: juna-praxis
+  auftrag: "Junas Praktika und Erfahrungen: Bring das Neueste nach oben."
+  saetze:
+    - {
+        id: zeitung,
+        platz: 1,
+        text: "07/2026 Ferienjob, Zeitungen austragen",
+        hinweis: "Welcher Eintrag ist jünger? Vergleiche zuerst das Jahr, dann den Monat.",
+      }
+    - {
+        id: tischlerei,
+        platz: 2,
+        text: "04/2026 Zukunftstag in der Tischlerei Holzwurm",
+        hinweis: "Welcher Eintrag ist jünger? Vergleiche zuerst das Jahr, dann den Monat.",
+      }
+    - {
+        id: fest,
+        platz: 3,
+        text: "09/2025 Aushilfe am Kuchenstand beim Schulfest",
+        hinweis: "Welcher Eintrag ist jünger? Vergleiche zuerst das Jahr, dann den Monat.",
+      }
+    - {
+        id: hof,
+        platz: 4,
+        text: "06/2025 Mithilfe im Hofladen",
+        hinweis: "Welcher Eintrag ist jünger? Vergleiche zuerst das Jahr, dann den Monat.",
+      }
+- id: leo-praxis
+  auftrag: "Leos Praktika und Erfahrungen: Bring das Neueste nach oben."
+  saetze:
+    - {
+        id: gaertnerei,
+        platz: 1,
+        text: "05/2026 Schülerpraktikum in der Gärtnerei Grünblatt",
+        hinweis: "Welcher Eintrag ist jünger? Vergleiche zuerst das Jahr, dann den Monat.",
+      }
+    - {
+        id: eis,
+        platz: 2,
+        text: "07/2025 Ferienjob in der Eisdiele Polarstern",
+        hinweis: "Welcher Eintrag ist jünger? Vergleiche zuerst das Jahr, dann den Monat.",
+      }
+    - {
+        id: feuer,
+        platz: 3,
+        text: "04/2025 Zukunftstag bei der Feuerwehr",
+        hinweis: "Welcher Eintrag ist jünger? Vergleiche zuerst das Jahr, dann den Monat.",
+      }
+    - {
+        id: flohmarkt,
+        platz: 4,
+        text: "11/2024 Aushilfe beim Flohmarkt",
+        hinweis: "Welcher Eintrag ist jünger? Vergleiche zuerst das Jahr, dann den Monat.",
+      }
+- id: mina-engagement
+  auftrag: "Minas Interessen und Engagement: Bring das Neueste nach oben. Es zählt der Beginn."
+  saetze:
+    - {
+        id: sprecherin,
+        platz: 1,
+        text: "seit 08/2025 Klassensprecherin",
+        hinweis: "Vergleiche, wann jede Tätigkeit begonnen hat.",
+      }
+    - {
+        id: sani,
+        platz: 2,
+        text: "02/2024 – 07/2025 Schulsanitätsdienst",
+        hinweis: "Vergleiche, wann jede Tätigkeit begonnen hat.",
+      }
+    - {
+        id: garten,
+        platz: 3,
+        text: "09/2022 – 01/2024 Schulgarten-AG",
+        hinweis: "Vergleiche, wann jede Tätigkeit begonnen hat.",
+      }
+    - {
+        id: chor,
+        platz: 4,
+        text: "08/2019 – 07/2022 Kinderchor",
+        hinweis: "Vergleiche, wann jede Tätigkeit begonnen hat.",
+      }
+- id: toni-gemischt
+  auftrag: "Tonis Praktika und Erfahrungen: Bring das Neueste nach oben. Alles ist aus einem Jahr, achte auf den Monat."
+  saetze:
+    - {
+        id: hofladen,
+        platz: 1,
+        text: "seit 08/2026 samstags Aushilfe im Hofladen",
+        hinweis: "„seit“ läuft noch. Wann hat es begonnen?",
+      }
+    - {
+        id: markt,
+        platz: 2,
+        text: "06/2026 – 07/2026 Ferienjob auf dem Wochenmarkt",
+        hinweis: "Vergleiche, in welchem Monat jeder Eintrag begonnen hat.",
+      }
+    - {
+        id: kita,
+        platz: 3,
+        text: "April 2026 Praktikum in der Kita Sonnenschein",
+        hinweis: "Auch eine abweichend geschriebene Angabe hat einen Monat.",
+      }
+    - { id: basar, platz: 4, text: "02/2026 Aushilfe beim Basar", hinweis: "Welcher Monat kommt im Jahr zuerst?" }

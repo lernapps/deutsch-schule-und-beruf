@@ -1,0 +1,157 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Teilen und vortragen
+description: Eine überladene Folie auf zwei verteilen und den eigenen Vortrag vorbereiten.
+competencies: [praesentation-mit-folien]
+scope: |
+  Eine überladene Folie wird nach Gedanken auf zwei Folien verteilt, Unwichtiges wird gestrichen. Beim Vortrag spricht
+  man frei zu den Zuhörenden und nutzt die Folien nur als Stütze.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zu voll
+    blocks:
+      - type: text
+        text: |
+          Juna hat eine Folie mit acht Stichworten zum Backen und zum Verkaufen. Niemand liest das beim Zuhören.
+      - type: single-choice
+        id: zu-voll
+        text: Was macht sie am besten?
+        options:
+          - text: Sie macht die Schrift kleiner, dann passt alles drauf.
+            correct: false
+            info: Kleine Schrift kann hinten niemand lesen.
+          - text: Sie liest die acht Stichworte schnell vor.
+            correct: false
+            info: Die Folie bleibt voll.
+          - text: Sie teilt die Folie nach Gedanken auf zwei Folien.
+            correct: true
+            info: Jede Folie bekommt einen Gedanken und wenige Punkte.
+          - text: Sie setzt alles in ganze Sätze um, damit es klarer wird.
+            correct: false
+            info: Sätze machen die Folie noch voller.
+        explanation: Ein Gedanke je Folie.
+  - type: section
+    id: regel
+    title: Teilen und sprechen
+    blocks:
+      - type: example
+        title: Aus einer Folie werden zwei
+        blocks:
+          - type: text
+            text: |
+              **Vorher:** „Brot und Laden“ mit sechs Punkten: Mehl mischen, kneten, backen, grüßen, kassieren, einpacken.
+
+              **Nachher:** „Brot backen“ mit Mehl mischen, kneten, backen. „Verkaufen“ mit grüßen, kassieren, einpacken.
+
+              Probe: Passt die Überschrift über alle Punkte? Brauchst du ein „und“, sind es oft zwei Folien.
+      - type: table
+        caption: So bereitet Juna den Vortrag vor.
+        header: ["Station", "Das tut Juna"]
+        rows:
+          - ["Ziel und Adressat", "Die Klasse soll verstehen, was Juna gelernt hat"]
+          - ["Plan", "Gedanken ordnen, je einen pro Folie"]
+          - ["Sprechen", "Frei zu den Leuten reden, Folie nur als Stütze"]
+          - ["Probe", "Laut üben und die Zeit stoppen"]
+  - type: section
+    id: uebung
+    title: Teile und plane
+    blocks:
+      - type: vue-component
+        id: folie-teilen
+        component: Dokumentlegen
+        props:
+          vorlagen: { data: dokumente-folien }
+          texte:
+            aufgabe: Tipp ein Stichwort an und wähle darunter seine Folie.
+            bank: Stichworte der überladenen Folie
+            raus: streichen
+            rausFrage: Was braucht der Vortrag nicht?
+            hierhin: "Wohin?"
+            hoch: nach oben
+            runter: nach unten
+            gelegt: "„{karte}“ liegt jetzt bei {feld}"
+            zurueck: "„{karte}“ liegt wieder unten"
+            leer: leer
+            falsch: "„{karte}“ liegt bei {feld}. Diese Folie beantwortet: {frage} {hinweis}"
+            falschRaus: "„{karte}“ liegt bei {feld}. {hinweis}"
+            fehltRaus: "„{karte}“ ist gestrichen. {hinweis}"
+            ordnung: "Bei {feld} stimmt die Reihenfolge nicht. {hinweis}"
+            unbeantwortet: Leg jedes Stichwort auf eine Folie oder zu „streichen“.
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "backen": ["abwiegen", "ofen", "formen"],
+                    "laden": ["gruessen", "regal", "kasse"],
+                    "raus": ["katze"],
+                  },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "backen": ["ofen", "formen"],
+                    "laden": ["gruessen", "regal", "kasse"],
+                    "raus": ["katze", "abwiegen"],
+                  },
+              }
+      - type: vue-component
+        id: fahrplan-folien
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen-folien }
+          anzahl: 5
+          texte:
+            aufgabe: "An welche Station gehört jede Karte?"
+            anlass: Anlass
+            adressat: Publikum
+            schreibform: Form
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen spreche ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Sprechen, frage: "Wie sage ich es frei und in ganzen Sätzen?" }
+              - { nr: 4, name: Probe, frage: "Was ändere ich nach einem Probelauf?" }
+            vorrat: Schritte
+            station: "Station {nr}, {name}, Karten: {n}"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder unten"
+            falsch: "„{karte}“ passt nicht zu {gewaehltName}. Diese Station fragt: {gewaehltFrage} Welche Frage beantwortet die Karte?"
+            unbeantwortet: Leg jede Karte an eine Station.
+        examples:
+          accepted:
+            - { "seed": 1, "answer": { "kuerzen": 4, "folien": 2, "gliedern": 2, "publikum": 1, "blick": 3 } }
+          rejected:
+            - { "seed": 1, "answer": { "kuerzen": 1, "folien": 2, "gliedern": 2, "publikum": 1, "blick": 3 } }
+  - type: section
+    id: vortrag
+    title: Jetzt du
+    blocks:
+      - type: text
+        text: |
+          Du hältst einen Vortrag von etwa zwei Minuten: **Ein Morgen in der Bäckerei Mondschein** (ausgedacht). Das
+          weißt du: Arbeitsbeginn 6 Uhr, Teig abwiegen, Brote formen, Ofen 250 Grad, ab 7 Uhr Verkauf.
+      - type: open-task
+        id: drei-folien
+        task: |
+          Gestalte drei Folien dazu in einem Programm oder auf Papier. Halt den Vortrag vor einer Person und stopp die
+          Zeit. Schreib auf, was du ändern willst.
+        points:
+          - { text: "Jede Folie hat einen Gedanken und wenige Stichworte.", source: /folien/folien-pruefen/#regel }
+          - { text: "Die Schrift ist groß, der Kontrast stark.", source: /folien/folien-pruefen/#regel }
+          - { text: "Bilder helfen dem Thema und haben eine Quelle.", source: /folien/folien-pruefen/#regel }
+          - { text: "Ich habe frei gesprochen und nicht vorgelesen.", source: /folien/verbessern-und-vortragen/#regel }
+        solution: |
+          **Folie 1: Start um 6 Uhr** · Teig abwiegen · Brote formen
+
+          **Folie 2: Am Ofen** · 250 Grad · Zeit im Blick
+
+          **Folie 3: Im Laden** · Verkauf ab 7 Uhr · Kundschaft begrüßen
+
+          Zu den Bildern steht jeweils „Bild: eigene Zeichnung“.
+
+          Gesprochen zu Folie 1: „Um sechs Uhr ging es für mich los. Zuerst habe ich den Teig abgewogen und dann die Brote
+          geformt.“

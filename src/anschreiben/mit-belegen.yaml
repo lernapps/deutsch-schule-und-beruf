@@ -1,0 +1,178 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Belege statt Behauptungen
+description: Zeig mit Beispielen, was du kannst, und sag, warum du gerade zu diesem Betrieb willst.
+competencies: [bewerbungsschreiben]
+scope: |
+  Im Hauptteil eines Bewerbungsschreibens steht zu jeder Stärke ein Beleg: etwas, das du getan hast und das man
+  nachfragen kann. Die Einleitung sagt, worum es geht und woher du die Stelle kennst. Der Schluss bittet um ein
+  Gespräch.
+blocks:
+  - type: section
+    id: einstieg
+    title: Woher soll sie das wissen?
+    blocks:
+      - type: text
+        text: |
+          Juna hat geschrieben: „Ich bin teamfähig.“ Frau Mondschein fragt sich: **Woher weiß ich, dass das stimmt?**
+      - type: single-choice
+        id: bester-beleg
+        text: |
+          Juna schreibt: „Ich kann gut mit anderen zusammenarbeiten.“ Vier Belege stehen zur Wahl. Welcher trägt genau
+          diese Behauptung?
+        options:
+          - text: "„Im Sommer habe ich jeden Morgen um sechs Uhr allein Zeitungen ausgetragen.“"
+            correct: false
+            info: Eine echte Tätigkeit, aber sie zeigt frühes Aufstehen, nicht Zusammenarbeit.
+          - text: "„Im Kanu-Verein leite ich seit März 2025 zu dritt die Kindergruppe.“"
+            correct: true
+            info: Eine Tätigkeit, die ohne Zusammenarbeit nicht geht und die man nachfragen kann.
+          - text: "„Im Kanu-Verein bin ich seit fünf Jahren Mitglied und gern dabei.“"
+            correct: false
+            info: Mitglied sein sagt noch nicht, was man mit anderen zusammen tut.
+          - text: "„Meine Lehrerin findet, dass ich ein richtiger Teammensch bin.“"
+            correct: false
+            info: Eine fremde Meinung ohne Beispiel ist noch kein Beleg.
+        explanation: Ein Beleg muss zur Behauptung passen, nicht nur wahr sein.
+  - type: section
+    id: regel
+    title: Behauptung und Beleg
+    blocks:
+      - type: definition
+        term: Beleg
+        explanation: Ein Beleg ist eine Tatsache, die zeigt, dass eine Behauptung stimmt, am besten eine eigene Tätigkeit.
+      - type: table
+        caption: Die drei Teile des Textes.
+        header: ["Teil", "Das steht darin"]
+        rows:
+          - ["Einleitung", "worum es geht, woher du die Stelle kennst, warum gerade dieser Betrieb"]
+          - ["Hauptteil", "was du kannst, mit Beleg"]
+          - ["Schluss", "Bitte um ein Gespräch"]
+      - type: table
+        caption: Probe zu jedem Satz über dich. Woher weiß die Leserin das? Kann sie nachfragen?
+        header: ["Nur behauptet", "Belegt"]
+        rows:
+          - ["Ich bin teamfähig.", "Im Kanu-Verein leite ich zu dritt die Kindergruppe."]
+          - ["Ich bin sehr zuverlässig.", "Ich habe ein Jahr lang keine Trainingsstunde ausfallen lassen."]
+      - type: note
+        title: Ein Satz, den viele schreiben
+        blocks:
+          - type: text
+            text: |
+              „Hiermit bewerbe ich mich …“ Die Bundesagentur für Arbeit rät davon ab: Dass du dich bewirbst, steht schon
+              im Betreff. Beginn mit etwas, das nur zu dir und diesem Betrieb passt.
+  - type: section
+    id: uebung
+    title: Finde und verbessere Belege
+    blocks:
+      - type: vue-component
+        id: belege-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-anschreiben }
+          auswahl: belege
+          anzahl: 5
+          texte: &st
+            karte: Wohin gehört dieser Satz?
+            falsch: "„{karte}“ liegt bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Ordne jede Karte einem Fach zu.
+            grenzfall: Ein Grenzfall
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer": { "interesse": "ohne", "alle": "ohne", "brot": "belegt", "frueh": "belegt", "team": "ohne" },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  { "interesse": "belegt", "alle": "ohne", "brot": "belegt", "frueh": "belegt", "team": "ohne" },
+              }
+      - type: matching
+        id: beleg-zuordnen
+        text: Vier ausgedachte Jugendliche behaupten etwas. Welcher Beleg passt zu welcher Behauptung?
+        pairs:
+          - { left: "Ich kann gut rechnen.", right: "Im Verein stimmt die Kasse seit einem Jahr auf den Cent." }
+          - { left: "Ich stehe gern früh auf.", right: "Im Sommer war ich um sechs schon mit den Zeitungen unterwegs." }
+          - {
+              left: "Ich arbeite sorgfältig.",
+              right: "Beim Zukunftstag saß jede Verzierung auf allen vierzig Törtchen.",
+            }
+          - { left: "Ich kann mit Kindern umgehen.", right: "Freitags trainiere ich mit anderen die Sechsjährigen." }
+        distractors:
+          - Das sagen auch meine Freunde.
+          - Ich bin seit fünf Jahren Mitglied im Sportverein.
+          - Meine Lehrerin lobt mich oft.
+        explanation: Ein guter Beleg passt genau zu seiner Behauptung.
+      - type: single-choice
+        id: warum-hier
+        text: Juna will begründen, warum sie gerade zu Mondschein möchte. Welcher Satz passt?
+        options:
+          - text: "„Ihre Bäckerei ist bekannt und beliebt, deshalb möchte ich dorthin.“"
+            correct: false
+            info: Ein Lob, das zu jeder beliebten Bäckerei passt, und nichts über Junas Wunsch.
+          - text: "„Ich möchte viel lernen, und bei Ihnen lernt man sicher eine Menge.“"
+            correct: false
+            info: Das könnte Juna an jeden Betrieb schreiben.
+          - text: "„Sauerteig ist gerade überall im Trend, das habe ich im Netz gelesen.“"
+            correct: false
+            info: Nennt den Sauerteig, aber weder diesen Betrieb noch Junas eigenen Wunsch.
+          - text: "„Sie setzen Ihren Sauerteig selbst an, und genau das möchte ich lernen.“"
+            correct: true
+            info: Etwas Bestimmtes aus dem Betrieb, verbunden mit dem eigenen Wunsch.
+        explanation: Nenn etwas, das nur auf diesen Betrieb zutrifft, und was es mit dir zu tun hat.
+        links:
+          - title: Anschreiben (Bundesagentur für Arbeit)
+            url: "https://www.arbeitsagentur.de/bildung/bewerbung/anschreiben"
+      - type: vue-component
+        id: absaetze-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-anschreiben }
+          auswahl: absaetze
+          anzahl: 6
+          texte: *st
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "anzeige": "einleitung",
+                    "fragen": "schluss",
+                    "gespraech": "schluss",
+                    "zeit": "einleitung",
+                    "backen": "hauptteil",
+                    "verein": "hauptteil",
+                  },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "anzeige": "schluss",
+                    "fragen": "schluss",
+                    "gespraech": "schluss",
+                    "zeit": "einleitung",
+                    "backen": "hauptteil",
+                    "verein": "hauptteil",
+                  },
+              }
+  - type: section
+    id: verbessern
+    title: Jetzt du
+    blocks:
+      - type: text
+        text: |
+          Sam (ausgedacht) schreibt: „Ich bin zuverlässig.“ Du weißt über Sam: Sam kocht freitags für fünf Personen und hat
+          im August 2026 im Hofladen Gemüse verkauft.
+      - type: open-task
+        id: beleg-schreiben
+        task: Mach aus Sams Behauptung ein bis zwei Sätze mit Beleg.
+        points:
+          - { text: "Im Satz steht eine Tätigkeit von Sam.", source: /anschreiben/mit-belegen/#regel }
+          - { text: "Die Leserin könnte danach fragen.", source: /anschreiben/mit-belegen/#regel }
+          - { text: "Ich habe nichts erfunden.", source: /anschreiben/mit-belegen/#regel }
+        solution: |
+          Darauf kann sich meine Familie verlassen: Ich koche jeden Freitag für fünf Personen.

@@ -1,0 +1,61 @@
+# Eine überladene Folie auf zwei Folien verteilen (ausgedacht).
+- id: morgen
+  auftrag: "Junas Folie ist zu voll. Verteil die Stichworte auf zwei Folien und streich, was nicht zum Vortrag gehört."
+  ablenker: 1
+  felder:
+    - { id: backen, name: "Folie 1: In der Backstube", frage: "Wie entsteht das Brot?" }
+    - { id: laden, name: "Folie 2: Im Laden", frage: "Was passiert mit der Kundschaft?" }
+  bausteine:
+    - { id: abwiegen, feld: backen, text: "Teig abwiegen", hinweis: "Das gehört zum Backen." }
+    - { id: formen, feld: backen, text: "Brote formen", hinweis: "Das gehört zum Backen." }
+    - { id: ofen, feld: backen, text: "Brötchen nachbacken", hinweis: "Das gehört zum Backen." }
+    - { id: gruessen, feld: laden, text: "Kundschaft begrüßen", hinweis: "Das geschieht vor der Theke." }
+    - { id: kasse, feld: laden, text: "Wechselgeld geben", hinweis: "Das geschieht an der Kasse." }
+    - { id: regal, feld: laden, text: "Brote ins Regal räumen", hinweis: "Das geschieht dort, wo verkauft wird." }
+    - {
+        id: bus,
+        gruppe: raus,
+        text: "Rezept für Roggenbrot mit allen Mengen",
+        hinweis: "Braucht die Klasse das bei einem kurzen Bericht über den Morgen?",
+      }
+    - {
+        id: katze,
+        gruppe: raus,
+        text: "Was ich später werden will",
+        hinweis: "Gehört das zu „Ein Morgen in der Bäckerei“?",
+      }
+- id: ofen
+  auftrag: "Junas Folie zum Ofen ist zu voll. Verteil die Stichworte auf zwei Folien und streich, was nicht passt."
+  ablenker: 1
+  felder:
+    - { id: backen, name: "Folie 1: Vor dem Backen", frage: "Was geschieht, bevor das Brot im Ofen ist?" }
+    - { id: laden, name: "Folie 2: Während und nach dem Backen", frage: "Was geschieht ab dem Einschieben?" }
+  bausteine:
+    - { id: heizen, feld: backen, text: "Ofen vorheizen", hinweis: "Ist das Brot da schon drin?" }
+    - { id: belegen, feld: backen, text: "Bleche belegen", hinweis: "Ist das Brot da schon drin?" }
+    - { id: ritzen, feld: backen, text: "Teig einschneiden", hinweis: "Teig wird vor dem Backen bearbeitet." }
+    - { id: zeit, feld: laden, text: "Backzeit prüfen", hinweis: "Wann läuft die Zeit?" }
+    - { id: klopfen, feld: laden, text: "Klopfprobe machen", hinweis: "Geklopft wird auf gebackenes Brot." }
+    - { id: kuehlen, feld: laden, text: "Brote auskühlen lassen", hinweis: "Kühlen kommt nach der Hitze." }
+    - { id: beruf, gruppe: raus, text: "Ausbildung dauert drei Jahre", hinweis: "Gehört das zum Ofen?" }
+    - { id: preis, gruppe: raus, text: "Preise der Kuchen", hinweis: "Gehört das zum Ofen?" }
+- id: teig
+  auftrag: "Junas Folie zum Sauerteig ist zu voll. Verteil die Stichworte auf zwei Folien und streich, was nicht passt."
+  ablenker: 1
+  felder:
+    - { id: backen, name: "Folie 1: Ansetzen", frage: "Was braucht der Anfang?" }
+    - { id: laden, name: "Folie 2: Pflegen", frage: "Was tut man an den Tagen danach?" }
+  bausteine:
+    - { id: mischen, feld: backen, text: "Mehl und Wasser mischen", hinweis: "Womit beginnt der Teig?" }
+    - { id: glas, feld: backen, text: "sauberes Glas wählen", hinweis: "Wann braucht man das Gefäß zuerst?" }
+    - { id: warm, feld: backen, text: "warmen Platz suchen", hinweis: "Wo beginnt er zu gehen?" }
+    - {
+        id: fuettern,
+        feld: laden,
+        text: "täglich Mehl und Wasser nachgeben",
+        hinweis: "„Täglich“ heißt: nach dem Anfang.",
+      }
+    - { id: blasen, feld: laden, text: "auf Blasen achten", hinweis: "Blasen zeigen sich erst später." }
+    - { id: riechen, feld: laden, text: "am Geruch prüfen", hinweis: "Sauer riecht er erst nach Tagen." }
+    - { id: miete, gruppe: raus, text: "Miete des Ladens", hinweis: "Gehört das zum Sauerteig?" }
+    - { id: ferien, gruppe: raus, text: "meine Ferienpläne", hinweis: "Gehört das zum Sauerteig?" }

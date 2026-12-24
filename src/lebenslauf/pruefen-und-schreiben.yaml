@@ -1,0 +1,152 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Lebenslauf prüfen und schreiben
+description: Plane mit dem Schreibfahrplan, finde Mängel mit der Checkliste und schreib einen eigenen Lebenslauf.
+competencies: [lebenslauf]
+scope: |
+  Du planst einen tabellarischen Lebenslauf mit dem Schreibfahrplan, prüfst Fassungen mit zwei Fragen (Nützt jede
+  Angabe? Stimmen Form, Lücken und Reihenfolge der Zeiträume?) und schreibst einen Lebenslauf für eine ausgedachte Person.
+blocks:
+  - type: section
+    id: plan
+    title: Plane deinen Weg
+    blocks:
+      - type: text
+        text: |
+          Ein Lebenslauf entsteht in vier Stationen, dem **Schreibfahrplan**: Ziel und Adressat (wer liest, und wozu?), Plan,
+          Schreiben, Überarbeiten. Tipp eine Karte an, dann eine Station.
+      - type: table
+        caption: Junas vier Schritte zum Lebenslauf.
+        header: ["Station", "Das tut Juna"]
+        rows:
+          - ["Ziel und Adressat", "Sie überlegt, was die Bäckerei über sie wissen will."]
+          - ["Plan", "Sie sammelt ihre Angaben mit Monat und Jahr und verteilt sie auf die Rubriken."]
+          - ["Schreiben", "Sie tippt die Tabelle."]
+          - ["Überarbeiten", "Sie prüft Angaben, Zeiträume und Lücken."]
+      - type: vue-component
+        id: fahrplan-lebenslauf
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen-lebenslauf }
+          anzahl: 5
+          texte:
+            aufgabe: "An welche Station gehört jede Karte?"
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+            vorrat: Schritte
+            station: "Station {nr}, {name}, Karten: {n}"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder unten"
+            falsch: "„{karte}“ passt nicht zu {gewaehltName}. Diese Station fragt: {gewaehltFrage} Welche Frage beantwortet die Karte?"
+            unbeantwortet: Leg jede Karte an eine Station.
+        examples:
+          accepted:
+            - { "seed": 1, "answer": { "luecken": 4, "rubriken": 2, "sammeln": 2, "leser": 1, "tippen": 3 } }
+          rejected:
+            - { "seed": 1, "answer": { "luecken": 1, "rubriken": 2, "sammeln": 2, "leser": 1, "tippen": 3 } }
+  - type: section
+    id: regel
+    title: Die zwei Fragen der Checkliste
+    blocks:
+      - type: vue-component
+        id: liste-1
+        component: ChecklisteAnzeige
+        props:
+          fragen: { data: checkfragen }
+          bisKapitel: 1
+          texte: { data: meldungen }
+        nojs: |
+          Zwei Fragen: Sagt jede Angabe etwas über die Person, das der Bäckerei nützt? Sind die Zeiträume gleich
+          geschrieben, ohne große Lücke und mit dem Neuesten oben?
+  - type: section
+    id: uebung
+    title: Finde die Mängel
+    blocks:
+      - type: single-choice
+        id: erst-pruefen
+        text: |
+          Juna hat ihren Lebenslauf fertig getippt. Womit findet sie eine Lücke in der Zeitleiste am sichersten?
+        options:
+          - text: "Sie liest nur die Zeitangaben und vergleicht Ende und nächsten Anfang."
+            correct: true
+            info: So sieht man jeden Sprung, ohne sich im Text zu verlieren.
+          - text: "Sie liest das Blatt einmal schnell ganz durch."
+            correct: false
+            info: Beim schnellen Lesen überspringt man die Daten.
+          - text: "Sie lässt die Rechtschreibprüfung des Programms über den ganzen Text laufen."
+            correct: false
+            info: Die Prüfung findet Schreibfehler, keine fehlenden Monate.
+          - text: "Sie zählt, ob jede Rubrik gleich viele Zeilen hat."
+            correct: false
+            info: Die Zahl der Zeilen sagt nichts über Lücken.
+        explanation: Lies beim Überarbeiten jeweils nur auf eine Sache.
+      - type: vue-component
+        id: lebenslauf-pruefen
+        component: Checkliste
+        props:
+          fragen: { data: checkfragen }
+          vorlagen: { data: checktexte-lebenslauf }
+          bisKapitel: 1
+          alle: true
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { "seed": 1, "answer": { "stelle": { "urteil": "erfuellt" }, "ordnung": { "urteil": "erfuellt" } } }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  { "stelle": { "urteil": "nicht-erfuellt", "stellen": [1] }, "ordnung": { "urteil": "erfuellt" } },
+              }
+  - type: section
+    id: schreiben
+    title: Jetzt du
+    blocks:
+      - type: text
+        text: |
+          **Sam Winter (ausgedacht)** möchte ein Schülerpraktikum in der Bäckerei Mondschein machen. Das weißt du über
+          Sam: wohnt im Kastanienweg 12, 12345 Neustadt, E-Mail sam.winter\@example.org, Telefon 01234 777888. Geboren
+          am 02.05.2011. Seit 08/2021 Realschule Neustadt, Klasse 10a, davor 08/2017 bis 07/2021 Eichenschule. Ferienjob
+          im Hofladen im 08/2026. Zukunftstag in einer Gärtnerei im 04/2026. Kocht seit 03/2025 freitags für die
+          Familie. Spricht Englisch gut. Der Onkel ist Pilot. Sam mag am liebsten Regentage.
+      - type: open-task
+        id: eigener-lebenslauf
+        task: |
+          Schreib Sams Lebenslauf als Tabelle in einem Textverarbeitungsprogramm oder auf Papier. Plane zuerst, schreib
+          dann und prüf ihn mit den zwei Fragen. Deine eigenen Daten brauchst du nicht.
+        points:
+          - {
+              text: "Ich habe die Rubriken mit eigenen Überschriften und jede Angabe in der passenden.",
+              source: /lebenslauf/rubriken/#regel,
+            }
+          - {
+              text: "Der Onkel und die Regentage fehlen, weil sie der Bäckerei nichts über Sam sagen.",
+              source: /lebenslauf/rubriken/#regel,
+            }
+          - {
+              text: "In jeder Rubrik steht das Neueste oben, und alle Zeiträume haben dieselbe Form.",
+              source: /lebenslauf/reihenfolge/#regel,
+            }
+          - {
+              text: "Ich habe Ort, Datum und eine Unterschrift als sichere Wahl darunter gesetzt.",
+              source: /lebenslauf/reihenfolge/#regel,
+            }
+        solution: |
+          **Persönliche Daten:** Sam Winter, Kastanienweg 12, 12345 Neustadt, sam.winter\@example.org, 01234 777888,
+          geboren am 02.05.2011
+
+          **Schulbildung:** angestrebter Abschluss: Mittlerer Schulabschluss 2027 · seit 08/2021 Realschule Neustadt, Klasse 10a · 08/2017 – 07/2021 Eichenschule
+
+          **Praktika und Erfahrungen:** 08/2026 Ferienjob im Hofladen · 04/2026 Zukunftstag in einer Gärtnerei
+
+          **Kenntnisse:** Englisch gut
+
+          **Interessen und Engagement:** seit 03/2025 freitags für die Familie kochen
+
+          Neustadt, 03.09.2026, Sam Winter

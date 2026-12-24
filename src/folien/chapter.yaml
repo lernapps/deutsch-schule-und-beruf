@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Präsentieren mit Folien
+summary: Folien, die den Vortrag stützen, überladene Folien teilen und drei eigene Folien vortragen.
+pages: [das-brauchst-du, folien-pruefen, verbessern-und-vortragen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /folien/folien-pruefen/#beste-folie
+        - /folien/folien-pruefen/#was-stoert
+    - exercises:
+        - /folien/verbessern-und-vortragen/#folie-teilen
+        - /folien/verbessern-und-vortragen/#zu-voll
