@@ -1,0 +1,58 @@
+# Antworten auf „Was ist deine Schwäche?“ Alle Sätze sind ausgedacht.
+- id: schwaeche
+  auftrag: "Was ist deine Schwäche? Vier ausgedachte Jugendliche antworten."
+  faecher:
+    - { id: ehrlich, name: ehrlich und hilfreich }
+    - { id: geschoent, name: geschönt }
+    - { id: schlecht, name: macht sich schlecht }
+  karten:
+    - {
+        id: leise,
+        fach: ehrlich,
+        text: "Vor Fremden rede ich anfangs leise, deshalb übe ich, zuerst zu grüßen.",
+        hinweis: "Wird eine echte Schwäche genannt und gesagt, was die Person tut?",
+      }
+    - {
+        id: merken,
+        fach: ehrlich,
+        text: "Namen vergesse ich schnell, darum schreibe ich sie mir auf.",
+        hinweis: "Nennt der Satz eine Schwäche und einen Umgang damit?",
+      }
+    - {
+        id: hektik,
+        fach: ehrlich,
+        text: "Bei viel Trubel werde ich hektisch, dann sortiere ich zuerst, was eilt.",
+        hinweis: "Ist die Schwäche echt und der Umgang damit genannt?",
+      }
+    - {
+        id: perfekt,
+        fach: geschoent,
+        text: "Ich bin einfach zu perfektionistisch.",
+        hinweis: "Ist das wirklich eine Schwäche?",
+      }
+    - { id: keine, fach: geschoent, text: "Mir fällt wirklich keine ein.", hinweis: "Glaubt das jemand?" }
+    - {
+        id: hilfsbereit,
+        fach: geschoent,
+        text: "Ich helfe allen viel zu gern.",
+        hinweis: "Klingt das nach Schwäche oder nach Lob?",
+      }
+    - {
+        id: faul,
+        fach: schlecht,
+        text: "Ich bin eigentlich ziemlich faul und kriege nichts fertig.",
+        hinweis: "Was erfährt man außer, dass sich die Person schlechtmacht?",
+      }
+    - {
+        id: dumm,
+        fach: schlecht,
+        text: "Rechnen kann ich gar nicht, ich bin da echt dumm.",
+        hinweis: "Wird die Person sich selbst gerecht?",
+      }
+    - {
+        id: chaos,
+        fach: schlecht,
+        text: "Bei mir klappt nie was, so bin ich halt.",
+        hinweis: "Sagt der Satz etwas über einen Weg nach vorn?",
+        grenzfall: "„So bin ich halt“ klingt ehrlich, sagt aber: Ich will nichts ändern. Ehrlich und hilfreich ist, wer die Schwäche nennt und sagt, was er tut.",
+      }

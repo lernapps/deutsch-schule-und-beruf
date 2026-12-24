@@ -1,0 +1,125 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ton treffen und proben
+description: Angemessen, zu locker oder zu steif, und das Probegespräch mit einer zweiten Person.
+competencies: [bewerbungsgespraech]
+scope: |
+  Im Gespräch spricht man in Standardsprache mit „Sie“: nicht zu locker (Jugendsprache, Anrede mit „du“, Abkürzungen)
+  und nicht zu steif (gestelzte Sätze). Dazu gehören Blickkontakt, ausreden lassen und ein ausgeschaltetes Handy.
+blocks:
+  - type: section
+    id: einstieg
+    title: An der Tür
+    blocks:
+      - type: text
+        text: Juna kommt in die Backstube. Frau Mondschein streckt ihr die Hand entgegen.
+      - type: single-choice
+        id: begruessung
+        text: Welche Begrüßung passt?
+        options:
+          - text: "„Hey, na? Alles klar bei dir?“"
+            correct: false
+            info: So grüßt man Freunde. Frau Mondschein wird gesiezt.
+          - text: "„Ich entbiete Ihnen meinen ergebensten Gruß.“"
+            correct: false
+            info: Das klingt wie aus einem alten Buch und fast wie Spott.
+          - text: "„Guten Tag, Frau Mondschein. Ich bin Juna Berg.“"
+            correct: true
+            info: Mit Namen, „Sie“ und in einem normalen Satz.
+          - text: "Sie sagt nichts und wartet, bis sie angesprochen wird."
+            correct: false
+            info: Ein Gruß mit Namen ist der erste Eindruck.
+        explanation: Grüß mit Namen, in ganzen Sätzen und ohne Schnörkel.
+  - type: section
+    id: regel
+    title: Drei Arten zu sprechen
+    blocks:
+      - type: table
+        caption: Dieselbe Bitte in drei Tönen.
+        header: ["Ton", "Beispiel"]
+        rows:
+          - ["zu locker", "Kannste das nochmal sagen?"]
+          - ["angemessen", "Könnten Sie das bitte noch einmal sagen?"]
+          - ["zu steif", "Dürfte ich höflichst um eine abermalige Wiederholung ersuchen?"]
+      - type: text
+        text: |
+          **Angemessen** heißt: so, wie man mit einer Erwachsenen spricht, die man achtet. **Zu steif** wirkt nicht
+          höflicher, sondern auswendig gelernt. Dazu gehören Blickkontakt, ausreden lassen und das Handy aus.
+  - type: section
+    id: uebung
+    title: Hör hin
+    blocks:
+      - type: vue-component
+        id: register-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-register }
+          anzahl: 6
+          texte:
+            karte: Wie klingt dieser Satz im Gespräch?
+            falsch: "„{karte}“ liegt bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Ordne jede Karte einem Fach zu.
+            grenzfall: Ein Grenzfall
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer":
+                  { "s3": "steif", "l2": "locker", "p1": "passt", "l3": "locker", "p3": "passt", "s2": "steif" },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  { "s3": "locker", "l2": "locker", "p1": "passt", "l3": "locker", "p3": "passt", "s2": "steif" },
+              }
+      - type: multiple-choice
+        id: verhalten
+        text: Was tut Leo (ausgedacht) im Gespräch gut?
+        options:
+          - text: Er lässt Frau Mondschein ausreden, bevor er antwortet.
+            correct: true
+            info: So hört er die ganze Frage.
+          - text: Er schaut beim Sprechen auf sein Handy.
+            correct: false
+            info: Das zeigt, dass er woanders ist.
+          - text: Er sieht Frau Mondschein beim Zuhören an.
+            correct: true
+            info: Blickkontakt zeigt Aufmerksamkeit.
+          - text: Er redet ohne Pause, damit keine Stille entsteht.
+            correct: false
+            info: Eine kurze Pause zum Nachdenken ist gut.
+        explanation: Zuhören gehört zum Gespräch genauso wie Antworten.
+  - type: section
+    id: probe
+    title: Jetzt du
+    blocks:
+      - type: text
+        text: |
+          Such dir eine Person zum Üben. Sie spielt Frau Mondschein, du spielst **Sam Winter** (ausgedacht): Sam kocht
+          freitags für fünf Personen und hat im Hofladen Gemüse verkauft. Deine eigenen Daten brauchst du nicht.
+      - type: open-task
+        id: probegespraech
+        task: |
+          Führt das Gespräch drei bis fünf Minuten. Die andere Person fragt: „Warum zu uns?“, „Was ist deine
+          Schwäche?“, „Hast du noch Fragen?“. Danach gibt sie dir eine Rückmeldung. Notiere hier kurz, was du beim
+          zweiten Mal ändern willst.
+        points:
+          - {
+              text: "Ich habe mit Namen begrüßt und durchgehend „Sie“ gesagt.",
+              source: /gespraech/sprache-und-probe/#regel,
+            }
+          - { text: "Jede Antwort hatte ein Beispiel.", source: /gespraech/antworten/#regel }
+          - { text: "Meine Schwäche war echt, und ich habe gesagt, was ich tue.", source: /gespraech/antworten/#regel }
+          - { text: "Ich habe mindestens eine eigene Frage gestellt.", source: /gespraech/vorbereiten/#regel }
+        solution: |
+          **Frau Mondschein:** Warum möchtest du zu uns?
+
+          **Sam:** Ich koche jeden Freitag für fünf Personen und möchte sehen, wie man in einer Backstube für viele plant.
+
+          **Frau Mondschein:** Und eine Schwäche?
+
+          **Sam:** Ich werde hektisch, wenn alles gleichzeitig kommt. Darum schreibe ich mir vorher eine Reihenfolge auf.
+
+          **Frau Mondschein:** Hast du Fragen?
+
+          **Sam:** Ja. Wann beginnt morgens die Arbeit?

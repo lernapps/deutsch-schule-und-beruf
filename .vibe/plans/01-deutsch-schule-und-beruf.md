@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 8 }
+failedChecks: { checks-pass: 10, usable-at-360px: 1 }
 ---
 
 # Plan: deutsch-schule-und-beruf, first version
@@ -203,7 +203,7 @@ Neues Kapitel: Ordner in `src/`, Daten in `src/data/`, Komponenten wiederverwend
       Creator: Orchestrator: Ja, der Rest folgt diesem Muster, nach zwei Korrekturen (Einstiegsfrage: Ferienjob; Interessen dürfen stehen, passende nach vorn).
 - [x] Kapitel 1 Lebenslauf: Wiederholung, reihenfolge, pruefen-und-schreiben
 - [x] Kapitel 2 Anschreiben: vier Seiten
-- [ ] Kapitel 3 Vorstellungsgespräch: vier Seiten
+- [x] Kapitel 3 Vorstellungsgespräch: vier Seiten
 - [ ] Folienpruefer bauen und Kapitel 4 Folien: drei Seiten
 - [ ] Kapitel 5 Protokoll: vier Seiten
 - [ ] Selbsteinschätzung je Kapitel, README, Tests aller Generatoren über viele Seeds

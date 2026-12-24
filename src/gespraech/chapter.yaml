@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Vorstellungsgespräch
+summary: Vorbereiten, auf Fragen antworten, den passenden Ton treffen und mit jemandem proben.
+pages: [das-brauchst-du, vorbereiten, antworten, sprache-und-probe]

@@ -1,0 +1,142 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Auf Fragen antworten
+description: Antwort auf die Frage, ein Beispiel dazu und ein ehrliches Wort zu Schwächen.
+competencies: [bewerbungsgespraech]
+scope: |
+  Eine gute Antwort geht auf die Frage ein, belegt sie mit einem Beispiel und passt zum Betrieb. Auf die Frage nach
+  einer Schwäche antwortet man ehrlich, ohne sie zu beschönigen und ohne sich schlechtzumachen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Die erste Frage
+    blocks:
+      - type: text
+        text: |
+          Dienstag, 15 Uhr. Frau Mondschein fragt: „Warum möchtest du zu uns?“
+      - type: single-choice
+        id: warum-zu-uns
+        text: Welche Antwort von Juna passt am besten?
+        options:
+          - text: "„Weil ich noch keinen Platz habe und Sie welche anbieten.“"
+            correct: false
+            info: Ehrlich, aber es klingt, als sei ihr der Betrieb egal.
+          - text: "„Backen ist toll, und bei Ihnen ist es bestimmt auch toll.“"
+            correct: false
+            info: Freundlich, aber ohne ein Beispiel oder etwas Bestimmtes vom Betrieb.
+          - text: "„Ich backe sonntags Brot und möchte sehen, wie Sie Sauerteig machen.“"
+            correct: true
+            info: Ein Beispiel von Juna und etwas Bestimmtes vom Betrieb.
+          - text: "„Das steht alles in meinem Anschreiben, das haben Sie ja gelesen.“"
+            correct: false
+            info: Im Gespräch wird die Antwort noch einmal erwartet, gern mit eigenen Worten.
+        explanation: Auf die Frage antworten, ein Beispiel nennen, den Betrieb einbeziehen.
+  - type: section
+    id: regel
+    title: So ist eine Antwort gebaut
+    blocks:
+      - type: table
+        caption: Drei Schritte für jede Antwort.
+        header: ["Schritt", "Frage", "Beispiel"]
+        rows:
+          - ["Antwort", "Was ist die Antwort?", "Ich arbeite gern mit Menschen."]
+          - ["Beispiel", "Woran sieht man das?", "Ich leite mit anderen die Kindergruppe im Kanu-Verein."]
+          - ["Betrieb", "Wozu nützt es hier?", "Darum freue ich mich auch auf die Kundschaft."]
+      - type: example
+        title: Eine schwierige Frage
+        blocks:
+          - type: text
+            text: |
+              „Was ist deine Schwäche?“ Leo sagt: „Vor Fremden rede ich am Anfang leise. Deshalb übe ich, als Erster zu
+              grüßen.“ Das ist ehrlich: Er nennt eine echte Schwäche und sagt, was er tut. Er sagt weder, er habe keine,
+              noch macht er sich schlecht.
+  - type: section
+    id: uebung
+    title: Antworten wählen
+    blocks:
+      - type: single-choice
+        id: schwaeche
+        text: Juna wird nach ihrer Schwäche gefragt. Welche Antwort ist ehrlich, ohne sie zu schönen oder sich abzuwerten?
+        options:
+          - text: "„Eigentlich habe ich keine Schwächen, da fällt mir nichts ein.“"
+            correct: false
+            info: Niemand glaubt das, und es wirkt, als denke Juna nicht nach.
+          - text: "„Meine Schwäche ist, dass ich immer viel zu fleißig bin.“"
+            correct: false
+            info: Das ist eine Stärke, die als Schwäche verkleidet ist.
+          - text: "„Ich bin ein totaler Chaot, bei mir geht alles schief.“"
+            correct: false
+            info: So macht Juna sich selbst schlecht, ohne zu sagen, was sie tut.
+          - text: "„Ich vergesse manchmal Kleinigkeiten, darum schreibe ich sie auf.“"
+            correct: true
+            info: Eine echte Schwäche und was Juna dagegen tut.
+        explanation: Ehrlich heißt, eine echte Schwäche zu nennen und zu zeigen, wie du mit ihr umgehst.
+      - type: vue-component
+        id: schwaechen-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-schwaeche }
+          anzahl: 5
+          texte:
+            karte: Wie klingt diese Antwort auf „Was ist deine Schwäche?“
+            falsch: "„{karte}“ liegt bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Ordne jede Karte einem Fach zu.
+            grenzfall: Ein Grenzfall
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "merken": "ehrlich",
+                    "dumm": "schlecht",
+                    "perfekt": "geschoent",
+                    "chaos": "schlecht",
+                    "hektik": "ehrlich",
+                  },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "merken": "schlecht",
+                    "dumm": "schlecht",
+                    "perfekt": "geschoent",
+                    "chaos": "schlecht",
+                    "hektik": "ehrlich",
+                  },
+              }
+      - type: matching
+        id: frage-antwort
+        text: Frau Mondschein stellt Juna vier Fragen. Welche Antwort passt zu welcher?
+        pairs:
+          - {
+              left: "„Erzähl mir etwas über dich.“",
+              right: "„Ich bin in der 9. Klasse, backe gern und trainiere im Kanu-Verein.“",
+            }
+          - {
+              left: "„Wie stellst du dir das frühe Aufstehen vor?“",
+              right: "„Das kenne ich vom Zeitungsaustragen um sechs Uhr.“",
+            }
+          - { left: "„Was machst du, wenn viel los ist?“", right: "„Ich bleibe ruhig und frage, was zuerst dran ist.“" }
+          - { left: "„Hast du noch Fragen an mich?“", right: "„Ja, wann beginnt morgens die Arbeit?“" }
+        distractors:
+          - "„Keine Ahnung, Hauptsache Ferien.“"
+        explanation: Jede Antwort nimmt auf, was gefragt ist.
+      - type: single-choice
+        id: nicht-verstanden
+        text: Juna versteht eine Frage nicht genau. Was tut sie?
+        options:
+          - text: Sie nickt und antwortet auf gut Glück irgendetwas.
+            correct: false
+            info: Die Antwort geht oft an der Frage vorbei.
+          - text: Sie fragt höflich nach, was genau gemeint ist.
+            correct: true
+            info: Nachfragen zeigt, dass sie zuhört und es richtig machen will.
+          - text: Sie schweigt und wartet, bis die Frage vergessen ist.
+            correct: false
+            info: Schweigen wirkt, als wolle sie nicht antworten.
+          - text: Sie wechselt schnell zu einem Thema, das sie besser kennt.
+            correct: false
+            info: Das merkt Frau Mondschein, und ihre Frage bleibt offen.
+        explanation: Nachfragen ist besser als raten.

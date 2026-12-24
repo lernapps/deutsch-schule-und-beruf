@@ -1,0 +1,120 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sich vorbereiten
+description: Die Schritte vor einem Vorstellungsgespräch, die eigenen Fragen und der Ablauf.
+competencies: [bewerbungsgespraech]
+scope: |
+  Vor einem Vorstellungsgespräch informiert man sich über den Betrieb, überlegt sich Antworten mit Beispielen und
+  eigene Fragen, und probt. Das Gespräch läuft meist so ab: Begrüßung, Vorstellen, Fragen des Betriebs, eigene Fragen,
+  Abschluss mit Dank. Findet es per Video statt, prüft man vorher Ton, Bild und Ort.
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Einladung
+    blocks:
+      - type: text
+        text: |
+          Juna bekommt eine E-Mail: „Liebe Juna, komm bitte am Dienstag um 15 Uhr zu einem kurzen Gespräch. Viele Grüße,
+          Frau Mondschein, Bäckerei Mondschein“ (ausgedacht).
+      - type: single-choice
+        id: zuerst
+        text: Juna hat noch eine Woche. Womit fängt sie am besten an?
+        options:
+          - text: Sie lernt einen Satz über ihre Stärken auswendig.
+            correct: false
+            info: Ohne den Betrieb zu kennen, passt der Satz vielleicht nicht.
+          - text: Sie informiert sich, was die Bäckerei macht und wen sie sucht.
+            correct: true
+            info: Daraus folgt, welche Beispiele und Fragen passen.
+          - text: Sie sucht sich am Abend vorher ein neues Outfit aus.
+            correct: false
+            info: Kleidung ist wichtig, aber nicht der erste Schritt.
+          - text: Sie wartet, denn man kann sich darauf nicht vorbereiten.
+            correct: false
+            info: Man kann viel vorbereiten, auch wenn man die Fragen nicht genau kennt.
+        explanation: Zuerst klärt man, mit wem man spricht und was die Person sucht.
+  - type: section
+    id: regel
+    title: Vier Stationen bis zum Gespräch
+    blocks:
+      - type: table
+        caption: Junas Plan bis Dienstag.
+        header: ["Station", "Das tut Juna"]
+        rows:
+          - ["Ziel und Adressat", "Betrieb kennenlernen, überlegen, was Frau Mondschein wissen will"]
+          - ["Plan", "Beispiele zu ihren Stärken und zwei eigene Fragen notieren"]
+          - ["Sprechen", "Antworten laut in ganzen Sätzen formulieren"]
+          - ["Probe", "Mit jemandem üben und ändern, was stockt"]
+      - type: note
+        title: Gespräch per Video
+        blocks:
+          - type: text
+            text: |
+              Prüfe vorher Ton und Bild, such einen ruhigen Ort und schau beim Antworten in die Kamera.
+  - type: section
+    id: uebung
+    title: Plane und prüfe
+    blocks:
+      - type: vue-component
+        id: fahrplan-gespraech
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen-gespraech }
+          anzahl: 5
+          texte:
+            aufgabe: "An welche Station gehört jede Karte?"
+            anlass: Anlass
+            adressat: Gegenüber
+            schreibform: Form
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Mit wem spreche ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Was ändere ich nach einem Probelauf?" }
+            vorrat: Schritte
+            station: "Station {nr}, {name}, Karten: {n}"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder unten"
+            falsch: "„{karte}“ passt nicht zu {gewaehltName}. Diese Station fragt: {gewaehltFrage} Welche Frage beantwortet die Karte?"
+            unbeantwortet: Leg jede Karte an eine Station.
+        examples:
+          accepted:
+            - { "seed": 1, "answer": { "aendern": 4, "fragen": 2, "beispiele": 2, "betrieb": 1, "nachfragen": 3 } }
+          rejected:
+            - { "seed": 1, "answer": { "aendern": 1, "fragen": 2, "beispiele": 2, "betrieb": 1, "nachfragen": 3 } }
+      - type: vue-component
+        id: ablauf-ordnen
+        component: Ordnen
+        props:
+          runden: { data: ordnen-gespraech }
+          texte:
+            frage: "Ordne den Ablauf des Gesprächs."
+            hoch: nach oben
+            runter: nach unten
+            falsch: "„{karte}“ steht zu früh. {hinweis}"
+            unbeantwortet: Bring die Schritte in eine Reihenfolge.
+        examples:
+          accepted:
+            - { "seed": 1, "answer": ["gruss", "vorstellen", "fragen", "eigene", "dank"] }
+          rejected:
+            - { "seed": 1, "answer": ["dank", "vorstellen", "eigene", "fragen", "gruss"] }
+      - type: multiple-choice
+        id: eigene-fragen
+        text: Am Ende fragt Frau Mondschein, ob Juna noch Fragen hat. Welche Fragen zeigen echtes Interesse?
+        options:
+          - text: "„Wobei darf ich in den zwei Wochen mithelfen?“"
+            correct: true
+            info: Juna will wissen, was sie tun und lernen kann.
+          - text: "„Wann ist endlich Feierabend?“"
+            correct: false
+            info: Das klingt, als wolle sie schnell wieder gehen.
+          - text: "„Wie setzen Sie den Sauerteig an?“"
+            correct: true
+            info: Eine Frage zum Handwerk, die zum Betrieb passt.
+          - text: "„Gibt es hier auch Freibrot für mich?“"
+            correct: false
+            info: Es geht zuerst darum, was Juna selbst geben will.
+        explanation: Gute Fragen drehen sich um Arbeit, Aufgaben und den Betrieb.
+        links:
+          - title: Vorstellungsgespräch (Bundesagentur für Arbeit)
+            url: "https://www.arbeitsagentur.de/bildung/bewerbung/bewerbungsgespraech"
