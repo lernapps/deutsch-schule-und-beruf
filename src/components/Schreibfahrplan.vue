@@ -190,7 +190,7 @@ function taste(e: KeyboardEvent): void {
 
 .fahrplan-auftrag {
   display: grid;
-  grid-template-columns: auto 1fr;
+  grid-template-columns: auto minmax(0, 1fr);
   gap: 0.25rem 0.75rem;
   margin: 0 0 1rem;
   padding: 0.75rem;
@@ -205,6 +205,8 @@ function taste(e: KeyboardEvent): void {
 
 .fahrplan-auftrag dd {
   margin: 0;
+  overflow-wrap: anywhere;
+  hyphens: auto;
 }
 
 .fahrplan-label {
