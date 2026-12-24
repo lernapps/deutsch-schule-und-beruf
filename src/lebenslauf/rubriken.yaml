@@ -13,36 +13,53 @@ blocks:
     blocks:
       - type: text
         text: |
-          Juna ist ausgedacht und möchte im April ein Schülerpraktikum in der Bäckerei Mondschein machen. Frau
-          Mondschein bekommt viele Bewerbungen und liest jede nur kurz. Deshalb schickt Juna einen **Lebenslauf**
-          mit: eine Seite, auf der in kurzen Zeilen steht, was Juna bisher gemacht hat und kann.
+          Juna möchte im April ein Schülerpraktikum in der Bäckerei Mondschein machen. Frau Mondschein bekommt viele
+          Bewerbungen und liest jede nur kurz. Deshalb schickt Juna einen **tabellarischen Lebenslauf** mit: eine
+          Tabelle, in der links steht, wann etwas war, und rechts, was es war.
       - type: single-choice
         id: was-sucht-sie
-        text: Frau Mondschein hat nur wenig Zeit. Wie sollte Junas Lebenslauf aussehen, damit sie alles schnell findet?
+        text: Frau Mondschein sucht das letzte Praktikum. In welcher Fassung findet sie es am schnellsten, und warum?
+        material:
+          - type: table
+            caption: "Fassung A: ein Absatz"
+            header: ["Text"]
+            rows:
+              - [
+                  "Ich bin zuerst in die Grundschule gegangen und dann aufs Gymnasium. In den Ferien habe ich Zeitungen ausgetragen.",
+                ]
+          - type: table
+            caption: "Fassung B: eine Tabelle"
+            header: ["Wann", "Was"]
+            rows:
+              - ["07/2026", "Ferienjob: Zeitungen austragen"]
+              - ["seit 08/2022", "Gymnasium Neustadt"]
         options:
-          - text: Ein langer Text, der Junas Leben von Geburt an erzählt
+          - text: Fassung A, weil ganze Sätze höflicher klingen und mehr erzählen
             correct: false
-            info: In einem langen Text muss man suchen. Frau Mondschein will auf einen Blick finden.
-          - text: Eine Tabelle mit Überschriften und kurzen Zeilen
+            info: Höflich ist gut, aber im Absatz muss man jedes Wort lesen, um eine Jahreszahl zu finden.
+          - text: Fassung B, weil jede Angabe eine eigene Zeile mit Datum hat
             correct: true
-            info: Überschriften führen das Auge, und kurze Zeilen liest man schnell.
-          - text: Eine Liste aller Dinge, die Juna mag, in beliebiger Folge
+            info: Die Augen springen die Datumsspalte entlang und bleiben bei der gesuchten Zeile stehen.
+          - text: Fassung A, weil darin auch die Grundschule genannt wird
             correct: false
-            info: Was Juna mag, sagt wenig darüber, was Juna kann. Ohne Überschriften findet man nichts.
-          - text: Ein Blatt voller Bilder und Aufkleber, damit er auffällt
+            info: Die Grundschule könnte auch in einer Tabelle stehen. Sie ist nicht der Grund für das schnelle Finden.
+          - text: Fassung B, weil sie ohne Wörter auskommt und nur Zahlen zeigt
             correct: false
-            info: Schmuck lenkt ab. Gesucht sind Angaben, die man schnell findet.
-        explanation: "Ein **tabellarischer Lebenslauf** ist eine Tabelle: links steht, wann oder was, rechts die Angabe."
+            info: Die Tabelle hat Wörter in der zweiten Spalte. Zahlen allein sagen nichts.
+        explanation: Eine Tabelle zeigt, wo die nächste Angabe steht, ohne dass man alles lesen muss.
   - type: section
     id: regel
-    title: Jede Rubrik beantwortet eine Frage
+    title: Die Rubriken und zwei Prüffragen
     blocks:
       - type: definition
         term: Rubrik
         explanation: Eine Rubrik ist ein Abschnitt mit eigener Überschrift, zum Beispiel „Schulbildung“.
+      - type: definition
+        term: Engagement
+        explanation: Engagement heißt, dass du dich freiwillig für andere einsetzt, zum Beispiel im Verein.
       - type: table
-        caption: Wer den Lebenslauf liest, sucht in jeder Rubrik eine Antwort.
-        header: ["Rubrik", "Frage der Leserin"]
+        caption: Wer den Lebenslauf liest, hier Frau Mondschein, sucht in jeder Rubrik eine Antwort.
+        header: ["Rubrik", "Ihre Frage"]
         rows:
           - ["Persönliche Daten", "Wer bist du, und wie erreiche ich dich?"]
           - ["Schulbildung", "Welche Schulen hast du besucht?"]
@@ -51,40 +68,100 @@ blocks:
           - ["Interessen und Engagement", "Was machst du freiwillig?"]
       - type: text
         text: |
-          Die Probe lautet deshalb: **Beantwortet die Angabe eine dieser Fragen?** Wenn ja, kommt sie in die passende
-          Rubrik. Wenn nein, lässt du sie weg.
+          Prüfe jede Angabe mit zwei Fragen. **Beantwortet sie eine der fünf Fragen?** Und **hilft sie bei genau dieser
+          Stelle?** Erst wenn beides stimmt, kommt sie in die passende Rubrik. Für eine Bäckerei zählt, dass du gern
+          backst oder früh aufstehen kannst. Die Reihenfolge in einer Rubrik lernst du auf der nächsten Seite.
       - type: example
-        title: Die Probe an zwei Angaben
+        title: Die zwei Prüffragen an drei Angaben
         blocks:
           - type: text
             text: |
-              Leo (ausgedacht) hat in den Ferien Zeitungen ausgetragen. Das beantwortet die Frage nach der
-              Arbeitswelt, also: Praktika und Erfahrungen.
+              Leo (ausgedacht) hat ein Praktikum in einer Gärtnerei gemacht. Beides stimmt: Praktika und Erfahrungen.
 
-              Leo schläft gern lange. Das beantwortet keine Frage, also: weglassen.
+              Leo schläft gern lange. Keine der Fragen passt: weglassen.
+
+              Leo spielt am liebsten Strategiespiele. Das sagt, was er freiwillig macht, hilft in einer Bäckerei aber
+              nicht: weglassen.
       - type: note
-        title: Typische Fehler
+        title: Darauf achten viele nicht
         blocks:
           - type: text
             text: |
-              Privates, das nichts über dich als Praktikantin oder Praktikanten sagt, lenkt ab: Lieblingsessen,
-              Haustiere, die Berufe der Eltern. Ein **Foto** ist kein Muss. Die E-Mail-Adresse sollte ernst klingen,
-              am besten dein Name.
+              Die Berufe der Eltern braucht niemand. Die E-Mail-Adresse sollte sachlich klingen, am besten Vorname und
+              Nachname. Ein **Foto** ist freiwillig.
   - type: section
     id: uebung
-    title: Junas Lebenslauf füllen
+    title: Prüfe und fülle
     blocks:
+      - type: single-choice
+        id: mail-adresse
+        text: Mina Roth (ausgedacht) hat vier Adressen. Ihre Mutter heißt Sabine. Welche gehört in Minas Lebenslauf?
+        options:
+          - text: mina.roth-kuschel@example.org
+            correct: false
+            info: Der Zusatz „kuschel“ passt zu Freunden, nicht zu einer Bewerbung.
+          - text: sabine.roth@example.org
+            correct: false
+            info: Die Adresse gehört der Mutter. Der Betrieb schreibt dann nicht an Mina.
+          - text: mina.roth@example.org
+            correct: true
+            info: Vorname und Nachname, ohne Zusatz. So erkennt man, wer schreibt.
+          - text: m_r_2012@example.org
+            correct: false
+            info: Aus Kürzeln und einer Zahl erkennt man nicht, wer schreibt.
+        explanation: Eine eigene Adresse aus Vor- und Nachname ist die sichere Wahl.
+      - type: multiple-choice
+        id: nicht-rein
+        text: |
+          Leo (ausgedacht) bewirbt sich um ein Praktikum in der Bäckerei. Welche Angaben helfen Frau Mondschein und
+          gehören in seinen Lebenslauf?
+        options:
+          - text: "Backt seit zwei Jahren jeden Sonntag mit der Oma Brot"
+            correct: true
+            info: Ein Interesse, das genau zur Stelle passt.
+          - text: "Sammelt Bilder von Sportwagen"
+            correct: false
+            info: Freizeit, aber ohne Bezug zur Bäckerei.
+          - text: "Seit 2025 Kassenwart im Sportverein"
+            correct: true
+            info: Zeigt Verantwortung und Umgang mit Geld. Das hilft an der Theke.
+          - text: "Hat eine Tante, die Zahnärztin ist"
+            correct: false
+            info: Das sagt nichts über Leo selbst.
+        explanation: Es zählt, was über dich etwas sagt und bei dieser Stelle hilft.
+      - type: single-choice
+        id: foto
+        text: |
+          Juna will ein Urlaubsfoto mit Sonnenbrille beilegen. „Ohne Foto wird man aussortiert“, sagt ihre Freundin.
+          Was rätst du Juna?
+        options:
+          - text: Ein Foto ist freiwillig. Wenn, dann ein passendes, sonst keins.
+            correct: true
+            info: So rät es auch die Bundesagentur für Arbeit, die bei der Berufswahl hilft. Ein Urlaubsfoto passt nicht.
+          - text: Sie muss ein Foto beilegen, aber ein Urlaubsfoto ist in Ordnung.
+            correct: false
+            info: Es gibt keine Pflicht. Und ein Urlaubsfoto passt nicht zu einer Bewerbung.
+          - text: Fotos sind verboten, das Blatt wird sonst zurückgeschickt.
+            correct: false
+            info: Verboten ist ein Foto nicht.
+          - text: Die Freundin hat recht, ein Foto ist bei Praktika Pflicht.
+            correct: false
+            info: Auch für ein Praktikum gibt es keine Pflicht zum Foto.
+        explanation: Ein Foto kann dabei sein, muss aber nicht.
+        links:
+          - title: Lebenslauf (Bundesagentur für Arbeit)
+            url: "https://www.arbeitsagentur.de/bildung/bewerbung/lebenslauf"
       - type: vue-component
         id: rubriken-legen
         component: Dokumentlegen
         props:
           vorlagen: { data: dokumente-rubriken }
           texte:
-            aufgabe: Tipp eine Angabe an und dann „hierhin“. Jede Angabe braucht einen Platz.
+            aufgabe: Tipp eine Angabe an und wähle darunter ihren Platz.
             bank: Junas Angaben
             raus: gehört nicht hinein
             rausFrage: Was beantwortet keine Frage der Leserin?
-            hierhin: hierhin
+            hierhin: "Wohin?"
             hoch: nach oben
             runter: nach unten
             gelegt: "„{karte}“ liegt jetzt in {feld}"
@@ -97,73 +174,28 @@ blocks:
             unbeantwortet: Leg jede Angabe in eine Rubrik oder zu „gehört nicht hinein“.
         examples:
           accepted:
-            - seed: 1
-              answer:
-                person: [mail, telefon]
-                schule: [gymnasium, grundschule]
-                praxis: [zeitung]
-                kenntnisse: [englisch, franzoesisch]
-                interessen: [trainerin]
-                raus: [hamster, eltern]
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "kenntnisse": ["spanisch", "text"],
+                    "interessen": ["trainerin"],
+                    "person": ["mail", "geburt", "telefon", "anschrift", "name"],
+                    "raus": ["hamster", "essen"],
+                    "schule": ["gymnasium", "grundschule"],
+                    "praxis": ["zeitung"],
+                  },
+              }
           rejected:
-            - seed: 1
-              answer:
-                person: [mail, telefon]
-                schule: [gymnasium, grundschule]
-                kenntnisse: [englisch, franzoesisch]
-                interessen: [trainerin]
-                raus: [hamster, eltern, zeitung]
-      - type: single-choice
-        id: mail-adresse
-        text: Junas Freundin Mina (ausgedacht) hat vier E-Mail-Adressen. Welche gehört in ihren Lebenslauf?
-        options:
-          - text: kuschelmaus2011@example.org
-            correct: false
-            info: Ein Spitzname mit Zahlen wirkt wie für Freunde, nicht für eine Bewerbung.
-          - text: chef.der.klasse@example.org
-            correct: false
-            info: Die Adresse klingt wie ein Scherz. Eine Leserin weiß auch nicht, wer schreibt.
-          - text: mina.roth@example.org
-            correct: true
-            info: Vorname und Nachname, sachlich. So erkennt man, wer schreibt.
-          - text: gamerqueen-ohne-gnade@example.org
-            correct: false
-            info: Die Adresse stellt Mina als Spielerin vor, das sagt hier nichts Nützliches.
-        explanation: Eine ernste Adresse aus Vor- und Nachname ist die sichere Wahl.
-      - type: multiple-choice
-        id: nicht-rein
-        text: Leo (ausgedacht) sammelt Angaben für seinen Lebenslauf. Welche lässt er weg?
-        options:
-          - text: "Schülerpraktikum in einer Gärtnerei, 2025"
-            correct: false
-            info: Das ist eine Erfahrung aus der Arbeitswelt.
-          - text: "Mein Onkel ist Zahnarzt."
-            correct: true
-            info: Das sagt nichts über Leo.
-          - text: "Leiter einer Jugendgruppe seit 2025"
-            correct: false
-            info: Das zeigt Engagement, also etwas, das Leo für andere tut.
-          - text: "Meine Lieblingsfarbe ist Grün."
-            correct: true
-            info: Das beantwortet keine Frage der Leserin.
-        explanation: Weg lassen heißt nicht, dass es unwichtig ist. Nur in einer Bewerbung hilft es nicht.
-      - type: single-choice
-        id: foto
-        text: Juna überlegt, ob ein Foto auf den Lebenslauf muss. Was stimmt?
-        options:
-          - text: Ohne Foto wird der Lebenslauf nicht gelesen.
-            correct: false
-            info: Ein Foto ist kein Muss. Ein Lebenslauf ohne Foto ist vollständig.
-          - text: Ein Foto ist freiwillig. Juna kann es weglassen.
-            correct: true
-            info: So sagt es auch die Bundesagentur für Arbeit, die bei der Berufswahl berät.
-          - text: Ein Foto muss nur bei Praktika dabei sein.
-            correct: false
-            info: Auch für ein Praktikum gibt es keine Pflicht zum Foto.
-          - text: Ein Foto ist verboten und wird zurückgeschickt.
-            correct: false
-            info: Verboten ist es nicht. Wer mag, legt eines bei.
-        explanation: Ein Foto kann, muss aber nicht. Die Bewerbung steht für sich auch ohne.
-        links:
-          - title: Lebenslauf (Bundesagentur für Arbeit)
-            url: "https://www.arbeitsagentur.de/bildung/bewerbung/lebenslauf"
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "kenntnisse": ["text"],
+                    "interessen": ["trainerin"],
+                    "person": ["mail", "geburt", "telefon", "anschrift", "name"],
+                    "raus": ["hamster", "essen", "spanisch"],
+                    "schule": ["gymnasium", "grundschule"],
+                    "praxis": ["zeitung"],
+                  },
+              }

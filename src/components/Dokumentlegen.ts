@@ -226,7 +226,7 @@ export function describe(task: Task, props: Props, _lang?: string): { task: stri
 }
 
 export const about = {
-  task: "Ein leeres Blatt hat benannte Felder, darunter liegen Bausteine. Das Kind tippt einen Baustein an und dann ein Feld oder „gehört nicht hinein“; in manchen Feldern ordnet es mit Pfeilknöpfen. Dann drückt es „Prüfen“.",
+  task: "Ein leeres Blatt hat benannte Felder, darunter liegen Bausteine. Das Kind tippt einen Baustein an und wählt dann ein Feld oder „gehört nicht hinein“; in manchen Feldern ordnet es mit Pfeilknöpfen. Dann drückt es „Prüfen“.",
   answer: "Je Baustein ein Feld, in geordneten Feldern auch die Reihenfolge.",
   correct: "Richtig, wenn jeder Baustein in seinem Feld liegt und geordnete Felder die richtige Folge haben.",
   mistakes: [

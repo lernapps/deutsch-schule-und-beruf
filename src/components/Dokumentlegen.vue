@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // Dokumentlegen (E27, lernapps/apps#1502): ein leeres Blatt mit Feldern, darunter Bausteine. Baustein antippen, dann
-// „hierhin“ bei einem Feld; ein gelegter Baustein geht beim Antippen zurück. Geordnete Felder haben Pfeilknöpfe.
+// in der Liste darunter ein Feld wählen; ein gelegter Baustein geht beim Antippen zurück. Geordnete Felder haben Pfeilknöpfe.
 import { computed, nextTick, ref, useId, watch } from "vue";
 import { generate, RAUS, vorlageVon, type Answer } from "./Dokumentlegen.ts";
 import { fuellen } from "./Zufall.ts";
@@ -163,15 +163,6 @@ function schiebe(f: string, i: number, um: number): void {
           </li>
         </ul>
         <p v-else class="dl-leer">{{ texte.leer }}</p>
-        <button
-          v-if="gewaehlt !== undefined"
-          type="button"
-          class="dl-hier"
-          :aria-label="`${texte.hierhin}: ${f.name}`"
-          @click="ablegen(f.id)"
-        >
-          {{ texte.hierhin }}
-        </button>
       </li>
     </ol>
     <div class="dl-bank" role="group" :aria-label="texte.bank">
@@ -187,6 +178,12 @@ function schiebe(f: string, i: number, um: number): void {
           >
             {{ text(k) }}
           </button>
+          <div v-if="gewaehlt === k" class="dl-wohin" role="group" :aria-label="texte.hierhin">
+            <p>{{ texte.hierhin }}</p>
+            <button v-for="f in felder" :key="f.id" type="button" class="dl-hier" @click="ablegen(f.id)">
+              {{ f.name }}
+            </button>
+          </div>
         </li>
       </ul>
     </div>
@@ -257,10 +254,13 @@ function schiebe(f: string, i: number, um: number): void {
   outline: 3px solid var(--page-text);
   outline-offset: 2px;
 }
-.dl-bank ul {
+.dl-bank > ul {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
+}
+.dl-bank > ul > li:has(.dl-wohin) {
+  flex-basis: 100%;
 }
 .dl-bank .dl-karte[aria-pressed="true"] {
   background: var(--page-accent);
@@ -269,8 +269,19 @@ function schiebe(f: string, i: number, um: number): void {
   outline-offset: 2px;
 }
 .dl .dl-hier {
-  margin-top: 0.25rem;
   border: 2px solid var(--page-accent);
+}
+.dl-wohin {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.25rem 0 0.5rem;
+  padding: 0.5rem;
+  border-left: 4px solid var(--page-accent);
+}
+.dl-wohin p {
+  margin: 0;
   font-weight: 700;
 }
 .dl-meldung {
