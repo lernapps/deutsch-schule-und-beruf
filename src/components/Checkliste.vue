@@ -28,7 +28,7 @@ const props = defineProps<{
       offen?: string[];
       hinweis?: string;
       grund?: string;
-      paar?: number;
+      paar?: number | number[];
     }[];
     varianten?: { satz: number; text: string }[];
   }[];

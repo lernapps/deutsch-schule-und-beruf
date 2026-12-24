@@ -49,7 +49,12 @@
     - { id: mischen, feld: backen, text: "Mehl und Wasser mischen", hinweis: "Womit beginnt der Teig?" }
     - { id: glas, feld: backen, text: "sauberes Glas wählen", hinweis: "Wann braucht man das Gefäß zuerst?" }
     - { id: warm, feld: backen, text: "warmen Platz suchen", hinweis: "Wo beginnt er zu gehen?" }
-    - { id: fuettern, feld: laden, text: "täglich Mehl nachgeben", hinweis: "„Täglich“ heißt: nach dem Anfang." }
+    - {
+        id: fuettern,
+        feld: laden,
+        text: "täglich Mehl und Wasser nachgeben",
+        hinweis: "„Täglich“ heißt: nach dem Anfang.",
+      }
     - { id: blasen, feld: laden, text: "auf Blasen achten", hinweis: "Blasen zeigen sich erst später." }
     - { id: riechen, feld: laden, text: "am Geruch prüfen", hinweis: "Sauer riecht er erst nach Tagen." }
     - { id: miete, gruppe: raus, text: "Miete des Ladens", hinweis: "Gehört das zum Sauerteig?" }

@@ -39,3 +39,11 @@ test("Paar-Mangel: eine Zeile, die andere oder beide gelten", () => {
     expect(check(paar, { ton: { urteil: "nicht-erfuellt", stellen } })).toBe(true);
   expect(check(paar, { ton: { urteil: "nicht-erfuellt", stellen: [1, 2] } })).toBe(false);
 });
+
+test("offene Zeile darf man zeigen, muss es aber nicht", () => {
+  const task = { ...generate(1, d), alle: true, maengel: [], offen: [{ frage: "ton", satz: 2 }] };
+  const sonst = Object.fromEntries(task.fragen.map((f) => [f.id, { urteil: "erfuellt" as const }]));
+  expect(check(task, sonst)).toBe(true);
+  expect(check(task, { ...sonst, ton: { urteil: "nicht-erfuellt", stellen: [2] } })).toBe(true);
+  expect(check(task, { ...sonst, ton: { urteil: "nicht-erfuellt", stellen: [1] } })).toBe(false);
+});

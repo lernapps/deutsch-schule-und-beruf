@@ -23,12 +23,14 @@
         frage: sachlich,
         satz: 5,
         text: "1. Die Klasse hatte eine total spannende Diskussion über Praktika.",
+        offen: [ablauf],
         grund: "Eine Wertung, und das Ergebnis fehlt.",
       }
     - {
         frage: sachlich,
         satz: 6,
         text: "2. Leider findet der Vortragsabend erst am 20.05.2027 statt.",
+        offen: [ablauf],
         grund: "„Leider“ ist eine Wertung.",
       }
     - {
@@ -49,7 +51,7 @@
         frage: rede,
         satz: 6,
         text: "2. Herr Kaya ruft: „Am 20. Mai in der Aula!“",
-        offen: [sachlich],
+        offen: [sachlich, ablauf],
         grund: "Ein Protokoll gibt wieder, es zitiert keine Ausrufe.",
       }
     - {
@@ -68,7 +70,7 @@
     - {
         frage: ablauf,
         satz: 4,
-        paar: 5,
+        paar: [5, 6],
         text: "Tagesordnung: 1. Vortragsabend, 2. Liste der Betriebe",
         grund: "Die Punkte darunter folgen einer anderen Reihenfolge.",
       }
@@ -76,6 +78,7 @@
         frage: ablauf,
         satz: 6,
         text: "2. Die Klasse spricht über den Vortragsabend.",
+        offen: [sachlich],
         grund: "Das Ergebnis zu diesem Punkt fehlt.",
       }
 - id: schuelervertretung
@@ -102,12 +105,14 @@
         frage: sachlich,
         satz: 5,
         text: "1. Endlich gibt es die längst überfälligen Bänke für alle!",
+        offen: [ablauf],
         grund: "„Endlich“ und „überfällig“ werten.",
       }
     - {
         frage: sachlich,
         satz: 6,
         text: "2. Die Fahrradständer sind sowieso das langweiligste Thema.",
+        offen: [ablauf],
         grund: "Eine Wertung ohne Ergebnis.",
       }
     - {
@@ -121,14 +126,14 @@
         frage: rede,
         satz: 6,
         text: "2. Frau Albers: „Keine Ahnung, was die kosten, ich frag mal.“",
-        offen: [sachlich],
+        offen: [sachlich, ablauf],
         grund: "Wörtliche Rede und Alltagssprache.",
       }
     - {
         frage: rede,
         satz: 5,
         text: "1. Jemand fände Bänke irgendwie gut.",
-        offen: [sachlich],
+        offen: [sachlich, ablauf],
         grund: "Wer beantragt was? Das bleibt offen.",
       }
     - {
@@ -147,7 +152,7 @@
     - {
         frage: ablauf,
         satz: 4,
-        paar: 5,
+        paar: [5, 6],
         text: "Tagesordnung: 1. Fahrradständer, 2. Sitzbänke",
         grund: "Die Punkte darunter folgen einer anderen Reihenfolge.",
       }
@@ -155,5 +160,6 @@
         frage: ablauf,
         satz: 5,
         text: "1. Die Schülervertretung spricht lange über Bänke.",
+        offen: [sachlich],
         grund: "Das Ergebnis zu diesem Punkt fehlt.",
       }

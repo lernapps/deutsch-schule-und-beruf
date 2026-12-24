@@ -45,7 +45,7 @@
     - {
         frage: form,
         satz: 2,
-        text: "Liebes Bäckereiteam!",
+        text: "Liebes Bäckereiteam,",
         grund: "Die Ansprechperson ist bekannt und wird mit Namen angesprochen.",
       }
     - { frage: form, satz: 7, text: "Mit freundlichen Grüßen.", grund: "Nach der Grußformel steht kein Punkt." }
@@ -105,8 +105,8 @@
   saetze:
     - "Bewerbung um ein Praktikum in der Backstube, April 2027"
     - "Sehr geehrte Frau Mondschein,"
-    - "seit dem Zukunftstag in einer Konditorei möchte ich backen lernen, am liebsten vom 12. bis 23. April 2027 bei Ihnen, weil Sie auch auf dem Wochenmarkt verkaufen."
-    - "Dort habe ich zwei Stunden lang Törtchen verziert und dabei sorgfältig gearbeitet."
+    - "seit dem Zukunftstag in einer Konditorei möchte ich backen lernen, am liebsten im Praktikum vom 12. bis 23. April 2027 bei Ihnen, weil Sie auch auf dem Wochenmarkt verkaufen."
+    - "Beim Zukunftstag in der Konditorei habe ich zwei Stunden lang Törtchen verziert und dabei sorgfältig gearbeitet."
     - "Als Klassensprecherin vermittle ich, wenn es in der Klasse Streit gibt."
     - "Gern stelle ich mich Ihnen in einem Gespräch persönlich vor."
     - "Freundliche Grüße"

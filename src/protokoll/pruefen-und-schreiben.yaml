@@ -54,8 +54,8 @@ blocks:
           bisKapitel: 5
           texte: { data: meldungen }
         nojs: |
-          Vier Fragen: Steht im Kopf alles Nötige? Steht nur Wichtiges drin, ohne Wertung? Sind Aussagen sachlich
-          wiedergegeben? Folgt alles der Tagesordnung?
+          Vier Fragen: Steht im Kopf alles Nötige? Steht nur Wichtiges drin, ohne Wertung? Weiß man, wer was tut oder
+          meint, ohne wörtliche Rede und in derselben Zeit? Steht zu jedem Punkt der Tagesordnung das Ergebnis?
   - type: section
     id: uebung
     title: Finde die Mängel

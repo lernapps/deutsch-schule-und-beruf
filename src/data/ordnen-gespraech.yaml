@@ -1,6 +1,6 @@
 # Ablauf eines Vorstellungsgesprächs.
 - id: ablauf
-  auftrag: "Junas Gespräch ist durcheinander. Ordne die Teile in die übliche Reihenfolge."
+  auftrag: "Junas Gespräch ist durcheinandergeraten."
   saetze:
     - { id: gruss, platz: 1, text: "Begrüßung mit Namen und Handschlag", hinweis: "Womit beginnt jede Begegnung?" }
     - {

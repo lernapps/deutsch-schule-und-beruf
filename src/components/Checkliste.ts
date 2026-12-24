@@ -33,7 +33,7 @@ export interface Mangelstelle {
   /** Sagt in der Lösung, warum der Satz nicht passt. */
   grund?: string | undefined;
   /** Der Mangel liegt in einem Paar (Reihenfolge, Lücke): Auch diese Zeile (ab 1, im guten Text) gilt. */
-  paar?: number | undefined;
+  paar?: number | number[] | undefined;
 }
 export interface Vorlage {
   /** @verbatim */
@@ -62,7 +62,7 @@ export interface Mangel {
   hinweis?: string | undefined;
   grund?: string | undefined;
   /** Die zweite Zeile eines Paars, die ebenso gilt. */
-  paar?: number | undefined;
+  paar?: number | number[] | undefined;
 }
 export interface Aufgabe {
   modus: string;
@@ -107,7 +107,10 @@ export function generate(seed: number, d: PropsCheckliste): Aufgabe {
     const runde = Math.floor((seed - 1) / (vorlagen.length * 3));
     const m = (reihum ? frei[(runde * 2 + wieviele - 1) % frei.length] : passend[ganz(passend.length)]) as Mangelstelle;
     gewaehlt.push(m);
-    frei = frei.filter((x) => (d.alle || x.frage !== m.frage) && x.satz !== m.satz);
+    // Ein Paar-Mangel braucht seine Partnerzeile unverändert.
+    frei = frei.filter(
+      (x) => (d.alle || x.frage !== m.frage) && !zeilen(x).includes(m.satz) && !zeilen(m).includes(x.satz),
+    );
   }
   // Ersetzen und Einfügen nach der Stelle im guten Text; die Nummern folgen dem fertigen Text.
   const gut = vorlage.saetze.map((satz, i) => {
@@ -139,7 +142,7 @@ export function generate(seed: number, d: PropsCheckliste): Aufgabe {
         satz: stelle(m),
         ...(m.hinweis ? { hinweis: m.hinweis } : {}),
         ...(m.grund ? { grund: m.grund } : {}),
-        ...(m.paar ? { paar: ort(m.paar) } : {}),
+        ...(m.paar ? { paar: [m.paar].flat().map(ort) } : {}),
       }))
       .sort((a, b) => a.satz - b.satz),
     offen: gewaehlt.flatMap((m) =>
@@ -148,22 +151,28 @@ export function generate(seed: number, d: PropsCheckliste): Aufgabe {
   };
 }
 
-const strittig = (task: Aufgabe, frage: string, u: Urteil) =>
-  u.urteil === "nicht-erfuellt" && task.offen.some((m) => m.frage === frage && m.satz === u.stelle);
+/** Zeilen, die man bei dieser Frage zeigen darf, ohne sie zeigen zu müssen. */
+const offene = (task: Aufgabe, frage: string) => task.offen.filter((m) => m.frage === frage).map((m) => m.satz);
+/** Die Zeile des Mangels und die weiteren Zeilen seines Paars. */
+const zeilen = (m: { satz: number; paar?: number | number[] | undefined }) => [m.satz, ...[m.paar ?? []].flat()];
 const stellenVon = (task: Aufgabe, frage: string) => task.maengel.filter((m) => m.frage === frage).map((m) => m.satz);
 
 /** Die gezeigten Sätze eines Urteils. */
 const gezeigt = (u: Urteil) => u.stellen ?? (typeof u.stelle === "number" ? [u.stelle] : []);
-/** Mit `alle`: jeder Mangel gezeigt (beim Paar eine oder beide Zeilen) und nichts darüber hinaus; sonst: einer. */
+/** Mit `alle`: jeder Mangel gezeigt (beim Paar eine seiner Zeilen) und nichts darüber hinaus; sonst: einer. */
 const trifft = (task: Aufgabe, frage: string, u: Urteil) => {
   const maengel = task.maengel.filter((m) => m.frage === frage);
-  const gelten = maengel.flatMap((m) => (m.paar ? [m.satz, m.paar] : [m.satz]));
+  const gelten = [...maengel.flatMap(zeilen), ...offene(task, frage)];
   if (!task.alle) return gelten.includes(u.stelle ?? -1);
   const hat = gezeigt(u);
-  return (
-    hat.every((s) => gelten.includes(s)) &&
-    maengel.every((m) => hat.includes(m.satz) || (m.paar !== undefined && hat.includes(m.paar)))
-  );
+  return hat.every((s) => gelten.includes(s)) && maengel.every((m) => zeilen(m).some((s) => hat.includes(s)));
+};
+
+/** Stimmt das Urteil zu dieser Frage? */
+const passt = (task: Aufgabe, frage: string, u: Urteil) => {
+  if (stellenVon(task, frage).length > 0) return u.urteil === "nicht-erfuellt" && trifft(task, frage, u);
+  // Ohne Mangel darf nur eine offene Zeile gezeigt werden.
+  return u.urteil === "erfuellt" || gezeigt(u).every((s) => offene(task, frage).includes(s));
 };
 
 const gueltig = (task: Aufgabe, answer: unknown): answer is Antwort =>
@@ -180,13 +189,7 @@ const gueltig = (task: Aufgabe, answer: unknown): answer is Antwort =>
 
 export function check(task: Aufgabe, answer: Antwort | undefined): boolean {
   if (!gueltig(task, answer)) return false;
-  return task.fragen.every((f) => {
-    const stellen = stellenVon(task, f.id);
-    const u = answer[f.id] as Urteil;
-    if (strittig(task, f.id, u)) return true;
-    if (stellen.length === 0) return u.urteil === "erfuellt";
-    return u.urteil === "nicht-erfuellt" && trifft(task, f.id, u);
-  });
+  return task.fragen.every((f) => passt(task, f.id, answer[f.id] as Urteil));
 }
 
 export const solution = (task: Aufgabe): Antwort =>
@@ -217,17 +220,17 @@ export function reason(task: Aufgabe, answer: Antwort | undefined, d: PropsCheck
     const stellen = stellenVon(task, f.id);
     const u = answer[f.id] as Urteil;
     const werte = { nr: String(f.nr), hinweis: f.hinweis, satz: String(u.stelle ?? "") };
-    if (strittig(task, f.id, u)) continue;
+    if (passt(task, f.id, u)) continue;
     if (stellen.length === 0 && u.urteil === "nicht-erfuellt")
       return text(d, task.alle ? "chk.alle.zuviel" : "chk.zuviel", werte);
     const tipp = task.maengel.find((m) => m.frage === f.id && !gezeigt(u).includes(m.satz))?.hinweis;
     const mit = (s: string) => (tipp ? `${s} ${tipp}` : s);
     if (stellen.length > 0 && u.urteil === "erfuellt")
       return task.alle ? mit(text(d, "chk.alle.uebersehen", werte)) : text(d, "chk.uebersehen", werte);
-    if (stellen.length > 0 && !trifft(task, f.id, u)) {
+    if (stellen.length > 0) {
       if (!task.alle) return text(d, "chk.stelle", werte);
-      const paare = task.maengel.filter((m) => m.frage === f.id).map((m) => m.paar);
-      const falsch = gezeigt(u).find((s) => !stellen.includes(s) && !paare.includes(s));
+      const gelten = [...task.maengel.filter((m) => m.frage === f.id).flatMap(zeilen), ...offene(task, f.id)];
+      const falsch = gezeigt(u).find((s) => !gelten.includes(s));
       if (falsch === undefined) return mit(text(d, "chk.fehlt", werte));
       return text(d, "chk.stelle.falsch", { ...werte, satz: String(falsch) });
     }

@@ -125,7 +125,7 @@ blocks:
         id: betreff-waehlen
         text: Welche Zeile passt als Betreff für Leos Bewerbung (ausgedacht)?
         options:
-          - text: "Schülerpraktikum im April 2027: Leos Bewerbung"
+          - text: "Bewerbung um ein Schülerpraktikum im April 2027"
             correct: true
             info: Anliegen und Zeitraum in wenigen Wörtern, ohne Satzzeichen am Ende.
           - text: "Bewerbung um ein Schülerpraktikum im April 2027."

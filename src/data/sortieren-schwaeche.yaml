@@ -63,7 +63,7 @@
         grenzfall: "„So bin ich halt“ klingt ehrlich, sagt aber: Ich will nichts ändern. Ehrlich und hilfreich ist, wer die Schwäche nennt und sagt, was er tut.",
       }
 - id: fehlt
-  auftrag: "Frau Mondschein fragt: „Was kannst du gut?“ Was fehlt jeder Antwort?"
+  auftrag: "Frau Mondschein fragt: „Was kannst du gut?“ Fehlt den Antworten etwas, und was?"
   faecher:
     - { id: beispiel, name: ein Beispiel fehlt }
     - { id: betrieb, name: der Bezug zum Betrieb fehlt }

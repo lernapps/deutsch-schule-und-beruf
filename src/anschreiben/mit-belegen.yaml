@@ -44,7 +44,7 @@ blocks:
         caption: Die drei Teile des Textes.
         header: ["Teil", "Das steht darin"]
         rows:
-          - ["Einleitung", "worum es geht, woher du die Stelle kennst, gern auch warum gerade dieser Betrieb"]
+          - ["Einleitung", "worum es geht, woher du die Stelle kennst, warum gerade dieser Betrieb"]
           - ["Hauptteil", "was du kannst, mit Beleg"]
           - ["Schluss", "Bitte um ein Gespräch"]
       - type: table

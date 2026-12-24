@@ -67,7 +67,7 @@
         id: a1,
         fach: passt,
         text: "Hallo Frau Mondschein, danke für die Einladung.",
-        hinweis: "Name, Dank und ein ganzer Satz: Was fehlt?",
+        hinweis: "Name, Dank und ein ganzer Satz: Fehlt etwas?",
         grenzfall: "„Hallo“ ist gesprochen mit Namen und Dank in Ordnung. Im Brief wäre es zu locker.",
       }
     - { id: a2, fach: locker, text: "Okay, passt.", hinweis: "Wie klingt das als Antwort auf ein Angebot?" }
