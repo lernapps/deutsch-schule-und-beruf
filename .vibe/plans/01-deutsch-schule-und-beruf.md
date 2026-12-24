@@ -241,8 +241,9 @@ Neues Kapitel: Ordner in `src/`, Daten in `src/data/`, Komponenten wiederverwend
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
+      Creator: Orchestrator (Wort des Creators): Alles darf nach den letzten Überarbeitungen nach Fable Review Live gehen
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
 - [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
@@ -266,11 +267,11 @@ Neues Kapitel: Ordner in `src/`, Daten in `src/data/`, Komponenten wiederverwend
 
 ### Phases reached
 
-Commit bis zur Vorschau; Checkpoints Recherche, Plan und Musterseite bestanden (beantwortet vom Orchestrator). Noch nicht veröffentlicht.
+Commit; Checkpoints Recherche, Plan, Musterseite und Veröffentlichen bestanden (beantwortet vom Orchestrator, beim letzten mit dem Wort des Creators). PR 1 ist nach main gemergt; den Katalogeintrag machen Mensch und Orchestrator.
 
 ### Creator turns after the plan
 
-Keine Nachricht des Menschen. Vom Orchestrator eine: Musterseite, mit zwei Korrekturen.
+Keine direkte Nachricht des Menschen. Vom Orchestrator: Musterseite mit zwei Korrekturen, Freigabe zum Veröffentlichen, Auftrag für diesen Nachtrag.
 
 ### Where I had to guess
 
