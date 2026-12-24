@@ -1,0 +1,23 @@
+# Schreibfahrplan (K-01) für den Vortrag mit Folien, Station 3 und 4 mit „Sprechen“ und „Probe“.
+- id: vortrag
+  name: Vortrag mit Folien
+  checkliste:
+    - Stützt jede Folie, was ich sage?
+    - Spreche ich frei zu den Zuhörenden?
+  auftraege:
+    - {
+        id: praktikum,
+        anlass: "Juna berichtet über ihr Praktikum (ausgedacht).",
+        adressat: "die Klasse 9b",
+        schreibform: Vortrag,
+        zusatz: ["Publikum und Zweck", "Gedanken je Folie", "Sprechen", "Probe"],
+      }
+  karten:
+    - { id: publikum, text: "Ich überlege, was die Klasse schon weiß.", stationen: [1] }
+    - { id: ziel, text: "Ich lege fest, was die Klasse am Ende mitnehmen soll.", stationen: [1] }
+    - { id: gliedern, text: "Ich ordne meine Punkte in eine Reihenfolge.", stationen: [2] }
+    - { id: folien, text: "Ich verteile die Punkte auf die Folien.", stationen: [2] }
+    - { id: frei, text: "Ich sage zu jedem Stichwort ganze Sätze.", stationen: [3] }
+    - { id: blick, text: "Ich schaue beim Sprechen die Klasse an.", stationen: [3] }
+    - { id: zeit, text: "Ich halte den Vortrag zur Probe und stoppe die Zeit.", stationen: [4] }
+    - { id: kuerzen, text: "Ich kürze, was beim Üben zu lang war.", stationen: [4] }

@@ -10,7 +10,7 @@ intro: |
 
   Deine eigenen Daten gibst du hier nirgends ein.
 languages: [de]
-chapters: [lebenslauf, anschreiben, gespraech]
+chapters: [lebenslauf, anschreiben, gespraech, folien]
 scope:
   text: |
     Lebenslauf, Bewerbungsschreiben, Vorstellungsgespräch, Präsentation mit Folien und Protokoll, an der ausgedachten

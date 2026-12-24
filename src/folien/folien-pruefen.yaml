@@ -1,0 +1,135 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Folien prüfen
+description: Woran du erkennst, ob eine Folie den Vortrag stützt oder stört.
+competencies: [praesentation-mit-folien]
+scope: |
+  Eine gute Folie hat wenige Stichworte statt ganzer Sätze, große Schrift mit starkem Kontrast, einen Gedanken je Folie
+  und ein Bild nur, wenn es zum Thema hilft, mit Angabe der Quelle.
+blocks:
+  - type: section
+    id: einstieg
+    title: Juna berichtet der Klasse
+    blocks:
+      - type: text
+        text: |
+          Juna erzählt der Klasse von ihrem Praktikum in der Bäckerei Mondschein. Alle hören zu und sehen auf die Folie.
+      - type: single-choice
+        id: ablesen
+        text: Auf Junas Folie steht ihr ganzer Text in Sätzen. Was passiert vermutlich?
+        options:
+          - text: Die Klasse hört gespannt zu und schaut kaum hin.
+            correct: false
+            info: Was geschrieben steht, wird gelesen.
+          - text: Die Klasse liest mit und hört Juna weniger zu.
+            correct: true
+            info: Lesen und Zuhören zugleich klappt schlecht.
+          - text: Juna spricht freier, weil alles da steht.
+            correct: false
+            info: Meist liest man dann ab.
+          - text: Der Vortrag wird kürzer als geplant.
+            correct: false
+            info: Die Länge hängt nicht von der Folie ab.
+        explanation: Folien stützen, sie ersetzen den Vortrag nicht.
+  - type: section
+    id: regel
+    title: Sieben Fragen an jede Folie
+    blocks:
+      - type: table
+        caption: So prüft Juna ihre Folien.
+        header: ["Merkmal", "Gut ist"]
+        rows:
+          - ["Menge", "wenige Punkte"]
+          - ["Sprache", "Stichworte statt ganzer Sätze"]
+          - ["Schriftgröße", "groß genug für die letzte Reihe"]
+          - ["Kontrast", "dunkel auf hell oder umgekehrt"]
+          - ["Gedanken", "ein Thema je Folie"]
+          - ["Bild", "nur, wenn es das Thema zeigt"]
+          - ["Quelle", "steht beim Bild"]
+      - type: note
+        title: Bildquellen
+        blocks:
+          - type: text
+            text: |
+              Auch bei eigenen Bildern schreibst du dazu, woher sie stammen, etwa „eigene Zeichnung“. Fremde Bilder darfst
+              du nicht einfach benutzen.
+  - type: section
+    id: uebung
+    title: Wähle und benenne
+    blocks:
+      - type: vue-component
+        id: beste-folie
+        component: Folienpruefer
+        props:
+          themen: { data: folien-themen }
+          merkmale: { data: folien-merkmale }
+          bilder: { data: folien-bilder }
+          modus: beste
+          anzahl: 3
+          quellenzeile: "Bild: eigene Zeichnung"
+          texte:
+            frageBeste: Welche Folie unterstützt Junas Vortrag am besten?
+            frageStoert: Was stört auf jeder Folie?
+            folie: "Folie {n}"
+            wahl: "Folie {n} ist die beste"
+            auswahl: "Was stört auf Folie {n}?"
+            zurWahl: "Zur Wahl:"
+            leer: bitte wählen
+            falschBeste: "Folie {n} hat eine Schwäche. {hinweis}"
+            falschStoert: "Folie {n}: Passt „{gewaehlt}“ wirklich? {hinweis}"
+            unbeantwortet: Triff bei jeder Folie eine Wahl.
+            gross: große Schrift
+            klein: sehr kleine Schrift
+            dunkel: dunkler Text auf weißem Grund
+            blass: hellgrauer Text auf weißem Grund
+            bild: "Bild: {bild}"
+            quelle: mit Bildquelle
+            ohneQuelle: ohne Bildquelle
+        examples:
+          accepted:
+            - { "seed": 1, "answer": { "beste": "3" } }
+          rejected:
+            - { "seed": 1, "answer": { "beste": "1" } }
+      - type: vue-component
+        id: was-stoert
+        component: Folienpruefer
+        props:
+          themen: { data: folien-themen }
+          merkmale: { data: folien-merkmale }
+          bilder: { data: folien-bilder }
+          modus: stoert
+          anzahl: 3
+          quellenzeile: "Bild: eigene Zeichnung"
+          texte:
+            frageBeste: Welche Folie unterstützt Junas Vortrag am besten?
+            frageStoert: Was stört auf jeder Folie?
+            folie: "Folie {n}"
+            wahl: "Folie {n} ist die beste"
+            auswahl: "Was stört auf Folie {n}?"
+            zurWahl: "Zur Wahl:"
+            leer: bitte wählen
+            falschBeste: "Folie {n} hat eine Schwäche. {hinweis}"
+            falschStoert: "Folie {n}: Passt „{gewaehlt}“ wirklich? {hinweis}"
+            unbeantwortet: Triff bei jeder Folie eine Wahl.
+            gross: große Schrift
+            klein: sehr kleine Schrift
+            dunkel: dunkler Text auf weißem Grund
+            blass: hellgrauer Text auf weißem Grund
+            bild: "Bild: {bild}"
+            quelle: mit Bildquelle
+            ohneQuelle: ohne Bildquelle
+        examples:
+          accepted:
+            - { "seed": 1, "answer": { "1": "klein", "2": "saetze", "3": "bild" } }
+          rejected:
+            - { "seed": 1, "answer": { "1": "blass", "2": "saetze", "3": "bild" } }
+      - type: matching
+        id: rat
+        text: Leo bittet um Rat zu seiner Folie. Welcher Rat passt zu welchem Problem?
+        pairs:
+          - { left: "Elf Stichworte auf einmal", right: "Auf zwei Folien verteilen oder streichen" }
+          - { left: "Hellgelb auf Weiß", right: "Eine dunkle Schriftfarbe wählen" }
+          - { left: "Ein Zeichentrick-Hund neben dem Ofen", right: "Ein Bild wählen, das den Ofen zeigt" }
+          - { left: "Ein Foto aus dem Netz ohne Angabe", right: "Herkunft klären und dazuschreiben" }
+        distractors:
+          - Die Schrift kursiv setzen
+        explanation: Jeder Rat behebt genau ein Problem.

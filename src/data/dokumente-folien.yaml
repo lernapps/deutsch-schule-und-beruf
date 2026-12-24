@@ -1,0 +1,21 @@
+# Eine überladene Folie auf zwei Folien verteilen (ausgedacht).
+- id: morgen
+  auftrag: "Junas Folie ist zu voll. Verteil die Stichworte auf zwei Folien und streich, was nicht zum Vortrag gehört."
+  ablenker: 1
+  felder:
+    - { id: backen, name: "Folie 1: In der Backstube", frage: "Wie entsteht das Brot?" }
+    - { id: laden, name: "Folie 2: Im Laden", frage: "Was passiert mit der Kundschaft?" }
+  bausteine:
+    - { id: abwiegen, feld: backen, text: "Teig abwiegen", hinweis: "Das gehört zum Backen." }
+    - { id: formen, feld: backen, text: "Brote formen", hinweis: "Das gehört zum Backen." }
+    - { id: ofen, feld: backen, text: "Ofen auf 250 Grad", hinweis: "Das gehört zum Backen." }
+    - { id: gruessen, feld: laden, text: "Kundschaft begrüßen", hinweis: "Das geschieht vor der Theke." }
+    - { id: kasse, feld: laden, text: "Wechselgeld geben", hinweis: "Das geschieht an der Kasse." }
+    - { id: regal, feld: laden, text: "Regale auffüllen", hinweis: "Das geschieht dort, wo verkauft wird." }
+    - { id: bus, gruppe: raus, text: "Mein Bus hatte Verspätung", hinweis: "Hilft das, die Bäckerei zu verstehen?" }
+    - {
+        id: katze,
+        gruppe: raus,
+        text: "Frau Mondscheins Katze heißt Krümel",
+        hinweis: "Geht es in Junas Vortrag darum?",
+      }

@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 10, usable-at-360px: 1 }
+failedChecks: { checks-pass: 12, usable-at-360px: 1 }
 ---
 
 # Plan: deutsch-schule-und-beruf, first version
@@ -204,7 +204,7 @@ Neues Kapitel: Ordner in `src/`, Daten in `src/data/`, Komponenten wiederverwend
 - [x] Kapitel 1 Lebenslauf: Wiederholung, reihenfolge, pruefen-und-schreiben
 - [x] Kapitel 2 Anschreiben: vier Seiten
 - [x] Kapitel 3 Vorstellungsgespräch: vier Seiten
-- [ ] Folienpruefer bauen und Kapitel 4 Folien: drei Seiten
+- [x] Folienpruefer bauen und Kapitel 4 Folien: drei Seiten
 - [ ] Kapitel 5 Protokoll: vier Seiten
 - [ ] Selbsteinschätzung je Kapitel, README, Tests aller Generatoren über viele Seeds
 - [ ] Tests für die kopierten Checkliste, Ordnen, Sortieren mit den Daten dieser App

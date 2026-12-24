@@ -1,0 +1,6 @@
+- { id: brot, name: ein Brotlaib }
+- { id: ofen, name: ein Backofen }
+- { id: uhr, name: eine Uhr }
+- { id: rakete, name: eine Rakete }
+- { id: katze, name: eine Katze }
+- { id: ball, name: ein Fußball }
