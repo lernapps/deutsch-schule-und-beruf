@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 13, usable-at-360px: 1 }
 ---
@@ -56,6 +56,11 @@ Jugendliche üben Lebenslauf, Anschreiben, Vorstellungsgespräch, Folien und Pro
 - Amtliches Regelwerk 2024, https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/ : Anrede und Grußformel: § 53 (3) und Hinweis zur Zeichensetzung (Komma nach der Anrede üblich; Grußformel meist ohne Zeichen; Ausrufezeichen und Schweizer Form ohne Zeichen kommen vor).
 - Bundesagentur für Arbeit: https://www.arbeitsagentur.de/bildung/bewerbung/lebenslauf , …/anschreiben , …/bewerbungsgespraech : Unterschrift „nicht unbedingt notwendig“, Foto „kein Muss mehr“, zuerst das Neueste, Lücken über zwei Monate erklären, Datum TT.MM.JJJJ, seriöse E-Mail-Adresse.
 - Nicht geprüft: DIN 5008 (kostenpflichtige Norm), planet-beruf.de (nicht erreichbar).
+
+### Prüfungen (2026-12-24)
+- Ganze App (Prüfer als Kind): widersprüchliche Daten zu Juna vereinheitlicht, Leo und Juna backen nicht mehr beide, Sprung zum Praktikum erklärt, Aushang und Personen eingeführt, gleiche Seitentitel unterscheidbar, doppelte Aufgabe in der Selbsteinschätzung ersetzt, Protokoll-Widersprüche behoben.
+- Fach (Prüfer als Lehrkraft): fehlende Fehlende im Protokoll, mehrdeutige Mängel (`offen`), Kleinschreibung nach der Anrede, Einstieg mit Betriebsbezug, Sams Klasse und Kontaktdaten, Konjunktiv I/II, Lücke ohne Krankheit, Bildrechte vorsichtiger, triviale Aufgaben ersetzt.
+- Offen: Stationsname „Schreiben“ beim Sprechen (fest nach K-01, auf der Seite erklärt); § 60a UrhG nicht geprüft.
 
 ## Explore
 
@@ -211,10 +216,10 @@ Neues Kapitel: Ordner in `src/`, Daten in `src/data/`, Komponenten wiederverwend
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
