@@ -1,0 +1,138 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Teile und Form
+description: Was in ein Bewerbungsschreiben gehört, in welcher Reihenfolge und mit welchen Zeichen.
+competencies: [bewerbungsschreiben]
+scope: |
+  Ein Bewerbungsschreiben hat diese Teile: Absender, Empfänger mit Ansprechperson, Ort und Datum, Betreff, Anrede,
+  Einleitung, Hauptteil, Schluss, Grußformel, Unterschrift, Anlagen. Der Betreff steht ohne das Wort „Betreff“. Nach
+  der Anrede steht meist ein Komma, danach geht es klein weiter. Nach der Grußformel steht kein Zeichen. Maße nach
+  Norm lehrt die App nicht.
+blocks:
+  - type: section
+    id: einstieg
+    title: Der erste Eindruck
+    blocks:
+      - type: text
+        text: |
+          Juna weiß aus dem Aushang: Die Bäckerei gehört Frau Mondschein, und sie liest die Bewerbungen selbst.
+      - type: single-choice
+        id: anrede-waehlen
+        text: Welche Anrede zeigt ihr, dass Juna genau an diese Bäckerei schreibt?
+        options:
+          - text: "Sehr geehrte Damen und Herren,"
+            correct: false
+            info: So schreibt man, wenn man keinen Namen kennt. Juna kennt ihn.
+          - text: "Hallo,"
+            correct: false
+            info: Zu locker und ohne Namen.
+          - text: "Sehr geehrte Frau Mondschein,"
+            correct: true
+            info: Die Ansprechperson wird mit Namen angesprochen. Das zeigt, dass Juna sich informiert hat.
+          - text: "Liebe Frau Mondschein,"
+            correct: false
+            info: "„Liebe“ passt, wenn man sich schon kennt."
+        explanation: Wenn du die Ansprechperson kennst, sprich sie mit Namen an.
+  - type: section
+    id: regel
+    title: Teile, Reihenfolge und Zeichen
+    blocks:
+      - type: table
+        caption: Ein Bewerbungsschreiben von oben nach unten.
+        header: ["Teil", "Bei Juna"]
+        rows:
+          - ["Absender", "Juna Berg, Ahornweg 5, 12345 Neustadt"]
+          - ["Empfänger mit Ansprechperson", "Bäckerei Mondschein, Frau Mondschein, Marktplatz 3, 12345 Neustadt"]
+          - ["Ort und Datum", "Neustadt, 03.09.2026"]
+          - ["Betreff", "Bewerbung um ein Schülerpraktikum im April 2027"]
+          - ["Anrede", "Sehr geehrte Frau Mondschein,"]
+          - ["Einleitung, Hauptteil, Schluss", "worum es geht, was du kannst, Bitte um ein Gespräch"]
+          - ["Grußformel und Unterschrift", "Mit freundlichen Grüßen, darunter mit der Hand"]
+          - ["Anlagen", "Lebenslauf, Zeugnis"]
+      - type: note
+        title: Drei Zeichenregeln
+        blocks:
+          - type: text
+            text: |
+              **Betreff** ohne das Wort „Betreff“ und ohne Punkt. Nach der **Anrede** meist ein Komma, danach klein weiter.
+              Nach der **Grußformel** kein Punkt und kein Komma.
+  - type: section
+    id: uebung
+    title: Setz den Brief zusammen
+    blocks:
+      - type: vue-component
+        id: teile-ordnen
+        component: Ordnen
+        props:
+          runden: { data: ordnen-anschreiben }
+          texte:
+            frage: "Ordne die Teile von oben nach unten."
+            hoch: nach oben
+            runter: nach unten
+            falsch: "„{karte}“ steht zu weit oben. {hinweis}"
+            unbeantwortet: Bring die Teile in eine Reihenfolge.
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer":
+                  ["absender", "empfaenger", "datum", "betreff", "anrede", "text", "gruss", "unterschrift", "anlagen"],
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  ["unterschrift", "anlagen", "betreff", "datum", "empfaenger", "text", "gruss", "anrede", "absender"],
+              }
+      - type: matching
+        id: teil-fehlt
+        text: Frau Mondschein bekommt Bewerbungen, denen etwas fehlt. Welcher Teil ist es?
+        pairs:
+          - { left: "Sie weiß nicht, wohin sie antworten soll.", right: Absender }
+          - {
+              left: "Sie weiß nicht, ob es um ein Praktikum oder eine Lehre geht, ohne alles zu lesen.",
+              right: Betreff,
+            }
+          - { left: "Sie sieht nicht, ob der Brief von letzter Woche oder vom Vorjahr ist.", right: Datum }
+          - { left: "Sie erfährt nicht, dass ein Zeugnis dabei sein sollte.", right: Anlagen }
+        distractors:
+          - Grußformel
+        explanation: Jeder Teil beantwortet eine Frage der Leserin.
+      - type: single-choice
+        id: betreff-waehlen
+        text: Welche Zeile passt als Betreff für Leos Bewerbung (ausgedacht)?
+        options:
+          - text: "Bewerbung um ein Schülerpraktikum im April 2027"
+            correct: true
+            info: Anliegen und Zeitraum in wenigen Wörtern, ohne Satzzeichen am Ende.
+          - text: "Betreff: Bewerbung um ein Schülerpraktikum"
+            correct: false
+            info: Das Wort „Betreff“ schreibt man nicht davor.
+          - text: "Ich möchte gern bei Ihnen ein Praktikum machen."
+            correct: false
+            info: Ein ganzer Satz ist kein Betreff.
+          - text: "Sehr wichtige Nachricht für Sie!"
+            correct: false
+            info: Das Thema fehlt, und das Ausrufezeichen drängt.
+        explanation: Der Betreff nennt kurz und sachlich das Anliegen.
+      - type: multiple-choice
+        id: zeichen
+        text: Welche Zeilen aus Minas Brief (ausgedacht) sind in der Zeichensetzung richtig?
+        options:
+          - text: "Sehr geehrte Frau Mondschein,"
+            correct: true
+            info: Nach der Anrede steht meist ein Komma.
+          - text: "Mit freundlichen Grüßen."
+            correct: false
+            info: Nach der Grußformel steht kein Punkt.
+          - text: "Anfrage zu einem Schülerpraktikum im April 2027"
+            correct: true
+            info: Ein Betreff ohne Punkt und ohne das Wort „Betreff“.
+          - text: "Freundliche Grüße,"
+            correct: false
+            info: Nach der Grußformel steht auch kein Komma.
+        explanation: Komma nach der Anrede, nichts nach Betreff und Grußformel.
+        links:
+          - title: Amtliches Regelwerk (Rat für deutsche Rechtschreibung)
+            url: "https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/"
+          - title: Anschreiben (Bundesagentur für Arbeit)
+            url: "https://www.arbeitsagentur.de/bildung/bewerbung/anschreiben"

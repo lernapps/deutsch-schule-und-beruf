@@ -1,0 +1,43 @@
+# Teile eines Anschreibens von oben nach unten. Alles ist ausgedacht.
+- id: juna
+  auftrag: "Junas Anschreiben ist durcheinander. Ordne die Teile von oben nach unten."
+  saetze:
+    - {
+        id: absender,
+        platz: 1,
+        text: "Juna Berg, Ahornweg 5, 12345 Neustadt",
+        hinweis: "Wer schreibt, steht ganz oben.",
+      }
+    - {
+        id: empfaenger,
+        platz: 2,
+        text: "Bäckerei Mondschein, Frau Mondschein, Marktplatz 3, 12345 Neustadt",
+        hinweis: "Wohin der Brief geht, steht noch vor dem Anliegen.",
+      }
+    - {
+        id: datum,
+        platz: 3,
+        text: "Neustadt, 03.09.2026",
+        hinweis: "Ort und Datum stehen nach den Anschriften und vor dem Betreff.",
+      }
+    - {
+        id: betreff,
+        platz: 4,
+        text: "Bewerbung um ein Schülerpraktikum im April 2027",
+        hinweis: "Die Zeile nennt das Thema und steht über der Anrede.",
+      }
+    - {
+        id: anrede,
+        platz: 5,
+        text: "Sehr geehrte Frau Mondschein,",
+        hinweis: "Erst wird die Person angesprochen, dann folgt der Text.",
+      }
+    - {
+        id: text,
+        platz: 6,
+        text: "ich möchte gern Ihre Bäckerei kennenlernen.",
+        hinweis: "Der Text steht zwischen Anrede und Abschied.",
+      }
+    - { id: gruss, platz: 7, text: "Mit freundlichen Grüßen", hinweis: "Sie beendet den Text." }
+    - { id: unterschrift, platz: 8, text: "Juna Berg (mit der Hand)", hinweis: "Sie steht unter der Grußformel." }
+    - { id: anlagen, platz: 9, text: "Anlagen: Lebenslauf, Zeugnis", hinweis: "Was beiliegt, steht ganz unten." }

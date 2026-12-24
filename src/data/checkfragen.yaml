@@ -9,3 +9,13 @@
   kapitel: 1
   text: Sind die Zeiträume gleich geschrieben, ohne große Lücke und mit dem Neuesten oben?
   hinweis: "Lies nur die Zeitangaben: gleiche Form? Passt das Ende zum nächsten Anfang? Steht in jeder Rubrik das Spätere oben?"
+- id: beleg
+  nr: 3
+  kapitel: 2
+  text: Steht zu jeder Behauptung über dich ein Beleg?
+  hinweis: "Frag bei jedem Satz über dich: Woher weiß die Leserin, dass das stimmt?"
+- id: form
+  nr: 4
+  kapitel: 2
+  text: Stimmen Betreff, Anrede, Grußformel und ihre Zeichen?
+  hinweis: "Betreff ohne das Wort „Betreff“, Anrede mit Komma und dem Namen der Ansprechperson, Grußformel ohne Punkt und Komma."

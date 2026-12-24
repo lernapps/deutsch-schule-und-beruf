@@ -87,7 +87,7 @@ blocks:
           - text: "Sie liest das Blatt einmal schnell ganz durch."
             correct: false
             info: Beim schnellen Lesen überspringt man die Daten.
-          - text: "Sie lässt die Rechtschreibprüfung über den Text laufen."
+          - text: "Sie lässt die Rechtschreibprüfung des Programms über den ganzen Text laufen."
             correct: false
             info: Die Prüfung findet Schreibfehler, keine fehlenden Monate.
           - text: "Sie zählt, ob jede Rubrik gleich viele Zeilen hat."

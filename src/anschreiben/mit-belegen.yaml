@@ -1,0 +1,148 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Belege statt Behauptungen
+description: Zeig mit Beispielen, was du kannst, und sag, warum du gerade zu diesem Betrieb willst.
+competencies: [bewerbungsschreiben]
+scope: |
+  Im Hauptteil eines Bewerbungsschreibens steht zu jeder Stärke ein Beleg: etwas, das du getan hast und das man
+  nachfragen kann. Die Einleitung sagt, worum es geht und woher du die Stelle kennst. Der Schluss bittet um ein
+  Gespräch.
+blocks:
+  - type: section
+    id: einstieg
+    title: Woher soll sie das wissen?
+    blocks:
+      - type: text
+        text: |
+          Juna hat geschrieben: „Ich bin teamfähig.“ Frau Mondschein fragt sich: **Woher weiß ich, dass das stimmt?**
+      - type: single-choice
+        id: bester-beleg
+        text: Welcher Satz beantwortet Frau Mondscheins Frage am besten?
+        options:
+          - text: "Ich bin wirklich sehr teamfähig, arbeite gern mit anderen und helfe überall mit."
+            correct: false
+            info: Lauter gesagt, aber noch immer nur behauptet.
+          - text: "Im Kanu-Verein trainiere ich seit März mit zwei anderen die Kindergruppe."
+            correct: true
+            info: Eine Tätigkeit, die man nachfragen kann. Die Teamarbeit zeigt sich darin.
+          - text: "Teamfähigkeit ist mir in jeder Lebenslage wichtig."
+            correct: false
+            info: Was dir wichtig ist, zeigt noch nicht, was du tust.
+          - text: "In meiner Familie verstehen sich alle gut miteinander."
+            correct: false
+            info: Das sagt nichts über Junas eigenes Tun.
+        explanation: Ein Beleg ist etwas, das du getan hast.
+  - type: section
+    id: regel
+    title: Behauptung und Beleg
+    blocks:
+      - type: definition
+        term: Beleg
+        explanation: Ein Beleg ist eine Tatsache, die zeigt, dass eine Behauptung stimmt, am besten eine eigene Tätigkeit.
+      - type: table
+        caption: Die drei Teile des Textes.
+        header: ["Teil", "Das steht darin"]
+        rows:
+          - ["Einleitung", "worum es geht und woher du die Stelle kennst"]
+          - ["Hauptteil", "was du kannst, mit Beleg, und warum gerade dieser Betrieb"]
+          - ["Schluss", "Bitte um ein Gespräch"]
+      - type: note
+        title: Ein Satz, den viele schreiben
+        blocks:
+          - type: text
+            text: |
+              „Hiermit bewerbe ich mich …“ Die Bundesagentur für Arbeit rät davon ab: Dass du dich bewirbst, steht schon
+              im Betreff. Beginn mit etwas, das nur zu dir und diesem Betrieb passt.
+  - type: section
+    id: uebung
+    title: Finde und verbessere Belege
+    blocks:
+      - type: vue-component
+        id: belege-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-anschreiben }
+          auswahl: belege
+          anzahl: 5
+          texte: &st
+            karte: Wohin gehört dieser Satz?
+            falsch: "„{karte}“ liegt bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Ordne jede Karte einem Fach zu.
+            grenzfall: Ein Grenzfall
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer": { "interesse": "ohne", "alle": "ohne", "brot": "belegt", "frueh": "belegt", "team": "ohne" },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  { "interesse": "belegt", "alle": "ohne", "brot": "belegt", "frueh": "belegt", "team": "ohne" },
+              }
+      - type: matching
+        id: beleg-zuordnen
+        text: Vier ausgedachte Jugendliche behaupten etwas. Welcher Beleg passt zu welcher Behauptung?
+        pairs:
+          - { left: "Ich kann gut rechnen.", right: "Als Kassenwart rechne ich jeden Monat die Beiträge ab." }
+          - { left: "Ich stehe gern früh auf.", right: "Im Sommer habe ich ab sechs Uhr Zeitungen ausgetragen." }
+          - { left: "Ich arbeite sorgfältig.", right: "Beim Zukunftstag habe ich zwei Stunden lang Törtchen verziert." }
+          - { left: "Ich kann mit Kindern umgehen.", right: "Ich leite mit anderen die Kindergruppe im Verein." }
+        distractors:
+          - Das sagen auch meine Freunde.
+        explanation: Ein guter Beleg passt genau zu seiner Behauptung.
+      - type: single-choice
+        id: warum-hier
+        text: Juna will begründen, warum sie gerade zu Mondschein möchte. Welcher Satz passt?
+        options:
+          - text: "Ihre Bäckerei ist nur fünf Minuten von unserer Wohnung entfernt, das wäre praktisch."
+            correct: false
+            info: Ein kurzer Weg ist praktisch, sagt aber nichts über Interesse am Betrieb.
+          - text: "Ich habe gehört, dass Praktika bei Ihnen ziemlich entspannt sind."
+            correct: false
+            info: Das klingt, als wolle Juna wenig tun.
+          - text: "Irgendwo muss ich mein Praktikum ja machen."
+            correct: false
+            info: Damit sagt Juna, dass ihr der Betrieb egal ist.
+          - text: "Sie setzen Ihren Sauerteig selbst an, und genau das möchte ich lernen."
+            correct: true
+            info: Etwas Bestimmtes aus dem Betrieb, verbunden mit dem eigenen Wunsch.
+        explanation: Nenn etwas, das nur auf diesen Betrieb zutrifft.
+        links:
+          - title: Anschreiben (Bundesagentur für Arbeit)
+            url: "https://www.arbeitsagentur.de/bildung/bewerbung/anschreiben"
+      - type: vue-component
+        id: absaetze-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-anschreiben }
+          auswahl: absaetze
+          anzahl: 6
+          texte: *st
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "backen": "hauptteil",
+                    "gespraech": "schluss",
+                    "betrieb": "hauptteil",
+                    "zeit": "einleitung",
+                    "fragen": "schluss",
+                    "verein": "hauptteil",
+                  },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  {
+                    "backen": "schluss",
+                    "gespraech": "schluss",
+                    "betrieb": "hauptteil",
+                    "zeit": "einleitung",
+                    "fragen": "schluss",
+                    "verein": "hauptteil",
+                  },
+              }

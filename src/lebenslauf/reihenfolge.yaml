@@ -106,7 +106,7 @@ blocks:
           - text: "Kurz und sachlich eintragen: 01/2026 – 06/2026 Genesung nach Krankheit"
             correct: true
             info: Die Zeit ist erklärt, mehr muss man nicht verraten.
-          - text: Die Zeiten davor und danach so ändern, dass nichts fehlt
+          - text: Die Zeiten davor und danach so umschreiben, dass es aussieht, als ob gar nichts fehlt
             correct: false
             info: Erfundene Daten fallen auf und sind unehrlich.
           - text: Die Lücke lassen, weil niemand nach Daten schaut

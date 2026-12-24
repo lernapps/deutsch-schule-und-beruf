@@ -1,0 +1,143 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Prüfen und selbst schreiben
+description: Plane dein Anschreiben, finde Mängel in Entwürfen und schreib ein eigenes.
+competencies: [bewerbungsschreiben]
+scope: |
+  Du planst ein Bewerbungsschreiben mit dem Schreibfahrplan, prüfst Entwürfe mit zwei neuen Fragen (Belege? Form?) und
+  schreibst ein eigenes Anschreiben für eine ausgedachte Person.
+blocks:
+  - type: section
+    id: plan
+    title: Plane deinen Weg
+    blocks:
+      - type: text
+        text: Ein Anschreiben entsteht in vier Stationen. Tipp eine Karte an, dann eine Station.
+      - type: vue-component
+        id: fahrplan-anschreiben
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen-anschreiben }
+          anzahl: 5
+          texte:
+            aufgabe: "An welche Station gehört jede Karte?"
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+            vorrat: Schritte
+            station: "Station {nr}, {name}, Karten: {n}"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder unten"
+            falsch: "„{karte}“ passt nicht zu {gewaehltName}. Diese Station fragt: {gewaehltFrage} Welche Frage beantwortet die Karte?"
+            unbeantwortet: Leg jede Karte an eine Station.
+        examples:
+          accepted:
+            - { "seed": 1, "answer": { "zeichen": 4, "folge": 2, "belege": 2, "betrieb": 1, "saetze": 3 } }
+          rejected:
+            - { "seed": 1, "answer": { "zeichen": 1, "folge": 2, "belege": 2, "betrieb": 1, "saetze": 3 } }
+  - type: section
+    id: regel
+    title: Die Checkliste wächst
+    blocks:
+      - type: vue-component
+        id: liste-2
+        component: ChecklisteAnzeige
+        props:
+          fragen: { data: checkfragen }
+          bisKapitel: 2
+          texte: { data: meldungen }
+        nojs: |
+          Neu: Steht zu jeder Behauptung über dich ein Beleg? Stimmen Betreff, Anrede, Grußformel und ihre Zeichen?
+  - type: section
+    id: uebung
+    title: Finde die Mängel
+    blocks:
+      - type: vue-component
+        id: anschreiben-pruefen
+        component: Checkliste
+        props:
+          fragen: { data: checkfragen }
+          vorlagen: { data: checktexte-anschreiben }
+          bisKapitel: 2
+          alle: true
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { "seed": 1, "answer": { "beleg": { "urteil": "erfuellt" }, "form": { "urteil": "erfuellt" } } }
+          rejected:
+            - {
+                "seed": 1,
+                "answer": { "beleg": { "urteil": "nicht-erfuellt", "stellen": [1] }, "form": { "urteil": "erfuellt" } },
+              }
+      - type: single-choice
+        id: letzter-blick
+        text: Vor dem Abschicken liest Juna noch einmal. Was findet Frau Mondscheins Namen, falls er falsch geschrieben ist?
+        options:
+          - text: Die Rechtschreibprüfung, denn sie kennt alle Namen.
+            correct: false
+            info: Eigennamen kennt sie oft nicht und schlägt manchmal sogar Falsches vor.
+          - text: Ein Vergleich des Namens Buchstabe für Buchstabe mit dem Aushang.
+            correct: true
+            info: Nur die Quelle zeigt, wie der Name richtig geschrieben wird.
+          - text: Lautes Vorlesen des ganzen Briefs, denn dann klingt ein falscher Name seltsam.
+            correct: false
+            info: Viele Schreibweisen klingen gleich.
+          - text: Ein zweites Mal schnell überfliegen reicht dafür aus.
+            correct: false
+            info: Beim Überfliegen liest man, was man erwartet.
+        explanation: Namen und Daten prüft man an der Quelle.
+  - type: section
+    id: schreiben
+    title: Jetzt du
+    blocks:
+      - type: text
+        text: |
+          **Sam Winter (ausgedacht)** bewirbt sich um ein Schülerpraktikum in der Bäckerei Mondschein, Marktplatz 3,
+          12345 Neustadt, vom 12. bis 23. April 2027. Sam wohnt im Kastanienweg 12, 12345 Neustadt. Sam kocht seit
+          März 2025 freitags für fünf Personen, hat im August 2026 im Hofladen Gemüse verkauft und mag an der Bäckerei,
+          dass dort noch mit eigenem Sauerteig gebacken wird.
+      - type: open-task
+        id: eigenes-anschreiben
+        task: |
+          Schreib Sams Anschreiben, mit allen Teilen. Plane zuerst, schreib dann und prüf ihn mit den Fragen der
+          Checkliste. Deine eigenen Daten brauchst du nicht.
+        points:
+          - { text: "Alle Teile stehen in der richtigen Reihenfolge.", source: /anschreiben/teile-und-form/#regel }
+          - {
+              text: "Betreff, Anrede und Grußformel haben die richtigen Zeichen.",
+              source: /anschreiben/teile-und-form/#regel,
+            }
+          - { text: "Zu jeder Stärke steht etwas, das Sam getan hat.", source: /anschreiben/mit-belegen/#regel }
+          - {
+              text: "Ich sage, warum gerade diese Bäckerei, und bitte um ein Gespräch.",
+              source: /anschreiben/mit-belegen/#regel,
+            }
+        solution: |
+          Sam Winter, Kastanienweg 12, 12345 Neustadt
+
+          Bäckerei Mondschein, Frau Mondschein, Marktplatz 3, 12345 Neustadt
+
+          Neustadt, 04.09.2026
+
+          **Bewerbung um ein Schülerpraktikum vom 12. bis 23. April 2027**
+
+          Sehr geehrte Frau Mondschein,
+
+          bei Ihnen wird noch mit eigenem Sauerteig gebacken, und genau das möchte ich in meinem Schülerpraktikum
+          kennenlernen.
+
+          Seit März 2025 koche ich jeden Freitag für fünf Personen. Dabei plane ich Mengen und achte auf die Zeit. Im
+          August 2026 habe ich im Hofladen Gemüse verkauft und gemerkt, dass ich gern mit Kundschaft spreche.
+
+          Über eine Einladung zu einem Gespräch freue ich mich.
+
+          Mit freundlichen Grüßen
+
+          Sam Winter
+
+          Anlagen: Lebenslauf, Zeugnis

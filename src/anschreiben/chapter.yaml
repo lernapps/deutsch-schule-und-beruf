@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Bewerbungsschreiben
+summary: Aufbau und Form, Belege statt Behauptungen, prüfen und selbst schreiben.
+pages: [das-brauchst-du, teile-und-form, mit-belegen, pruefen-und-schreiben]
