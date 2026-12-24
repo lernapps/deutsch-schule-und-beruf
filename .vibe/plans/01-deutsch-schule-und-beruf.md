@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -90,9 +90,10 @@ Jugendliche üben Lebenslauf, Anschreiben, Vorstellungsgespräch, Folien und Pro
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja zu beiden Punkten. Briefform auf BA, Regelwerk und E20 ohne DIN-Maße (DIN als ungeprüft nennen), Begriffe wie E20. Video-Gespräch als Hinweis, Bewerbungsportale draußen. Foto kein Muss. Lebenslauf und Anschreiben gehören einer ausgedachten Person.
 
 ### Answers
 
@@ -118,15 +119,15 @@ Jugendliche üben Lebenslauf, Anschreiben, Vorstellungsgespräch, Folien und Pro
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
@@ -135,11 +136,42 @@ Jugendliche üben Lebenslauf, Anschreiben, Vorstellungsgespräch, Folien und Pro
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+Anker: Juna (ausgedacht) bewirbt sich um ein Praktikum in der ausgedachten Bäckerei Mondschein (Ansprechperson Frau Mondschein). Alle Daten erfunden, auf jeder Seite als ausgedacht kenntlich. Keine Eingabe eigener Daten, nichts gespeichert.
+
+Seiten (Wiederholung + Inhaltsseiten; jede Inhaltsseite mit mindestens vier Übungen, davon eine Frage als Pflichtübung; je Kapitel am Ende offene Aufgabe mit Checkliste und Musterlösung):
+1. `lebenslauf/`: das-brauchst-du (recap textverarbeitung) · rubriken · reihenfolge · pruefen-und-schreiben
+2. `anschreiben/`: das-brauchst-du (recap formeller-brief) · teile-und-form · mit-belegen · pruefen-und-schreiben
+3. `gespraech/`: das-brauchst-du (recap sprachregister-waehlen) · vorbereiten · antworten · sprache-und-probe
+4. `folien/`: das-brauchst-du (recap referat) · folien-pruefen · verbessern-und-vortragen
+5. `protokoll/`: das-brauchst-du (recap mitschreiben) · kopf-und-formen · ergebnisse-und-wiedergabe · pruefen-und-schreiben
+
+Muster der Übungen (leicht nach schwer: erkennen, zuordnen/ordnen, Mängel finden, selbst schreiben):
+- Legen: `Dokumentlegen` (neu, eigene Komponente). Daten `src/data/dokumente-*.yaml`: Felder (mit Aufgabe für den Leser), Bausteine mit Feld, Datum oder Rang, Ablenker. Der Generator setzt je Seed eine erfundene Person bzw. Sitzung zusammen. Prüft Feld und Reihenfolge; `reason` nennt Feld und Frage der Leserin. Dokumenttypen: Lebenslauf, Anschreiben, Protokollkopf, zwei Folien.
+- Folien: `Folienpruefer` (neu). Baut Folien aus Merkmalen (Menge, Sätze/Stichworte, Schriftgröße, Kontrast, Bild, Quelle, Gedankenzahl). Modi: beste Folie wählen; störendes Merkmal je Folie nennen.
+- Mängel prüfen: `Checkliste` + `ChecklisteAnzeige` (K-02, Kopie E20 b65d70c): Lebenslauf, Anschreiben, Protokoll mit 0 bis 2 Mängeln.
+- Ordnen und Sortieren: `Ordnen`, `Sortieren` (Kopie E20 b65d70c): Sätze des Anschreibens, Register (angemessen, zu locker, zu steif), Ergebnis/Verlauf/Nebensache.
+- Weg: `Schreibfahrplan` + `SchreibfahrplanAnzeige` (K-01, Kopie E20 b65d70c). Erweiterung: `zusatz` je Station auch in der Übung (Sprechen, Probe).
+- Feste Fragen (single-/multiple-choice, matching): Antworten auf Gesprächsfragen (die ganze Antwort zählt), Proben zum typischen Fehler. Gleich viele Optionen je Frage, Lösungsposition wechselt.
+- Offene Aufgaben (`open-task`): Lebenslauf für eine andere erfundene Person außerhalb der App, Anschreiben, Probegespräch mit Partner, drei Folien und Vortrag, Ergebnisprotokoll.
+
+Je Seite (Einstieg · Wechsel · Ergebnis · Geschichte):
+- lebenslauf/rubriken: Frage „Was sucht Frau Mondschein zuerst?“ · lesen, legen, zuordnen · Juna-Lebenslauf steht · Juna will das Praktikum
+- lebenslauf/reihenfolge: zwei Schulzeiten ordnen · ordnen, Datum prüfen · einheitliche Liste · Juna trägt nach
+- lebenslauf/pruefen-und-schreiben: Lebenslauf mit Mängeln · prüfen, planen, schreiben · eigener Text für Leo (ausgedacht) · Junas Lebenslauf geht ab
+- anschreiben/teile-und-form: Brief ohne Betreff · legen, Form wählen · Gerüst · Juna schreibt an die Bäckerei
+- anschreiben/mit-belegen: „Ich bin teamfähig“ prüfen · sortieren, ersetzen · Belege · Juna sucht Belege
+- anschreiben/pruefen-und-schreiben: Entwurf mit Mängeln · prüfen, planen, schreiben · eigenes Anschreiben · Brief geht ab
+- gespraech/vorbereiten: Einladung · Schritte ordnen, Stationen · Vorbereitungsplan · Juna ist eingeladen
+- gespraech/antworten: Frage „Warum zu uns?“ · Antworten wählen · Antwortmuster · im Büro von Frau Mondschein
+- gespraech/sprache-und-probe: „Hey, alles klar?“ · sortieren, Probe · Probegespräch · Juna probt mit einem Partner
+- folien/folien-pruefen: zwei Folien · vergleichen, Merkmal nennen · Blick für Folien · Juna berichtet der Klasse
+- folien/verbessern-und-vortragen: überladene Folie · verteilen, planen, sprechen · drei eigene Folien · Vortrag
+- protokoll/kopf-und-formen: „Wer war da?“ · legen, unterscheiden · fertiger Kopf · Auswertungsstunde
+- protokoll/ergebnisse-und-wiedergabe: Mitschrift · auswählen, umformen · sachliche Sätze · Juna führt Protokoll
+- protokoll/pruefen-und-schreiben: Protokoll mit Mängeln · prüfen, schreiben · eigenes Protokoll · Abschluss
+
+Was die App nicht kann: eigene Texte und Gespräche nicht bewerten (Selbstkontrolle), keine Maße nach DIN 5008 (ungeprüft).
+Neues Kapitel: Ordner in `src/`, Daten in `src/data/`, Komponenten wiederverwenden.
 
 ## Code
 
@@ -159,12 +191,20 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Komponenten kopieren (Schreibfahrplan, Checkliste, Ordnen, Sortieren, Zufall von E20 b65d70c) und Dokumentlegen bauen, mit Tests
+- [ ] Musterseite lebenslauf/rubriken: Einstieg, Erklärung, Übungen, Rückmeldungen
+<!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel 1 Lebenslauf: Wiederholung, reihenfolge, pruefen-und-schreiben
+- [ ] Kapitel 2 Anschreiben: vier Seiten
+- [ ] Kapitel 3 Vorstellungsgespräch: vier Seiten
+- [ ] Folienpruefer bauen und Kapitel 4 Folien: drei Seiten
+- [ ] Kapitel 5 Protokoll: vier Seiten
+- [ ] Selbsteinschätzung je Kapitel, README, Tests aller Generatoren über viele Seeds
+<!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
