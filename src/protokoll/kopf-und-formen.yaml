@@ -39,6 +39,16 @@ blocks:
         term: Tagesordnung
         explanation: Die Tagesordnung ist die Liste der Punkte, über die gesprochen wird.
       - type: table
+        caption: Der Kopf. Jeder Teil beantwortet eine Frage der Person, die gefehlt hat.
+        header: ["Teil", "Frage"]
+        rows:
+          - ["Anlass", "Worum ging es?"]
+          - ["Datum mit Beginn und Ende", "Wann war es?"]
+          - ["Ort", "Wo war es?"]
+          - ["Anwesende und Fehlende", "Wer war da, wer muss noch informiert werden?"]
+          - ["Protokollführung", "Wen kann ich fragen?"]
+          - ["Tagesordnung", "Welche Punkte standen auf dem Plan?"]
+      - type: table
         caption: Zwei Formen des Protokolls.
         header: ["Form", "Enthält"]
         rows:
@@ -136,19 +146,19 @@ blocks:
       - type: single-choice
         id: unklar
         text: |
-          Junas Mitschrift zum Ausflug: „26.9.?? / Leo: super / nächstes Mal“. Welcher Satz gehört ins
+          Junas Mitschrift zu den Kosten: „Saal 50 €?? / Sam: zu teuer / Herr Kaya fragt nach“. Welcher Satz gehört ins
           Ergebnisprotokoll?
         options:
-          - text: Der Ausflug findet am 26.09. statt.
+          - text: Der Saal für den Vortragsabend kostet 50 Euro.
             correct: false
-            info: Die Fragezeichen zeigen, dass nichts beschlossen ist.
-          - text: Leo findet den Ausflug am 26.09. super.
+            info: Die Fragezeichen zeigen, dass der Preis nicht feststeht.
+          - text: Sam findet, dass der Saal viel zu teuer ist.
             correct: false
             info: Eine Meinung ist kein Ergebnis.
-          - text: Zum Ausflug wurde nichts gesagt.
+          - text: Über die Kosten des Saals wurde nicht gesprochen.
             correct: false
-            info: Es wurde gesprochen, nur noch nicht entschieden.
-          - text: Über den Termin, etwa den 26.09., wird nächstes Mal entschieden.
+            info: Es wurde gesprochen, nur der Preis ist offen.
+          - text: Herr Kaya klärt, was der Saal kostet.
             correct: true
-            info: Der Satz gibt den Stand wieder, ohne mehr zu behaupten.
+            info: Eine verteilte Aufgabe, ohne mehr zu behaupten.
         explanation: Ein Protokoll macht aus Unsicherem keinen Beschluss. Im Zweifel fragst du nach.

@@ -13,11 +13,11 @@
         zusatz: ["Betrieb und Stelle", "Beispiele und Fragen", "Sprechen", "Probe"],
       }
   karten:
-    - { id: betrieb, text: "Ich informiere mich, was die Bäckerei herstellt.", stationen: [1] }
+    - { id: betrieb, text: "Ich sehe mir an, was die Bäckerei anbietet.", stationen: [1] }
     - { id: sucht, text: "Ich überlege, was Frau Mondschein über mich wissen will.", stationen: [1] }
     - { id: beispiele, text: "Ich notiere zu jeder Stärke ein Beispiel.", stationen: [2] }
     - { id: fragen, text: "Ich schreibe zwei Fragen an den Betrieb auf.", stationen: [2] }
     - { id: saetze, text: "Ich sage meine Antworten laut in ganzen Sätzen.", stationen: [3] }
     - { id: nachfragen, text: "Ich spreche deutlich und lasse kurze Pausen.", stationen: [3] }
     - { id: partner, text: "Ich spiele das Gespräch mit jemandem durch.", stationen: [4] }
-    - { id: aendern, text: "Ich ändere nach der Rückmeldung eine Antwort, die stockt.", stationen: [4] }
+    - { id: aendern, text: "Ich formuliere eine Antwort neu, bei der ich beim Üben hängen blieb.", stationen: [4] }

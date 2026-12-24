@@ -41,6 +41,7 @@
     - {
         frage: ordnung,
         satz: 4,
+        paar: 3,
         text: "Schulbildung: 08/2018 – 07/2020 Grundschule am Stadtpark",
         grund: "Zwischen 07/2020 und 08/2022 fehlen zwei Jahre.",
       }
@@ -48,8 +49,9 @@
         frage: ordnung,
         satz: 5,
         neu: true,
+        paar: 5,
         text: "Praktika und Erfahrungen: 03/2024 Aushilfe beim Schulfest",
-        grund: "Der ältere Eintrag steht über dem neueren.",
+        grund: "Der ältere Eintrag steht über dem neueren; die beiden gehören getauscht.",
       }
 - id: leo
   auftrag: "Leos Lebenslauf für die Bäckerei Mondschein, Zeile für Zeile (ausgedacht)."
@@ -93,6 +95,7 @@
     - {
         frage: ordnung,
         satz: 4,
+        paar: 3,
         text: "Schulbildung: 08/2017 – 07/2019 Lindenschule",
         grund: "Zwischen 07/2019 und 08/2021 fehlen zwei Jahre.",
       }
@@ -100,8 +103,9 @@
         frage: ordnung,
         satz: 5,
         neu: true,
+        paar: 5,
         text: "Praktika und Erfahrungen: 04/2024 Zukunftstag bei der Feuerwehr",
-        grund: "Der ältere Eintrag steht über dem neueren.",
+        grund: "Der ältere Eintrag steht über dem neueren; die beiden gehören getauscht.",
       }
 - id: mina
   auftrag: "Minas Lebenslauf für die Bäckerei Mondschein, Zeile für Zeile (ausgedacht)."
@@ -145,6 +149,7 @@
     - {
         frage: ordnung,
         satz: 4,
+        paar: 3,
         text: "Schulbildung: 08/2018 – 07/2020 Sonnenschule",
         grund: "Zwischen 07/2020 und 08/2022 fehlen zwei Jahre.",
       }
@@ -152,6 +157,7 @@
         frage: ordnung,
         satz: 5,
         neu: true,
+        paar: 5,
         text: "Praktika und Erfahrungen: 03/2024 Aushilfe beim Flohmarkt der Schule",
-        grund: "Der ältere Eintrag steht über dem neueren.",
+        grund: "Der ältere Eintrag steht über dem neueren; die beiden gehören getauscht.",
       }

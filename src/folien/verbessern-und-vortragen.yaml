@@ -34,6 +34,16 @@ blocks:
     id: regel
     title: Teilen und sprechen
     blocks:
+      - type: example
+        title: Aus einer Folie werden zwei
+        blocks:
+          - type: text
+            text: |
+              **Vorher:** „Brot und Laden“ mit sechs Punkten: Mehl mischen, kneten, backen, grüßen, kassieren, einpacken.
+
+              **Nachher:** „Brot backen“ mit Mehl mischen, kneten, backen. „Verkaufen“ mit grüßen, kassieren, einpacken.
+
+              Probe: Passt die Überschrift über alle Punkte? Brauchst du ein „und“, sind es oft zwei Folien.
       - type: table
         caption: So bereitet Juna den Vortrag vor.
         header: ["Station", "Das tut Juna"]
@@ -102,8 +112,8 @@ blocks:
             stationen:
               - { nr: 1, name: Ziel und Adressat, frage: "Für wen spreche ich, und wozu?" }
               - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
-              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
-              - { nr: 4, name: Überarbeiten, frage: "Was ändere ich nach einem Probelauf?" }
+              - { nr: 3, name: Sprechen, frage: "Wie sage ich es frei und in ganzen Sätzen?" }
+              - { nr: 4, name: Probe, frage: "Was ändere ich nach einem Probelauf?" }
             vorrat: Schritte
             station: "Station {nr}, {name}, Karten: {n}"
             leer: hier ablegen
@@ -142,3 +152,6 @@ blocks:
           **Folie 3: Im Laden** · Verkauf ab 7 Uhr · Kundschaft begrüßen
 
           Zu den Bildern steht jeweils „Bild: eigene Zeichnung“.
+
+          Gesprochen zu Folie 1: „Um sechs Uhr ging es für mich los. Zuerst habe ich den Teig abgewogen und dann die Brote
+          geformt.“

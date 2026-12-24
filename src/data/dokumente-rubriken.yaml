@@ -88,13 +88,23 @@
       }
     - {
         id: essen,
+        gruppe: spass,
         text: "Lieblingsessen: Spaghetti mit Zimt",
         hinweis: "Frau Mondschein will wissen, ob Juna zum Betrieb passt. Sagt diese Angabe etwas dazu?",
       }
     - { id: eltern, text: "Beruf des Vaters: Dachdecker", hinweis: "Es geht um Juna, nicht um ihre Familie." }
-    - { id: hamster, text: "Mag keine Montage", hinweis: "Sagt das etwas darüber, was Juna kann oder gemacht hat?" }
+    - {
+        id: hamster,
+        gruppe: spass,
+        text: "Mag keine Montage",
+        hinweis: "Sagt das etwas darüber, was Juna kann oder gemacht hat?",
+      }
     - {
         id: serie,
+        gruppe: spass,
         text: "Lieblingsserie: Die Raumpiraten",
         hinweis: "Sagt das etwas darüber, was Juna kann oder gemacht hat?",
       }
+    - { id: geschwister, text: "Geschwister: zwei Brüder", hinweis: "Es geht um Juna, nicht um ihre Familie." }
+    - { id: note, text: "Note in Sport: 2", hinweis: "Einzelne Noten stehen im Zeugnis. Braucht die Leserin sie hier?" }
+    - { id: abschluss, feld: schule, text: "angestrebter Abschluss: Abitur 2030", hinweis: "Es geht um die Schule." }

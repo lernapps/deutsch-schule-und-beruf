@@ -53,6 +53,29 @@ blocks:
     id: uebung
     title: Antworten wählen
     blocks:
+      - type: vue-component
+        id: was-fehlt
+        component: Sortieren
+        props:
+          runden: { data: sortieren-schwaeche }
+          auswahl: fehlt
+          anzahl: 5
+          texte:
+            karte: Was fehlt dieser Antwort?
+            falsch: "„{karte}“ liegt bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Ordne jede Karte einem Fach zu.
+            grenzfall: Ein Grenzfall
+        examples:
+          accepted:
+            - {
+                "seed": 1,
+                "answer": { "f3": "betrieb", "f6": "beispiel", "f5": "ganz", "f2": "beispiel", "f4": "betrieb" },
+              }
+          rejected:
+            - {
+                "seed": 1,
+                "answer": { "f3": "beispiel", "f6": "beispiel", "f5": "ganz", "f2": "beispiel", "f4": "betrieb" },
+              }
       - type: single-choice
         id: schwaeche
         text: Juna wird nach ihrer Schwäche gefragt. Welche Antwort ist ehrlich, ohne sie zu beschönigen oder sich abzuwerten?
@@ -75,6 +98,7 @@ blocks:
         component: Sortieren
         props:
           runden: { data: sortieren-schwaeche }
+          auswahl: schwaeche
           anzahl: 5
           texte:
             karte: Wie klingt diese Antwort auf „Was ist deine Schwäche?“
@@ -87,11 +111,11 @@ blocks:
                 "seed": 1,
                 "answer":
                   {
-                    "merken": "ehrlich",
                     "dumm": "schlecht",
+                    "keine": "geschoent",
                     "perfekt": "geschoent",
-                    "chaos": "schlecht",
                     "hektik": "ehrlich",
+                    "chaos": "schlecht",
                   },
               }
           rejected:
@@ -99,11 +123,11 @@ blocks:
                 "seed": 1,
                 "answer":
                   {
-                    "merken": "schlecht",
-                    "dumm": "schlecht",
+                    "dumm": "geschoent",
+                    "keine": "geschoent",
                     "perfekt": "geschoent",
-                    "chaos": "schlecht",
                     "hektik": "ehrlich",
+                    "chaos": "schlecht",
                   },
               }
       - type: matching
@@ -121,7 +145,8 @@ blocks:
           - { left: "„Was machst du, wenn viel los ist?“", right: "„Ich bleibe ruhig und frage, was zuerst dran ist.“" }
           - { left: "„Hast du noch Fragen an mich?“", right: "„Ja, wann beginnt morgens die Arbeit?“" }
         distractors:
-          - "„Keine Ahnung, Hauptsache Ferien.“"
+          - "„Ich bin pünktlich und ordentlich.“"
+          - "„Das habe ich im Anschreiben geschrieben.“"
         explanation: Jede Antwort nimmt auf, was gefragt ist.
       - type: single-choice
         id: nicht-verstanden

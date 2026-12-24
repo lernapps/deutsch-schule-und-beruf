@@ -12,5 +12,10 @@
 - id: rede
   nr: 3
   kapitel: 5
-  text: Sind Aussagen sachlich wiedergegeben, ohne wörtliche Rede?
-  hinweis: "Stehen Anführungszeichen da? Weiß man, wer etwas gesagt hat?"
+  text: Weiß man, wer was tut oder meint, ohne wörtliche Rede und in derselben Zeit wie der Rest?
+  hinweis: "Stehen Anführungszeichen da? Fehlt ein Name? Steht eine Zeile in der Vergangenheit?"
+- id: ablauf
+  nr: 4
+  kapitel: 5
+  text: Folgt das Protokoll der Tagesordnung, und steht zu jedem Punkt das Ergebnis?
+  hinweis: "Vergleiche die Tagesordnung Punkt für Punkt mit den nummerierten Zeilen."

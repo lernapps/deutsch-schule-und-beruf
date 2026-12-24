@@ -3,7 +3,7 @@
   nr: 1
   kapitel: 1
   text: Sagt jede Angabe etwas über die Person, das der Bäckerei nützt?
-  hinweis: "Frag bei jeder Zeile: Was erfährt Frau Mondschein hier über die Person und ihre Arbeit?"
+  hinweis: "Frag bei jeder Zeile: Was erfährt Frau Mondschein hier über die Person und ihre Arbeit? Und klingt die Angabe sachlich?"
 - id: ordnung
   nr: 2
   kapitel: 1
@@ -19,3 +19,8 @@
   kapitel: 2
   text: Stimmen Betreff, Anrede, Grußformel und ihre Zeichen?
   hinweis: "Betreff ohne das Wort „Betreff“, Anrede mit Komma und dem Namen der Ansprechperson, Grußformel ohne Punkt und Komma."
+- id: inhalt
+  nr: 5
+  kapitel: 2
+  text: Nenne ich Praktikum, Zeitraum und warum dieser Betrieb, und bitte ich um ein Gespräch?
+  hinweis: "Such die Zeile mit dem Anliegen und die letzte Zeile vor dem Gruß. Fehlt dort etwas?"

@@ -31,3 +31,11 @@ test("0, 1 und 2 Mängel kommen vor; Lösung richtig, falsch falsch", () => {
   }
   expect([...zahlen].sort()).toEqual([0, 1, 2]);
 });
+
+test("Paar-Mangel: eine Zeile, die andere oder beide gelten", () => {
+  const task = generate(1, d);
+  const paar = { ...task, alle: true, maengel: [{ frage: "ton", satz: 2, paar: 3 }] };
+  for (const stellen of [[2], [3], [2, 3]])
+    expect(check(paar, { ton: { urteil: "nicht-erfuellt", stellen } })).toBe(true);
+  expect(check(paar, { ton: { urteil: "nicht-erfuellt", stellen: [1, 2] } })).toBe(false);
+});

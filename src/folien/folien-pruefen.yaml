@@ -37,15 +37,23 @@ blocks:
     blocks:
       - type: table
         caption: So prüft Juna ihre Folien.
-        header: ["Merkmal", "Gut ist"]
+        header: ["Merkmal", "Gut ist", "Sonst passiert"]
         rows:
-          - ["Menge", "wenige Punkte"]
-          - ["Sprache", "Stichworte statt ganzer Sätze"]
-          - ["Schriftgröße", "groß genug für die letzte Reihe"]
-          - ["Kontrast", "dunkel auf hell oder umgekehrt"]
-          - ["Gedanken", "ein Thema je Folie"]
-          - ["Bild", "nur, wenn es das Thema zeigt"]
-          - ["Quelle", "steht beim Bild"]
+          - ["Menge", "höchstens etwa fünf Punkte", "Die Klasse liest und hört nicht zu."]
+          - ["Sprache", "Stichworte statt ganzer Sätze", "Juna liest ab."]
+          - ["Schriftgröße", "groß genug für die letzte Reihe", "Hinten erkennt man nichts."]
+          - ["Kontrast", "dunkel auf hell oder umgekehrt", "Die Schrift verschwindet."]
+          - ["Gedanken", "ein Thema je Folie", "Man weiß nicht, worum es gerade geht."]
+          - ["Bild", "nur, wenn es das Thema zeigt", "Das Bild lenkt ab."]
+          - ["Quelle", "steht beim Bild", "Niemand weiß, woher es stammt."]
+      - type: example
+        title: Schlecht und gut
+        blocks:
+          - type: text
+            text: |
+              **Schlecht:** Überschrift „Brot“, darunter: „Am Anfang habe ich das Mehl abgewogen und dann alles geknetet.“
+
+              **Gut:** Überschrift „Teig machen“, darunter drei Stichworte: Mehl abwiegen · Wasser zugeben · kneten.
       - type: note
         title: Bildquellen
         blocks:
@@ -57,6 +65,17 @@ blocks:
     id: uebung
     title: Wähle und benenne
     blocks:
+      - type: matching
+        id: rat
+        text: Leo bittet um Rat zu seiner Folie. Welcher Rat passt zu welchem Problem?
+        pairs:
+          - { left: "Elf Stichworte auf einmal", right: "Auf zwei Folien verteilen oder streichen" }
+          - { left: "Hellgelb auf Weiß", right: "Eine dunkle Schriftfarbe wählen" }
+          - { left: "Ein Zeichentrick-Hund neben dem Ofen", right: "Ein Bild wählen, das den Ofen zeigt" }
+          - { left: "Ein Foto aus dem Netz ohne Angabe", right: "Prüfen, ob man es nutzen darf, und die Quelle nennen" }
+        distractors:
+          - Die Folie länger stehen lassen
+        explanation: Jeder Rat behebt genau ein Problem.
       - type: vue-component
         id: beste-folie
         component: Folienpruefer
@@ -98,7 +117,7 @@ blocks:
           merkmale: { data: folien-merkmale }
           bilder: { data: folien-bilder }
           modus: stoert
-          anzahl: 3
+          anzahl: 4
           quellenzeile: "Bild: eigene Zeichnung"
           texte:
             frageBeste: Welche Folie unterstützt Junas Vortrag am besten?
@@ -120,17 +139,6 @@ blocks:
             ohneQuelle: ohne Bildquelle
         examples:
           accepted:
-            - { "seed": 1, "answer": { "1": "klein", "2": "saetze", "3": "bild" } }
+            - { "seed": 1, "answer": { "1": "klein", "2": "blass", "3": "saetze", "4": "bild" } }
           rejected:
-            - { "seed": 1, "answer": { "1": "blass", "2": "saetze", "3": "bild" } }
-      - type: matching
-        id: rat
-        text: Leo bittet um Rat zu seiner Folie. Welcher Rat passt zu welchem Problem?
-        pairs:
-          - { left: "Elf Stichworte auf einmal", right: "Auf zwei Folien verteilen oder streichen" }
-          - { left: "Hellgelb auf Weiß", right: "Eine dunkle Schriftfarbe wählen" }
-          - { left: "Ein Zeichentrick-Hund neben dem Ofen", right: "Ein Bild wählen, das den Ofen zeigt" }
-          - { left: "Ein Foto aus dem Netz ohne Angabe", right: "Prüfen, ob man es nutzen darf, und die Quelle nennen" }
-        distractors:
-          - Die Schrift kursiv setzen
-        explanation: Jeder Rat behebt genau ein Problem.
+            - { "seed": 1, "answer": { "1": "blass", "2": "blass", "3": "saetze", "4": "bild" } }

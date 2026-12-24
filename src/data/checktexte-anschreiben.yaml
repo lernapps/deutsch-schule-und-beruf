@@ -1,11 +1,11 @@
 # Anschreiben mit Mängelkatalog. Alle Personen und Betriebe sind ausgedacht.
 - id: juna
   auftrag: "Junas Anschreiben an Frau Mondschein, Zeile für Zeile (ausgedacht). Die Anschriften und das Datum sind geprüft."
-  fragen: [beleg, form]
+  fragen: [beleg, form, inhalt]
   saetze:
     - "Bewerbung um ein Schülerpraktikum im April 2027"
     - "Sehr geehrte Frau Mondschein,"
-    - "vom 12. bis 23. April 2027 möchte ich in Ihrer Bäckerei ein Praktikum machen."
+    - "vom 12. bis 23. April 2027 möchte ich in Ihrer Bäckerei ein Praktikum machen, weil Sie noch selbst den Sauerteig ansetzen."
     - "Sonntags backe ich mit meiner Oma Brot und weiß, wie man Teig knetet."
     - "Als Trainerin im Kanu-Verein habe ich gelernt, für eine Gruppe verantwortlich zu sein."
     - "Über eine Einladung zum Gespräch freue ich mich."
@@ -49,16 +49,23 @@
         grund: "Die Ansprechperson ist bekannt und wird mit Namen angesprochen.",
       }
     - { frage: form, satz: 7, text: "Mit freundlichen Grüßen.", grund: "Nach der Grußformel steht kein Punkt." }
+    - {
+        frage: inhalt,
+        satz: 3,
+        text: "ich finde Backen spannend und würde gern irgendwann bei Ihnen ein Praktikum machen, weil Sie selbst Sauerteig ansetzen.",
+        grund: "Der Zeitraum fehlt.",
+      }
+    - { frage: inhalt, satz: 6, text: "Dann bis bald.", grund: "Die Bitte um ein Gespräch fehlt." }
 - id: leo
   auftrag: "Leos Anschreiben an Frau Mondschein, Zeile für Zeile (ausgedacht). Die Anschriften und das Datum sind geprüft."
-  fragen: [beleg, form]
+  fragen: [beleg, form, inhalt]
   saetze:
     - "Bewerbung um ein Schülerpraktikum im April 2027"
     - "Sehr geehrte Frau Mondschein,"
-    - "auf Ihrer Internetseite habe ich gelesen, dass Sie Praktika anbieten, und ich bewerbe mich dafür."
+    - "auf Ihrer Internetseite habe ich gelesen, dass Sie schon um sechs öffnen. Wie das gelingt, möchte ich vom 12. bis 23. April 2027 im Praktikum lernen."
     - "Als Kassenwart im Sportverein zähle ich jeden Monat das Geld und verrechne mich selten."
     - "In der Gärtnerei Grünblatt habe ich im Praktikum Kundschaft bedient."
-    - "Ich freue mich auf Ihre Antwort."
+    - "Über eine Einladung zum Gespräch freue ich mich."
     - "Mit freundlichen Grüßen"
   varianten:
     - { satz: 4, text: "Jeden Samstag koche ich für die Familie, so kenne ich Rezepte und Mengen." }
@@ -85,16 +92,23 @@
         grund: "Frau Mondschein ist bekannt und wird mit Namen angesprochen.",
       }
     - { frage: form, satz: 7, text: "Mit freundlichen Grüßen,", grund: "Nach der Grußformel steht kein Komma." }
+    - {
+        frage: inhalt,
+        satz: 3,
+        text: "hiermit bewerbe ich mich um ein Praktikum.",
+        grund: "Eine Floskel; Zeitraum und Grund für diesen Betrieb fehlen.",
+      }
+    - { frage: inhalt, satz: 6, text: "Ich freue mich auf Ihre Antwort.", grund: "Die Bitte um ein Gespräch fehlt." }
 - id: mina
   auftrag: "Minas Anschreiben an Frau Mondschein, Zeile für Zeile (ausgedacht). Die Anschriften und das Datum sind geprüft."
-  fragen: [beleg, form]
+  fragen: [beleg, form, inhalt]
   saetze:
     - "Bewerbung um ein Praktikum in der Backstube, April 2027"
     - "Sehr geehrte Frau Mondschein,"
-    - "beim Zukunftstag in der Konditorei Zuckerhut habe ich gemerkt, dass mich das Backen begeistert."
+    - "seit dem Zukunftstag in einer Konditorei möchte ich backen lernen, am liebsten vom 12. bis 23. April 2027 bei Ihnen, weil Sie auch auf dem Wochenmarkt verkaufen."
     - "Dort habe ich zwei Stunden lang Törtchen verziert und dabei sorgfältig gearbeitet."
     - "Als Klassensprecherin vermittle ich, wenn es in der Klasse Streit gibt."
-    - "Gern stelle ich mich Ihnen persönlich vor."
+    - "Gern stelle ich mich Ihnen in einem Gespräch persönlich vor."
     - "Freundliche Grüße"
   varianten:
     - { satz: 5, text: "Zu Hause spreche ich Türkisch und Deutsch und kann Kundschaft in beiden Sprachen bedienen." }
@@ -116,3 +130,15 @@
     - { frage: form, satz: 1, text: "Betreff: Praktikum", grund: "Das Wort „Betreff“ schreibt man nicht davor." }
     - { frage: form, satz: 2, text: "Hallo Frau Mondschein,", grund: "„Hallo“ ist für eine Bewerbung zu locker." }
     - { frage: form, satz: 7, text: "Liebe Grüße!", grund: "So verabschiedet man sich von Bekannten." }
+    - {
+        frage: inhalt,
+        satz: 3,
+        text: "vom 12. bis 23. April 2027 möchte ich irgendwo ein Praktikum machen, vielleicht bei Ihnen.",
+        grund: "Warum gerade dieser Betrieb, bleibt offen.",
+      }
+    - {
+        frage: inhalt,
+        satz: 6,
+        text: "Melden Sie sich einfach, falls Sie Zeit haben.",
+        grund: "Die Bitte um ein Gespräch fehlt.",
+      }

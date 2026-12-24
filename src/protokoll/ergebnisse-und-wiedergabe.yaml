@@ -13,22 +13,22 @@ blocks:
       - type: text
         text: |
           In Junas Mitschrift steht: „Aula 20.5.!!“, „Leo: Halle zu klein“, „Mina + Leo Einladungen“, „Stunde zog sich“.
-      - type: single-choice
+      - type: multiple-choice
         id: ins-protokoll
-        text: Welcher Eintrag gehört sicher ins Ergebnisprotokoll?
+        text: Welche Einträge gehören ins Ergebnisprotokoll?
         options:
+          - text: "„Aula 20.5.!!“"
+            correct: true
+            info: Ort und Termin stehen fest, das gilt für später.
           - text: "„Leo: Halle zu klein“"
             correct: false
             info: Ein Argument auf dem Weg, kein Ergebnis.
-          - text: "„Stunde zog sich“"
-            correct: false
-            info: Eine Meinung über die Stunde.
           - text: "„Mina + Leo Einladungen“"
             correct: true
             info: Eine verteilte Aufgabe gehört hinein.
-          - text: "„Aula gefällt Leo“"
+          - text: "„Stunde zog sich“"
             correct: false
-            info: Wem etwas gefällt, ist kein Ergebnis.
+            info: Eine Meinung über die Stunde.
         explanation: Ergebnisse, Beschlüsse und Aufgaben zählen.
   - type: section
     id: regel
@@ -42,11 +42,28 @@ blocks:
           - ["„Die Halle ist doch viel zu klein.“", "Leo wendet ein, die Halle sei zu klein."]
       - type: text
         text: |
-          Gib wieder, ohne zu werten. Die **indirekte Rede** steht im **Konjunktiv I** (er sei, sie habe, sie wolle).
-          Sieht er genauso aus wie der Indikativ (sie haben), nimmst du den Konjunktiv II (sie hätten).
+          Was beschlossen ist, steht als Tatsache da. Was jemand meint oder vorschlägt, steht in **indirekter Rede**.
+      - type: definition
+        term: indirekte Rede
+        explanation: Indirekte Rede gibt wieder, was jemand gesagt hat, ohne Anführungszeichen, etwa „Sam sagt, er sei krank“.
+      - type: definition
+        term: Konjunktiv
+        explanation: |
+          Eine Form des Verbs. Konjunktiv I: er sei, sie habe. Konjunktiv II: sie wären, sie hätten. Indikativ ist die
+          normale Form: er ist, sie hat.
+      - type: table
+        caption: In vier Schritten zur indirekten Rede. Sam sagt am 05.05. „Ich habe morgen Zeit.“
+        header: ["Schritt", "Ergebnis"]
+        rows:
+          - ["1. Wer spricht? Die Person anpassen.", "ich wird zu er"]
+          - ["2. Verb in den Konjunktiv I. Sieht er aus wie der Indikativ, Konjunktiv II.", "er habe (sie hätten)"]
+          - ["3. Zeit- und Ortswörter anpassen.", "morgen wird zu am 06.05."]
+          - ["4. Ein Redewort ohne Wertung wählen: sagt, erklärt, wendet ein.", "Sam sagt, er habe am 06.05. Zeit."]
+      - type: text
+        text: "Falsch wäre: „Sam jammert, er hat morgen Zeit.“ Das wertet, steht im Indikativ, und „morgen“ stimmt später nicht."
   - type: section
     id: uebung
-    title: Auswählen und umformen
+    title: Auswählen und wiedergeben
     blocks:
       - type: vue-component
         id: mitschrift-sortieren
@@ -65,20 +82,43 @@ blocks:
                 "seed": 1,
                 "answer":
                   {
-                    "e2": "ergebnis",
-                    "k1": "keins",
-                    "e3": "ergebnis",
-                    "v3": "verlauf",
-                    "v2": "verlauf",
-                    "k2": "keins",
+                    "w2": "ergebnis",
+                    "w5": "keins",
+                    "w7": "ergebnis",
+                    "w3": "verlauf",
+                    "w6": "keins",
+                    "w4": "verlauf",
                   },
               }
           rejected:
             - {
                 "seed": 1,
                 "answer":
-                  { "e2": "keins", "k1": "keins", "e3": "ergebnis", "v3": "verlauf", "v2": "verlauf", "k2": "keins" },
+                  { "w2": "keins", "w5": "keins", "w7": "ergebnis", "w3": "verlauf", "w6": "keins", "w4": "verlauf" },
               }
+      - type: multiple-choice
+        id: wertungsfrei
+        text: Welche Sätze sind sachlich genug für ein Protokoll?
+        options:
+          - text: Die Klasse stimmt für die Aula.
+            correct: true
+            info: Nur, was geschehen ist.
+          - text: Zum Glück stimmt die Klasse für die Aula.
+            correct: false
+            info: "„Zum Glück“ wertet."
+          - text: Sam schlägt einen zweiten Abend vor.
+            correct: true
+            info: Ein Vorschlag, sachlich berichtet.
+          - text: Leo nervt mit seiner Sorge um die Stühle.
+            correct: false
+            info: "„Nervt“ ist eine Meinung über Leo."
+          - text: Leo behauptet, die Halle sei zu klein.
+            correct: false
+            info: "„Behauptet“ sagt, dass man es Leo nicht glaubt."
+          - text: Sam schlägt vernünftigerweise einen Termin vor.
+            correct: false
+            info: "„Vernünftigerweise“ lobt."
+        explanation: Ein Protokoll berichtet, es urteilt nicht.
       - type: single-choice
         id: indirekt
         text: |
@@ -99,7 +139,7 @@ blocks:
         explanation: Person anpassen, Konjunktiv wählen, nichts dazutun.
       - type: single-choice
         id: konjunktiv
-        text: "Sam sagt: „Ich kann morgen nicht kommen.“ Was steht im Protokoll?"
+        text: "In der Sitzung am 05.05. sagt Sam: „Ich kann morgen nicht kommen.“ Was steht im Protokoll?"
         options:
           - text: Sam teilt mit, er könne morgen nicht kommen.
             correct: false
@@ -113,21 +153,28 @@ blocks:
           - text: Sam teilt mit, ich könne am 06.05. nicht kommen.
             correct: false
             info: Aus „ich“ muss „er“ werden.
-        explanation: Auch Zeitwörter wie „morgen“ passt man an, damit sie später noch stimmen. Die Sitzung war am 05.05.
-      - type: multiple-choice
-        id: wertungsfrei
-        text: Welche Sätze sind sachlich genug für ein Protokoll?
-        options:
-          - text: Die Klasse stimmt für die Aula.
-            correct: true
-            info: Nur, was geschehen ist.
-          - text: Zum Glück stimmt die Klasse für die Aula.
-            correct: false
-            info: "„Zum Glück“ wertet."
-          - text: Sam schlägt einen zweiten Abend vor.
-            correct: true
-            info: Ein Vorschlag, sachlich berichtet.
-          - text: Leo nervt mit seiner Sorge um die Stühle.
-            correct: false
-            info: "„Nervt“ ist eine Meinung über Leo."
-        explanation: Ein Protokoll berichtet, es urteilt nicht.
+        explanation: Auch Zeitwörter wie „morgen“ passt man an, damit sie später noch stimmen.
+  - type: section
+    id: umformen
+    title: Jetzt du
+    blocks:
+      - type: text
+        text: |
+          Sitzung am 05.05. Mina sagt: „Ich bringe morgen die Liste mit.“ Leo sagt: „Wir haben zu wenige Stühle.“ Sam
+          sagt: „Die Aula ist am 20. frei.“
+      - type: open-task
+        id: umformen-rede
+        task: Forme die drei Äußerungen für ein Verlaufsprotokoll um.
+        points:
+          - {
+              text: "Keine Anführungszeichen, kein „ich“ und kein „wir“.",
+              source: /protokoll/ergebnisse-und-wiedergabe/#regel,
+            }
+          - {
+              text: "Konjunktiv I, oder II, wenn I wie der Indikativ aussieht.",
+              source: /protokoll/ergebnisse-und-wiedergabe/#regel,
+            }
+          - { text: "Statt „morgen“ steht das Datum.", source: /protokoll/ergebnisse-und-wiedergabe/#regel }
+        solution: |
+          Mina sagt, sie bringe die Liste am 06.05. mit. Leo erklärt, sie hätten zu wenige Stühle. Sam berichtet, die Aula
+          sei am 20.05. frei.

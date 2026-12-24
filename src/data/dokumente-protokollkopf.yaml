@@ -26,5 +26,58 @@
         text: "1. Liste der Betriebe, 2. Vortragsabend",
         hinweis: "Nummerierte Punkte.",
       }
-    - { id: wetter, gruppe: a, text: "Draußen regnet es", hinweis: "Sagt das etwas über die Sitzung?" }
-    - { id: laune, gruppe: b, text: "Alle waren gut gelaunt", hinweis: "Ein Protokoll wertet nicht." }
+    - {
+        id: wetter,
+        gruppe: a,
+        text: "Der Vortragsabend findet in der Aula statt",
+        hinweis: "Das ist ein Ergebnis. Steht es im Kopf?",
+      }
+    - { id: laune, gruppe: b, text: "am Mittwoch früh", hinweis: "Kann man damit den Tag genau bestimmen?" }
+- id: klassenrat
+  auftrag: "Der Kopf zum Klassenrat (ausgedacht): Leg jede Angabe an ihren Platz. Zwei Zettel gehören nicht hinein."
+  ablenker: 2
+  felder:
+    - { id: anlass, name: "Anlass", frage: "Worum ging es?", anzahl: 1 }
+    - { id: zeit, name: "Datum, Beginn und Ende", frage: "Wann war es?", anzahl: 1 }
+    - { id: ort, name: "Ort", frage: "Wo war es?", anzahl: 1 }
+    - { id: anwesend, name: "Anwesende", frage: "Wer war da?", anzahl: 1 }
+    - { id: fuehrung, name: "Protokollführung", frage: "Wer schreibt mit?", anzahl: 1 }
+    - { id: tagesordnung, name: "Tagesordnung", frage: "Welche Punkte standen auf dem Plan?", anzahl: 1 }
+  bausteine:
+    - { id: anlass, feld: anlass, text: "Klassenrat zum Wandertag", hinweis: "Er nennt das Thema." }
+    - { id: zeit, feld: zeit, text: "09.03.2027, 11.45 bis 12.30 Uhr", hinweis: "Tag und Uhrzeit." }
+    - { id: ort, feld: ort, text: "Raum 8", hinweis: "Er nennt den Raum." }
+    - { id: anwesend, feld: anwesend, text: "Klasse 9b; es fehlt: Mina", hinweis: "Er nennt Personen." }
+    - { id: fuehrung, feld: fuehrung, text: "Sam Winter", hinweis: "Eine Person führt das Protokoll." }
+    - { id: tagesordnung, feld: tagesordnung, text: "1. Ziel, 2. Kosten", hinweis: "Nummerierte Punkte." }
+    - { id: wetter, gruppe: a, text: "Wir wandern zum Waldsee", hinweis: "Was steht erst unter den Punkten?" }
+    - { id: laune, gruppe: b, text: "nach der großen Pause", hinweis: "Ist die Uhrzeit damit genau?" }
+- id: sprecher
+  auftrag: "Der Kopf zur Sitzung der Schülervertretung (ausgedacht): Leg jede Angabe an ihren Platz. Zwei Zettel gehören nicht hinein."
+  ablenker: 2
+  felder:
+    - { id: anlass, name: "Anlass", frage: "Worum ging es?", anzahl: 1 }
+    - { id: zeit, name: "Datum, Beginn und Ende", frage: "Wann war es?", anzahl: 1 }
+    - { id: ort, name: "Ort", frage: "Wo war es?", anzahl: 1 }
+    - { id: anwesend, name: "Anwesende", frage: "Wer war da?", anzahl: 1 }
+    - { id: fuehrung, name: "Protokollführung", frage: "Wer schreibt mit?", anzahl: 1 }
+    - { id: tagesordnung, name: "Tagesordnung", frage: "Welche Punkte standen auf dem Plan?", anzahl: 1 }
+  bausteine:
+    - { id: anlass, feld: anlass, text: "Gestaltung des Pausenhofs", hinweis: "Er nennt das Thema." }
+    - { id: zeit, feld: zeit, text: "12.10.2026, 13.15 bis 14.00 Uhr", hinweis: "Tag und Uhrzeit." }
+    - { id: ort, feld: ort, text: "Raum 3", hinweis: "Er nennt den Raum." }
+    - {
+        id: anwesend,
+        feld: anwesend,
+        text: "alle 9 aus den Klassen, Frau Albers; niemand fehlt",
+        hinweis: "Er nennt Personen.",
+      }
+    - { id: fuehrung, feld: fuehrung, text: "Mina Roth", hinweis: "Eine Person führt das Protokoll." }
+    - { id: tagesordnung, feld: tagesordnung, text: "1. Sitzbänke, 2. Fahrradständer", hinweis: "Nummerierte Punkte." }
+    - {
+        id: wetter,
+        gruppe: a,
+        text: "Zwei Bänke werden beantragt",
+        hinweis: "Ist das ein Teil des Kopfes oder ein Ergebnis?",
+      }
+    - { id: laune, gruppe: b, text: "neulich nach dem Unterricht", hinweis: "Kann jemand damit die Sitzung einordnen?" }

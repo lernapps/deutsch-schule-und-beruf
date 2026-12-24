@@ -49,7 +49,10 @@ blocks:
           Am Tag selbst: Plane den Weg so, dass du **pünktlich** bist, und zieh saubere, ordentliche Kleidung an, die zum
           Betrieb passt.
       - type: text
-        text: Im Gespräch ist mit der Station „Schreiben“ das Sprechen gemeint.
+        text: |
+          So läuft das Gespräch meist ab: Begrüßung, Platz nehmen, wenn man dazu gebeten wird, kurz vorstellen, Fragen
+          des Betriebs, eigene Fragen, fragen, wie es weitergeht, Dank und Abschied. Gute eigene Fragen drehen sich um die
+          Aufgaben und den Betrieb, nicht um Pausen und Geld.
       - type: note
         title: Gespräch per Video
         blocks:
@@ -74,8 +77,8 @@ blocks:
             stationen:
               - { nr: 1, name: Ziel und Adressat, frage: "Mit wem spreche ich, und wozu?" }
               - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
-              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
-              - { nr: 4, name: Überarbeiten, frage: "Was ändere ich nach einem Probelauf?" }
+              - { nr: 3, name: Sprechen, frage: "Wie sage ich es frei und in ganzen Sätzen?" }
+              - { nr: 4, name: Probe, frage: "Was ändere ich nach einem Probelauf?" }
             vorrat: Schritte
             station: "Station {nr}, {name}, Karten: {n}"
             leer: hier ablegen
@@ -101,9 +104,9 @@ blocks:
             unbeantwortet: Bring die Schritte in eine Reihenfolge.
         examples:
           accepted:
-            - { "seed": 1, "answer": ["gruss", "vorstellen", "fragen", "eigene", "dank"] }
+            - { "seed": 1, "answer": ["gruss", "platz", "vorstellen", "fragen", "eigene", "weiter", "dank"] }
           rejected:
-            - { "seed": 1, "answer": ["dank", "vorstellen", "eigene", "fragen", "gruss"] }
+            - { "seed": 1, "answer": ["fragen", "vorstellen", "weiter", "platz", "dank", "eigene", "gruss"] }
       - type: multiple-choice
         id: eigene-fragen
         text: Am Ende fragt Frau Mondschein, ob Juna noch Fragen hat. Welche Fragen zeigen echtes Interesse?
@@ -114,9 +117,9 @@ blocks:
           - text: "„Wie oft darf ich früher gehen?“"
             correct: false
             info: Das klingt, als wolle sie schnell wieder gehen.
-          - text: "„Wie setzen Sie den Sauerteig an?“"
+          - text: "„Wer richtet morgens den Marktstand ein, und darf ich dabei helfen?“"
             correct: true
-            info: Eine Frage zum Handwerk, die zum Betrieb passt.
+            info: Eine Frage zur Arbeit, die zum Betrieb passt.
           - text: "„Wie viel Geld bekomme ich für die zwei Wochen?“"
             correct: false
             info: Ein Schülerpraktikum wird in der Regel nicht bezahlt.
@@ -124,3 +127,20 @@ blocks:
         links:
           - title: Vorstellungsgespräch (Bundesagentur für Arbeit)
             url: "https://www.arbeitsagentur.de/bildung/bewerbung/bewerbungsgespraech"
+      - type: single-choice
+        id: video
+        text: Die Einladung nennt einen Link für ein Gespräch per Video. Was tut Juna am Abend vorher?
+        options:
+          - text: Sie testet Ton und Bild und sucht einen ruhigen Platz.
+            correct: true
+            info: Dann geht am Tag selbst keine Zeit mit Technik verloren.
+          - text: Sie liest ihre Antworten so lange, bis sie sie ablesen kann.
+            correct: false
+            info: Abgelesene Antworten hört man, und der Blick geht weg von der Kamera.
+          - text: Sie zieht sich nur oben ordentlich an und übt im Bett.
+            correct: false
+            info: Ein ruhiger Platz am Tisch wirkt, als nehme sie das Gespräch ernst.
+          - text: Sie wartet bis zur Uhrzeit und klickt dann erst auf den Link.
+            correct: false
+            info: Klemmt der Link, fehlt dann die Zeit.
+        explanation: Auch ein Gespräch per Video wird vorbereitet.

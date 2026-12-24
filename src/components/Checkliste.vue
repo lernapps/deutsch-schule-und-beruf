@@ -28,6 +28,7 @@ const props = defineProps<{
       offen?: string[];
       hinweis?: string;
       grund?: string;
+      paar?: number;
     }[];
     varianten?: { satz: number; text: string }[];
   }[];

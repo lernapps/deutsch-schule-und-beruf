@@ -64,13 +64,13 @@
     - {
         id: anzeige,
         fach: einleitung,
-        text: "in Ihrem Aushang am Marktplatz habe ich gelesen, dass Sie im April Praktikumsplätze anbieten.",
+        text: "Am Marktplatz hängt Ihr Aushang zu den Praktikumsplätzen im April.",
         hinweis: "Sagt der Satz, wie du auf den Betrieb gekommen bist?",
       }
     - {
         id: zeit,
         fach: einleitung,
-        text: "vom 12. bis 23. April 2027 macht meine Klasse das Schülerpraktikum, und ich möchte es gern bei Ihnen machen.",
+        text: "Meine Klasse macht vom 12. bis 23. April 2027 ein Schülerpraktikum, und ich möchte es bei Ihnen machen.",
         hinweis: "Sagt der Satz, worum es geht?",
       }
     - {
@@ -86,13 +86,6 @@
         hinweis: "Zeigt der Satz, was du mitbringst?",
       }
     - {
-        id: betrieb,
-        fach: einleitung,
-        text: "Ihre Bäckerei reizt mich, weil Sie noch selbst den Sauerteig ansetzen.",
-        hinweis: "Sagt der Satz, warum gerade dieser Betrieb?",
-        grenzfall: "Warum es gerade dieser Betrieb sein soll, gehört gleich an den Anfang, auch wenn der Satz schon etwas über dich sagt.",
-      }
-    - {
         id: gespraech,
         fach: schluss,
         text: "Über eine Einladung zu einem Gespräch freue ich mich sehr.",
@@ -103,4 +96,5 @@
         fach: schluss,
         text: "Haben Sie Fragen, erreichen Sie mich nachmittags unter 01234 567890.",
         hinweis: "Sagt der Satz, wie es weitergeht?",
+        grenzfall: "Der Satz nennt Daten wie der Briefkopf, lädt aber zum nächsten Schritt ein. Deshalb steht er am Schluss.",
       }

@@ -57,7 +57,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              **Betreff** ohne das Wort „Betreff“ und ohne Punkt. Nach der **Anrede** meist ein Komma, danach klein weiter.
+              **Betreff** ohne das Wort „Betreff“ und ohne Punkt. Nach der **Anrede** meist ein Komma, danach klein weiter, also „vom 12. April an …“, nicht „Vom …“.
               Nach der **Grußformel** kein Punkt und kein Komma.
   - type: section
     id: uebung
@@ -79,13 +79,33 @@ blocks:
             - {
                 "seed": 1,
                 "answer":
-                  ["absender", "datum", "empfaenger", "betreff", "anrede", "text", "gruss", "unterschrift", "anlagen"],
+                  [
+                    "absender",
+                    "datum",
+                    "empfaenger",
+                    "betreff",
+                    "anrede",
+                    "einleitung",
+                    "hauptteil",
+                    "schluss",
+                    "gruss",
+                  ],
               }
           rejected:
             - {
                 "seed": 1,
                 "answer":
-                  ["unterschrift", "anlagen", "betreff", "datum", "empfaenger", "text", "gruss", "anrede", "absender"],
+                  [
+                    "schluss",
+                    "gruss",
+                    "betreff",
+                    "datum",
+                    "empfaenger",
+                    "einleitung",
+                    "hauptteil",
+                    "anrede",
+                    "absender",
+                  ],
               }
       - type: matching
         id: teil-fehlt
@@ -105,18 +125,18 @@ blocks:
         id: betreff-waehlen
         text: Welche Zeile passt als Betreff für Leos Bewerbung (ausgedacht)?
         options:
-          - text: "Bewerbung um ein Schülerpraktikum im April 2027"
+          - text: "Schülerpraktikum im April 2027: Leos Bewerbung"
             correct: true
             info: Anliegen und Zeitraum in wenigen Wörtern, ohne Satzzeichen am Ende.
-          - text: "Betreff: Bewerbung um ein Schülerpraktikum"
+          - text: "Bewerbung um ein Schülerpraktikum im April 2027."
             correct: false
-            info: Das Wort „Betreff“ schreibt man nicht davor.
+            info: Nach dem Betreff steht kein Punkt.
           - text: "Ich möchte gern bei Ihnen ein Praktikum machen."
             correct: false
             info: Ein ganzer Satz ist kein Betreff.
-          - text: "Sehr wichtige Nachricht für Sie!"
+          - text: "Bewerbung"
             correct: false
-            info: Das Thema fehlt, und das Ausrufezeichen drängt.
+            info: Zu allgemein. Worum und für wann, erfährt man nicht.
         explanation: Der Betreff nennt kurz und sachlich das Anliegen.
       - type: multiple-choice
         id: zeichen
@@ -134,6 +154,9 @@ blocks:
           - text: "Freundliche Grüße,"
             correct: false
             info: Nach der Grußformel steht auch kein Komma.
+          - text: "Sehr geehrte Frau Mondschein, / Vom 12. bis 23. April …"
+            correct: false
+            info: Nach dem Komma der Anrede geht es klein weiter.
         explanation: Komma nach der Anrede, nichts nach Betreff und Grußformel.
         links:
           - title: Amtliches Regelwerk (Rat für deutsche Rechtschreibung)

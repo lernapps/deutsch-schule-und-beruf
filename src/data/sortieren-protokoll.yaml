@@ -9,7 +9,7 @@
     - {
         id: e1,
         fach: ergebnis,
-        text: "Beschluss: Die Klasse legt eine Liste mit Praktikumsbetrieben an.",
+        text: "Die Klasse legt eine Liste mit Praktikumsbetrieben an.",
         hinweis: "Wird hier etwas beschlossen oder festgelegt?",
       }
     - {
@@ -54,4 +54,39 @@
         fach: keins,
         text: "Die Stunde war total langweilig.",
         hinweis: "Gibt der Satz wieder, was geschah, oder wertet er?",
+      }
+- id: klassenrat
+  auftrag: "Sams Mitschrift aus dem Klassenrat: Welcher Satz gehört wohin?"
+  faecher:
+    - { id: ergebnis, name: ins Ergebnisprotokoll }
+    - { id: verlauf, name: nur ins Verlaufsprotokoll }
+    - { id: keins, name: in kein Protokoll }
+  karten:
+    - { id: w1, fach: ergebnis, text: "Die Klasse wandert am 14. Juni zum Waldsee.", hinweis: "Gilt das für später?" }
+    - {
+        id: w2,
+        fach: ergebnis,
+        text: "Leo sammelt bis zum 1. Juni das Geld ein.",
+        hinweis: "Wird eine Aufgabe verteilt?",
+      }
+    - {
+        id: w3,
+        fach: verlauf,
+        text: "Sam schlägt zuerst den Kletterpark vor.",
+        hinweis: "Ist das beschlossen oder ein Schritt dahin?",
+      }
+    - {
+        id: w4,
+        fach: verlauf,
+        text: "Mina wendet ein, der Kletterpark sei zu teuer.",
+        hinweis: "Ergebnis oder Argument?",
+      }
+    - { id: w5, fach: keins, text: "Wandern ist sowieso öde.", hinweis: "Berichtet der Satz oder urteilt er?" }
+    - { id: w6, fach: keins, text: "Leo hat neue Schuhe an.", hinweis: "Hat das mit dem Anlass zu tun?" }
+    - {
+        id: w7,
+        fach: ergebnis,
+        text: "Der Kletterpark ist abgelehnt.",
+        hinweis: "Steht damit etwas fest?",
+        grenzfall: "Auch eine Ablehnung ist ein Ergebnis. Die Gründe dafür gehören nur ins Verlaufsprotokoll.",
       }

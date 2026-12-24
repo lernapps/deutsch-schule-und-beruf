@@ -44,9 +44,15 @@ blocks:
         caption: Die drei Teile des Textes.
         header: ["Teil", "Das steht darin"]
         rows:
-          - ["Einleitung", "worum es geht, woher du die Stelle kennst und warum gerade dieser Betrieb"]
+          - ["Einleitung", "worum es geht, woher du die Stelle kennst, gern auch warum gerade dieser Betrieb"]
           - ["Hauptteil", "was du kannst, mit Beleg"]
           - ["Schluss", "Bitte um ein Gespräch"]
+      - type: table
+        caption: Probe zu jedem Satz über dich. Woher weiß die Leserin das? Kann sie nachfragen?
+        header: ["Nur behauptet", "Belegt"]
+        rows:
+          - ["Ich bin teamfähig.", "Im Kanu-Verein leite ich zu dritt die Kindergruppe."]
+          - ["Ich bin sehr zuverlässig.", "Ich habe ein Jahr lang keine Trainingsstunde ausfallen lassen."]
       - type: note
         title: Ein Satz, den viele schreiben
         blocks:
@@ -86,12 +92,17 @@ blocks:
         id: beleg-zuordnen
         text: Vier ausgedachte Jugendliche behaupten etwas. Welcher Beleg passt zu welcher Behauptung?
         pairs:
-          - { left: "Ich kann gut rechnen.", right: "Als Kassenwart rechne ich jeden Monat die Beiträge ab." }
-          - { left: "Ich stehe gern früh auf.", right: "Im Sommer habe ich ab sechs Uhr Zeitungen ausgetragen." }
-          - { left: "Ich arbeite sorgfältig.", right: "Beim Zukunftstag habe ich zwei Stunden lang Törtchen verziert." }
-          - { left: "Ich kann mit Kindern umgehen.", right: "Ich leite mit anderen die Kindergruppe im Verein." }
+          - { left: "Ich kann gut rechnen.", right: "Im Verein stimmt die Kasse seit einem Jahr auf den Cent." }
+          - { left: "Ich stehe gern früh auf.", right: "Im Sommer war ich um sechs schon mit den Zeitungen unterwegs." }
+          - {
+              left: "Ich arbeite sorgfältig.",
+              right: "Beim Zukunftstag saß jede Verzierung auf allen vierzig Törtchen.",
+            }
+          - { left: "Ich kann mit Kindern umgehen.", right: "Freitags trainiere ich mit anderen die Sechsjährigen." }
         distractors:
           - Das sagen auch meine Freunde.
+          - Ich bin seit fünf Jahren Mitglied im Sportverein.
+          - Meine Lehrerin lobt mich oft.
         explanation: Ein guter Beleg passt genau zu seiner Behauptung.
       - type: single-choice
         id: warum-hier
@@ -103,9 +114,9 @@ blocks:
           - text: "„Ich möchte viel lernen, und bei Ihnen lernt man sicher eine Menge.“"
             correct: false
             info: Das könnte Juna an jeden Betrieb schreiben.
-          - text: "„Sie backen schon seit dreißig Jahren in unserer schönen Stadt.“"
+          - text: "„Sauerteig ist gerade überall im Trend, das habe ich im Netz gelesen.“"
             correct: false
-            info: Eine Tatsache über den Betrieb, aber kein Grund für Juna.
+            info: Nennt den Sauerteig, aber weder diesen Betrieb noch Junas eigenen Wunsch.
           - text: "„Sie setzen Ihren Sauerteig selbst an, und genau das möchte ich lernen.“"
             correct: true
             info: Etwas Bestimmtes aus dem Betrieb, verbunden mit dem eigenen Wunsch.
@@ -127,11 +138,11 @@ blocks:
                 "seed": 1,
                 "answer":
                   {
-                    "zeit": "einleitung",
-                    "gespraech": "schluss",
-                    "betrieb": "einleitung",
-                    "backen": "hauptteil",
+                    "anzeige": "einleitung",
                     "fragen": "schluss",
+                    "gespraech": "schluss",
+                    "zeit": "einleitung",
+                    "backen": "hauptteil",
                     "verein": "hauptteil",
                   },
               }
@@ -140,11 +151,28 @@ blocks:
                 "seed": 1,
                 "answer":
                   {
-                    "zeit": "schluss",
-                    "gespraech": "schluss",
-                    "betrieb": "einleitung",
-                    "backen": "hauptteil",
+                    "anzeige": "schluss",
                     "fragen": "schluss",
+                    "gespraech": "schluss",
+                    "zeit": "einleitung",
+                    "backen": "hauptteil",
                     "verein": "hauptteil",
                   },
               }
+  - type: section
+    id: verbessern
+    title: Jetzt du
+    blocks:
+      - type: text
+        text: |
+          Sam (ausgedacht) schreibt: „Ich bin zuverlässig.“ Du weißt über Sam: Sam kocht freitags für fünf Personen und hat
+          im August 2026 im Hofladen Gemüse verkauft.
+      - type: open-task
+        id: beleg-schreiben
+        task: Mach aus Sams Behauptung ein bis zwei Sätze mit Beleg.
+        points:
+          - { text: "Im Satz steht eine Tätigkeit von Sam.", source: /anschreiben/mit-belegen/#regel }
+          - { text: "Die Leserin könnte danach fragen.", source: /anschreiben/mit-belegen/#regel }
+          - { text: "Ich habe nichts erfunden.", source: /anschreiben/mit-belegen/#regel }
+        solution: |
+          Darauf kann sich meine Familie verlassen: Ich koche jeden Freitag für fünf Personen.

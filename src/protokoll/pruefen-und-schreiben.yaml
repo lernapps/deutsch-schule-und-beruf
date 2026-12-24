@@ -3,8 +3,8 @@ title: Protokoll prüfen und schreiben
 description: Plane dein Protokoll, finde Mängel und schreib ein eigenes Ergebnisprotokoll.
 competencies: [protokoll]
 scope: |
-  Du planst ein Ergebnisprotokoll mit dem Schreibfahrplan, prüfst Fassungen mit drei Fragen (Kopf, Sachlichkeit,
-  Wiedergabe) und schreibst aus einer Mitschrift ein eigenes.
+  Du planst ein Ergebnisprotokoll mit dem Schreibfahrplan, prüfst Fassungen mit vier Fragen (Kopf, Sachlichkeit,
+  Wiedergabe, Tagesordnung) und schreibst aus einer Mitschrift ein eigenes.
 blocks:
   - type: section
     id: plan
@@ -44,7 +44,7 @@ blocks:
             - { "seed": 1, "answer": { "pruefen": 1, "mitschrift": 2, "kopf": 2, "wozu": 1, "ausformen": 3 } }
   - type: section
     id: regel
-    title: Drei Fragen zum Protokoll
+    title: Vier Fragen zum Protokoll
     blocks:
       - type: vue-component
         id: liste-5
@@ -54,12 +54,29 @@ blocks:
           bisKapitel: 5
           texte: { data: meldungen }
         nojs: |
-          Drei Fragen: Steht im Kopf alles Nötige? Steht nur Wichtiges drin, ohne Wertung? Sind Aussagen sachlich
-          wiedergegeben?
+          Vier Fragen: Steht im Kopf alles Nötige? Steht nur Wichtiges drin, ohne Wertung? Sind Aussagen sachlich
+          wiedergegeben? Folgt alles der Tagesordnung?
   - type: section
     id: uebung
     title: Finde die Mängel
     blocks:
+      - type: single-choice
+        id: wann-schreiben
+        text: Wann arbeitet Juna ihre Mitschrift am besten aus?
+        options:
+          - text: In einem Monat, wenn alles in Ruhe vorbei ist.
+            correct: false
+            info: Dann weiß sie viele Zusammenhänge nicht mehr.
+          - text: Bald danach, solange die Stichpunkte klar sind.
+            correct: true
+            info: Die Erinnerung ergänzt, was nur angedeutet ist.
+          - text: Vor der Sitzung, damit sie früher fertig ist als alle.
+            correct: false
+            info: Ergebnisse stehen erst nach der Sitzung fest.
+          - text: Gar nicht, die Stichpunkte genügen für Tom.
+            correct: false
+            info: Tom kann Kürzel oft nicht deuten.
+        explanation: Aus Stichpunkten wird bald ein vollständiges Protokoll.
       - type: vue-component
         id: protokoll-pruefen
         component: Checkliste
@@ -78,6 +95,7 @@ blocks:
                     "kopf": { "urteil": "erfuellt" },
                     "sachlich": { "urteil": "erfuellt" },
                     "rede": { "urteil": "erfuellt" },
+                    "ablauf": { "urteil": "erfuellt" },
                   },
               }
           rejected:
@@ -88,25 +106,9 @@ blocks:
                     "kopf": { "urteil": "nicht-erfuellt", "stellen": [1] },
                     "sachlich": { "urteil": "erfuellt" },
                     "rede": { "urteil": "erfuellt" },
+                    "ablauf": { "urteil": "erfuellt" },
                   },
               }
-      - type: single-choice
-        id: wann-schreiben
-        text: Wann arbeitet Juna ihre Mitschrift am besten aus?
-        options:
-          - text: In einem Monat, wenn alles in Ruhe vorbei ist.
-            correct: false
-            info: Dann weiß sie viele Zusammenhänge nicht mehr.
-          - text: Bald nach der Sitzung, solange die Stichpunkte noch klar sind.
-            correct: true
-            info: Die Erinnerung ergänzt, was nur angedeutet ist.
-          - text: Vor der Sitzung, damit sie schneller fertig ist.
-            correct: false
-            info: Ergebnisse stehen erst nach der Sitzung fest.
-          - text: Gar nicht, die Stichpunkte genügen für Tom.
-            correct: false
-            info: Tom kann Kürzel oft nicht deuten.
-        explanation: Aus Stichpunkten wird bald ein vollständiges Protokoll.
   - type: section
     id: schreiben
     title: Jetzt du
@@ -119,20 +121,21 @@ blocks:
       - type: open-task
         id: eigenes-protokoll
         task: |
-          Schreib das Ergebnisprotokoll mit Kopf. Plane zuerst, schreib dann und prüf ihn mit den drei Fragen.
+          Schreib das Ergebnisprotokoll mit Kopf. Plane zuerst, schreib dann und prüf es mit den vier Fragen.
         points:
           - {
               text: "Der Kopf nennt Anlass, Zeit, Ort, Anwesende, Fehlende und Protokollführung.",
               source: /protokoll/kopf-und-formen/#regel,
             }
           - {
-              text: "Ich habe nur Ergebnisse und Aufgaben notiert.",
+              text: "Ich habe nur Ergebnisse und Aufgaben notiert, in der Reihenfolge der Tagesordnung.",
               source: /protokoll/ergebnisse-und-wiedergabe/#regel,
             }
           - {
               text: "Nichts ist gewertet, niemand wird wörtlich zitiert.",
               source: /protokoll/ergebnisse-und-wiedergabe/#regel,
             }
+          - { text: "Am Ende stehen Datum und meine Unterschrift.", source: /protokoll/kopf-und-formen/#regel }
         solution: |
           **Anlass:** Sitzung der Garten-AG · 14.09.2026, 15.00 bis 15.40 Uhr, Schulgarten
 
@@ -142,6 +145,8 @@ blocks:
 
           1. Die AG jätet die Beete alle zwei Wochen samstags. Juna führt die Liste.
           2. Als Termin für den Ausflug ist der 26.09. im Gespräch. Die Entscheidung fällt in der nächsten Sitzung.
+
+          Neustadt, 14.09.2026, Juna Berg
       - type: text
         text: |
           Damit hat Juna alle Stationen geschafft: Lebenslauf, Anschreiben, Gespräch, Praktikum, Vortrag und Protokoll.

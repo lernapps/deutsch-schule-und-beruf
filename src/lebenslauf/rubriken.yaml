@@ -72,13 +72,14 @@ blocks:
           Prüfe jede Angabe mit zwei Fragen. **Beantwortet sie eine der fünf Fragen?** Und **sagt sie der Bäckerei etwas
           über dich?** Interessen dürfen stehen, oft zwei oder drei. Was zur Stelle passt, etwa Backen oder frühes
           Aufstehen, kommt nach vorn. Was nichts darüber sagt, wie du bei der Arbeit bist, lässt du weg. Die
-          Reihenfolge in einer Rubrik lernst du auf der nächsten Seite.
+          Reihenfolge in einer Rubrik: Einträge mit Zeitraum stehen nach der Zeit, das Neueste oben. Interessen ohne Zeitraum
+          ordnest du danach, was zur Stelle passt. Mehr dazu auf der nächsten Seite.
       - type: example
         title: Die zwei Prüffragen an drei Angaben
         blocks:
           - type: text
             text: |
-              Junas Freund Leo (ausgedacht) hat ein Praktikum in einer Gärtnerei gemacht. Beides stimmt: Praktika und Erfahrungen.
+              Junas Freund Leo (ausgedacht) hat ein Praktikum in einer Gärtnerei gemacht. Beide Prüffragen sind mit Ja beantwortet. Die Angabe gehört in die Rubrik Praktika und Erfahrungen.
 
               Leo schläft gern lange. Das sagt der Bäckerei nichts Gutes über ihn: weglassen.
 
@@ -89,7 +90,8 @@ blocks:
         blocks:
           - type: text
             text: |
-              In der Schulbildung kannst du den Abschluss nennen, den du anstrebst. Die Berufe der Eltern braucht niemand. Die E-Mail-Adresse sollte sachlich klingen.
+              In der Schulbildung kannst du den Abschluss nennen, den du anstrebst. Die Berufe der Eltern braucht niemand. Die E-Mail-Adresse sollte sachlich klingen. Ein **Foto** ist freiwillig. Wenn du eins beilegst, dann ein sachliches
+              Porträt.
   - type: section
     id: uebung
     title: Prüfe und fülle
@@ -120,15 +122,15 @@ blocks:
           - text: "Kocht seit zwei Jahren jeden Samstag für die Familie"
             correct: true
             info: Ein Interesse, das genau zur Stelle passt.
-          - text: "Hat sich gestern über den verspäteten Bus geärgert"
+          - text: "Isst jeden Morgen gern frische Brötchen"
             correct: false
-            info: Das ist ein Erlebnis von einem Tag. Es sagt nicht, was Leo kann oder gern tut.
+            info: Klingt nach Bäckerei, sagt aber nicht, was Leo kann oder tut.
           - text: "Seit 2025 Kassenwart im Sportverein"
             correct: true
             info: Zeigt Verantwortung und Umgang mit Geld. Das hilft an der Theke.
-          - text: "Hat eine Tante, die Zahnärztin ist"
+          - text: "Sein Vater ist Bäckermeister in Altdorf"
             correct: false
-            info: Das sagt nichts über Leo selbst.
+            info: Klingt passend, sagt aber nichts über Leo selbst.
         explanation: Es zählt, was über dich etwas sagt und bei dieser Stelle hilft.
       - type: single-choice
         id: foto
@@ -139,9 +141,9 @@ blocks:
           - text: Ein Foto ist freiwillig. Wenn, dann ein passendes, sonst keins.
             correct: true
             info: So rät es auch die Bundesagentur für Arbeit, die bei der Berufswahl hilft. Ein Urlaubsfoto passt nicht.
-          - text: Sie muss ein Foto beilegen, aber ein Urlaubsfoto ist in Ordnung.
+          - text: Ein Foto ist freiwillig, also passt auch das Urlaubsfoto.
             correct: false
-            info: Es gibt keine Pflicht. Und ein Urlaubsfoto passt nicht zu einer Bewerbung.
+            info: Freiwillig heißt nicht beliebig. Ein Urlaubsfoto passt nicht zu einer Bewerbung.
           - text: Fotos sind verboten, das Blatt wird sonst zurückgeschickt.
             correct: false
             info: Verboten ist ein Foto nicht.
@@ -179,11 +181,11 @@ blocks:
                 "seed": 1,
                 "answer":
                   {
-                    "schule": ["grundschule", "gymnasium"],
+                    "person": ["anschrift", "mail", "telefon", "geburt", "name"],
+                    "raus": ["geschwister", "note"],
+                    "kenntnisse": ["text", "englisch"],
+                    "schule": ["gymnasium", "abschluss", "grundschule"],
                     "interessen": ["backen", "kanu"],
-                    "kenntnisse": ["franzoesisch", "text"],
-                    "person": ["mail", "anschrift", "telefon", "name", "geburt"],
-                    "raus": ["eltern", "hamster"],
                     "praxis": ["zeitung"],
                   },
               }
@@ -192,11 +194,11 @@ blocks:
                 "seed": 1,
                 "answer":
                   {
-                    "schule": ["gymnasium"],
+                    "person": ["mail", "telefon", "geburt", "name"],
+                    "raus": ["geschwister", "note", "anschrift"],
+                    "kenntnisse": ["text", "englisch"],
+                    "schule": ["gymnasium", "abschluss", "grundschule"],
                     "interessen": ["backen", "kanu"],
-                    "kenntnisse": ["franzoesisch", "text"],
-                    "person": ["mail", "anschrift", "telefon", "name", "geburt"],
-                    "raus": ["eltern", "hamster", "grundschule"],
                     "praxis": ["zeitung"],
                   },
               }

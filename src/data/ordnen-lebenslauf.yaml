@@ -80,3 +80,25 @@
         text: "08/2019 – 07/2022 Kinderchor",
         hinweis: "Vergleiche, wann jede Tätigkeit begonnen hat.",
       }
+- id: sam-gemischt
+  auftrag: "Sams Praktika und Erfahrungen: Bring das Neueste nach oben. Alles ist aus einem Jahr, achte auf den Monat."
+  saetze:
+    - {
+        id: hofladen,
+        platz: 1,
+        text: "seit 10/2026 samstags Aushilfe im Hofladen",
+        hinweis: "„seit“ läuft noch. Wann hat es begonnen?",
+      }
+    - {
+        id: markt,
+        platz: 2,
+        text: "08/2026 – 09/2026 Ferienjob auf dem Wochenmarkt",
+        hinweis: "Vergleiche die Monate, in denen die Einträge enden oder laufen.",
+      }
+    - {
+        id: kita,
+        platz: 3,
+        text: "April 2026 Praktikum in der Kita Sonnenschein",
+        hinweis: "Auch eine abweichend geschriebene Angabe hat einen Monat.",
+      }
+    - { id: basar, platz: 4, text: "02/2026 Aushilfe beim Basar", hinweis: "Welcher Monat kommt im Jahr zuerst?" }

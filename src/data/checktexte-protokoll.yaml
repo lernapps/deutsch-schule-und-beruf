@@ -1,7 +1,7 @@
 # Ergebnisprotokolle mit Mängelkatalog. Alle Personen und Gruppen sind ausgedacht.
 - id: auswertung
   auftrag: "Junas Protokoll der Auswertungsstunde zum Praktikum, Zeile für Zeile (ausgedacht)."
-  fragen: [kopf, sachlich, rede]
+  fragen: [kopf, sachlich, rede, ablauf]
   saetze:
     - "Anlass: Auswertung des Schülerpraktikums der Klasse 9b"
     - "Zeit und Ort: 05.05.2027, 8.00 bis 8.45 Uhr, Raum 12"
@@ -59,9 +59,28 @@
         offen: [sachlich],
         grund: "Man erfährt nicht, wer was übernimmt.",
       }
+    - {
+        frage: rede,
+        satz: 5,
+        text: "1. Die Klasse legte eine Liste mit Praktikumsbetrieben für die achten Klassen an.",
+        grund: "Vergangenheit, der Rest steht im Präsens.",
+      }
+    - {
+        frage: ablauf,
+        satz: 4,
+        paar: 5,
+        text: "Tagesordnung: 1. Vortragsabend, 2. Liste der Betriebe",
+        grund: "Die Punkte darunter folgen einer anderen Reihenfolge.",
+      }
+    - {
+        frage: ablauf,
+        satz: 6,
+        text: "2. Die Klasse spricht über den Vortragsabend.",
+        grund: "Das Ergebnis zu diesem Punkt fehlt.",
+      }
 - id: schuelervertretung
   auftrag: "Ein Protokoll der Schülervertretung, Zeile für Zeile (ausgedacht)."
-  fragen: [kopf, sachlich, rede]
+  fragen: [kopf, sachlich, rede, ablauf]
   saetze:
     - "Anlass: Sitzung der Schülervertretung zur Gestaltung des Pausenhofs"
     - "Zeit und Ort: 12.10.2026, 13.15 bis 14.00 Uhr, Raum 3"
@@ -118,4 +137,23 @@
         text: "Frau Albers ruft: „Bis in vier Wochen!“",
         offen: [sachlich],
         grund: "Ein Protokoll nennt den Termin, es zitiert keine Ausrufe.",
+      }
+    - {
+        frage: rede,
+        satz: 6,
+        text: "2. Frau Albers erkundigte sich nach den Kosten für weitere Fahrradständer.",
+        grund: "Vergangenheit, der Rest steht im Präsens.",
+      }
+    - {
+        frage: ablauf,
+        satz: 4,
+        paar: 5,
+        text: "Tagesordnung: 1. Fahrradständer, 2. Sitzbänke",
+        grund: "Die Punkte darunter folgen einer anderen Reihenfolge.",
+      }
+    - {
+        frage: ablauf,
+        satz: 5,
+        text: "1. Die Schülervertretung spricht lange über Bänke.",
+        grund: "Das Ergebnis zu diesem Punkt fehlt.",
       }

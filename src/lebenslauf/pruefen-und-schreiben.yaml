@@ -14,6 +14,14 @@ blocks:
         text: |
           Ein Lebenslauf entsteht in vier Stationen, dem **Schreibfahrplan**: Ziel und Adressat (wer liest, und wozu?), Plan,
           Schreiben, Überarbeiten. Tipp eine Karte an, dann eine Station.
+      - type: table
+        caption: Junas vier Schritte zum Lebenslauf.
+        header: ["Station", "Das tut Juna"]
+        rows:
+          - ["Ziel und Adressat", "Sie überlegt, was die Bäckerei über sie wissen will."]
+          - ["Plan", "Sie sammelt ihre Angaben mit Monat und Jahr und verteilt sie auf die Rubriken."]
+          - ["Schreiben", "Sie tippt die Tabelle."]
+          - ["Überarbeiten", "Sie prüft Angaben, Zeiträume und Lücken."]
       - type: vue-component
         id: fahrplan-lebenslauf
         component: Schreibfahrplan
@@ -60,24 +68,6 @@ blocks:
     id: uebung
     title: Finde die Mängel
     blocks:
-      - type: vue-component
-        id: lebenslauf-pruefen
-        component: Checkliste
-        props:
-          fragen: { data: checkfragen }
-          vorlagen: { data: checktexte-lebenslauf }
-          bisKapitel: 1
-          alle: true
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { "seed": 1, "answer": { "stelle": { "urteil": "erfuellt" }, "ordnung": { "urteil": "erfuellt" } } }
-          rejected:
-            - {
-                "seed": 1,
-                "answer":
-                  { "stelle": { "urteil": "nicht-erfuellt", "stellen": [1] }, "ordnung": { "urteil": "erfuellt" } },
-              }
       - type: single-choice
         id: erst-pruefen
         text: |
@@ -96,6 +86,24 @@ blocks:
             correct: false
             info: Die Zahl der Zeilen sagt nichts über Lücken.
         explanation: Lies beim Überarbeiten jeweils nur auf eine Sache.
+      - type: vue-component
+        id: lebenslauf-pruefen
+        component: Checkliste
+        props:
+          fragen: { data: checkfragen }
+          vorlagen: { data: checktexte-lebenslauf }
+          bisKapitel: 1
+          alle: true
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { "seed": 1, "answer": { "stelle": { "urteil": "erfuellt" }, "ordnung": { "urteil": "erfuellt" } } }
+          rejected:
+            - {
+                "seed": 1,
+                "answer":
+                  { "stelle": { "urteil": "nicht-erfuellt", "stellen": [1] }, "ordnung": { "urteil": "erfuellt" } },
+              }
   - type: section
     id: schreiben
     title: Jetzt du
@@ -133,7 +141,7 @@ blocks:
           **Persönliche Daten:** Sam Winter, Kastanienweg 12, 12345 Neustadt, sam.winter\@example.org, 01234 777888,
           geboren am 02.05.2011
 
-          **Schulbildung:** seit 08/2021 Realschule Neustadt, Klasse 10a · 08/2017 – 07/2021 Eichenschule
+          **Schulbildung:** angestrebter Abschluss: Mittlerer Schulabschluss 2027 · seit 08/2021 Realschule Neustadt, Klasse 10a · 08/2017 – 07/2021 Eichenschule
 
           **Praktika und Erfahrungen:** 08/2026 Ferienjob im Hofladen · 04/2026 Zukunftstag in einer Gärtnerei
 

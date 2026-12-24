@@ -32,6 +32,8 @@ export interface Mangelstelle {
   hinweis?: string | undefined;
   /** Sagt in der Lösung, warum der Satz nicht passt. */
   grund?: string | undefined;
+  /** Der Mangel liegt in einem Paar (Reihenfolge, Lücke): Auch diese Zeile (ab 1, im guten Text) gilt. */
+  paar?: number | undefined;
 }
 export interface Vorlage {
   /** @verbatim */
@@ -59,6 +61,8 @@ export interface Mangel {
   satz: number;
   hinweis?: string | undefined;
   grund?: string | undefined;
+  /** Die zweite Zeile eines Paars, die ebenso gilt. */
+  paar?: number | undefined;
 }
 export interface Aufgabe {
   modus: string;
@@ -120,6 +124,8 @@ export function generate(seed: number, d: PropsCheckliste): Aufgabe {
   });
   for (const m of gewaehlt) if (m.satz > vorlage.saetze.length) teile.push({ text: m.text, mangel: m });
   const stelle = (m: Mangelstelle) => teile.findIndex((x) => x.mangel === m) + 1;
+  // Die Zeile des guten Texts an der Stelle `satz` (ab 1) im fertigen Text, auch wenn davor eingefügt wurde.
+  const ort = (satz: number) => satz + gewaehlt.filter((m) => m.neu && m.satz <= satz).length;
   return {
     modus: "pruefen",
     alle: d.alle,
@@ -133,6 +139,7 @@ export function generate(seed: number, d: PropsCheckliste): Aufgabe {
         satz: stelle(m),
         ...(m.hinweis ? { hinweis: m.hinweis } : {}),
         ...(m.grund ? { grund: m.grund } : {}),
+        ...(m.paar ? { paar: ort(m.paar) } : {}),
       }))
       .sort((a, b) => a.satz - b.satz),
     offen: gewaehlt.flatMap((m) =>
@@ -147,12 +154,16 @@ const stellenVon = (task: Aufgabe, frage: string) => task.maengel.filter((m) => 
 
 /** Die gezeigten Sätze eines Urteils. */
 const gezeigt = (u: Urteil) => u.stellen ?? (typeof u.stelle === "number" ? [u.stelle] : []);
-/** Mit `alle`: genau die Sätze mit Mangel; sonst: einer davon. */
-const trifft = (task: Aufgabe, u: Urteil, stellen: number[]) => {
+/** Mit `alle`: jeder Mangel gezeigt (beim Paar eine oder beide Zeilen) und nichts darüber hinaus; sonst: einer. */
+const trifft = (task: Aufgabe, frage: string, u: Urteil) => {
+  const maengel = task.maengel.filter((m) => m.frage === frage);
+  const gelten = maengel.flatMap((m) => (m.paar ? [m.satz, m.paar] : [m.satz]));
+  if (!task.alle) return gelten.includes(u.stelle ?? -1);
   const hat = gezeigt(u);
-  return task.alle
-    ? hat.length === stellen.length && stellen.every((s) => hat.includes(s))
-    : stellen.includes(u.stelle ?? -1);
+  return (
+    hat.every((s) => gelten.includes(s)) &&
+    maengel.every((m) => hat.includes(m.satz) || (m.paar !== undefined && hat.includes(m.paar)))
+  );
 };
 
 const gueltig = (task: Aufgabe, answer: unknown): answer is Antwort =>
@@ -174,7 +185,7 @@ export function check(task: Aufgabe, answer: Antwort | undefined): boolean {
     const u = answer[f.id] as Urteil;
     if (strittig(task, f.id, u)) return true;
     if (stellen.length === 0) return u.urteil === "erfuellt";
-    return u.urteil === "nicht-erfuellt" && trifft(task, u, stellen);
+    return u.urteil === "nicht-erfuellt" && trifft(task, f.id, u);
   });
 }
 
@@ -213,9 +224,10 @@ export function reason(task: Aufgabe, answer: Antwort | undefined, d: PropsCheck
     const mit = (s: string) => (tipp ? `${s} ${tipp}` : s);
     if (stellen.length > 0 && u.urteil === "erfuellt")
       return task.alle ? mit(text(d, "chk.alle.uebersehen", werte)) : text(d, "chk.uebersehen", werte);
-    if (stellen.length > 0 && !trifft(task, u, stellen)) {
+    if (stellen.length > 0 && !trifft(task, f.id, u)) {
       if (!task.alle) return text(d, "chk.stelle", werte);
-      const falsch = gezeigt(u).find((s) => !stellen.includes(s));
+      const paare = task.maengel.filter((m) => m.frage === f.id).map((m) => m.paar);
+      const falsch = gezeigt(u).find((s) => !stellen.includes(s) && !paare.includes(s));
       if (falsch === undefined) return mit(text(d, "chk.fehlt", werte));
       return text(d, "chk.stelle.falsch", { ...werte, satz: String(falsch) });
     }

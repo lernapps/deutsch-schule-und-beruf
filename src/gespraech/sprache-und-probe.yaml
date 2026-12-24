@@ -64,13 +64,13 @@ blocks:
             - {
                 "seed": 1,
                 "answer":
-                  { "s3": "steif", "l2": "locker", "p1": "passt", "l3": "locker", "p3": "passt", "s2": "steif" },
+                  { "a2": "locker", "a7": "steif", "a3": "locker", "a1": "passt", "a5": "locker", "a8": "steif" },
               }
           rejected:
             - {
                 "seed": 1,
                 "answer":
-                  { "s3": "locker", "l2": "locker", "p1": "passt", "l3": "locker", "p3": "passt", "s2": "steif" },
+                  { "a2": "steif", "a7": "steif", "a3": "locker", "a1": "passt", "a5": "locker", "a8": "steif" },
               }
       - type: single-choice
         id: mitschnitt
@@ -113,6 +113,10 @@ blocks:
           - { text: "Jede Antwort hatte ein Beispiel.", source: /gespraech/antworten/#regel }
           - { text: "Meine Schwäche war echt, und ich habe gesagt, was ich tue.", source: /gespraech/antworten/#regel }
           - { text: "Ich habe mindestens eine eigene Frage gestellt.", source: /gespraech/vorbereiten/#regel }
+          - {
+              text: "Ich habe die andere Person angesehen, sie ausreden lassen, und das Handy war aus.",
+              source: /gespraech/sprache-und-probe/#regel,
+            }
         solution: |
           **Sam:** Guten Tag, Frau Mondschein. Ich bin Sam Winter.
 
