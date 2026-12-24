@@ -2,7 +2,7 @@
 - id: kopf
   nr: 1
   kapitel: 5
-  text: Steht im Kopf, worum es ging, wann, wo, wer da war und wer schreibt?
+  text: Steht im Kopf, worum es ging, wann, wo, wer da war, wer fehlt und wer schreibt?
   hinweis: "Könnte jemand, der gefehlt hat, die Sitzung einordnen? Sind Datum und Ort genau?"
 - id: sachlich
   nr: 2

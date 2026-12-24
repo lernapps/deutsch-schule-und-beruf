@@ -8,7 +8,7 @@
     - {
         id: kanu,
         fach: belegt,
-        text: "Ich leite seit einem Jahr die Kindergruppe im Kanu-Verein und bin deshalb gewohnt, Verantwortung zu tragen.",
+        text: "Ich leite seit März 2025 die Kindergruppe im Kanu-Verein und bin deshalb gewohnt, Verantwortung zu tragen.",
         hinweis: "Steht da, was du getan hast, das man nachfragen kann?",
       }
     - {
@@ -87,10 +87,10 @@
       }
     - {
         id: betrieb,
-        fach: hauptteil,
+        fach: einleitung,
         text: "Ihre Bäckerei reizt mich, weil Sie noch selbst den Sauerteig ansetzen.",
         hinweis: "Sagt der Satz, warum gerade dieser Betrieb?",
-        grenzfall: "„Warum gerade bei Ihnen“ gehört in den Hauptteil, auch wenn der Satz wie eine Begründung für den Anfang klingt.",
+        grenzfall: "Warum es gerade dieser Betrieb sein soll, gehört gleich an den Anfang, auch wenn der Satz schon etwas über dich sagt.",
       }
     - {
         id: gespraech,

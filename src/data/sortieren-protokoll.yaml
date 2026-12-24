@@ -27,13 +27,13 @@
     - {
         id: v1,
         fach: verlauf,
-        text: "Zuerst schlägt Sam die Pausenhalle vor, dann wirft Leo die Aula ein.",
+        text: "Zuerst schlägt Sam die Pausenhalle vor, dann bringt Mina die Aula ins Spiel.",
         hinweis: "Sagt der Satz, wie man zum Ergebnis kam?",
       }
     - {
         id: v2,
         fach: verlauf,
-        text: "Mina hält die Pausenhalle für zu klein.",
+        text: "Leo hält die Pausenhalle für zu klein.",
         hinweis: "Ist das ein Argument auf dem Weg oder ein Ergebnis?",
       }
     - {
@@ -46,7 +46,7 @@
     - {
         id: k1,
         fach: keins,
-        text: "Tom erzählt, dass sein Hamster Gouda heißt.",
+        text: "Leo erzählt, dass sein Hamster Gouda heißt.",
         hinweis: "Hat das mit dem Anlass zu tun?",
       }
     - {

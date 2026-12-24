@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das brauchst du hier
-description: "Textverarbeitung in Kürze: Tabelle, Absatz und Auszeichnung, bevor du den Lebenslauf schreibst."
+description: "Textverarbeitung in Kürze: Tabelle, Absatz und Fettdruck, bevor du den Lebenslauf schreibst."
 recap: deutsch/textverarbeitung
 scope: |
   Wiederholung: In einem Textverarbeitungsprogramm kann man Tabellen einfügen, Absätze gliedern und Wörter durch Fett

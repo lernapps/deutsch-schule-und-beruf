@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Prüfen und selbst schreiben
+title: Protokoll prüfen und schreiben
 description: Plane dein Protokoll, finde Mängel und schreib ein eigenes Ergebnisprotokoll.
 competencies: [protokoll]
 scope: |
@@ -11,7 +11,9 @@ blocks:
     title: Plane deinen Weg
     blocks:
       - type: text
-        text: Ein Protokoll entsteht in vier Stationen. Tipp eine Karte an, dann eine Station.
+        text: |
+          Ein Protokoll entsteht in vier Stationen, dem **Schreibfahrplan**: Ziel und Adressat (wer liest, und wozu?), Plan,
+          Schreiben, Überarbeiten. Tipp eine Karte an, dann eine Station.
       - type: vue-component
         id: fahrplan-protokoll
         component: Schreibfahrplan
@@ -37,9 +39,9 @@ blocks:
             unbeantwortet: Leg jede Karte an eine Station.
         examples:
           accepted:
-            - { "seed": 1, "answer": { "pruefen": 4, "mitschrift": 2, "kopf": 2, "wozu": 1, "reihen": 3 } }
+            - { "seed": 1, "answer": { "pruefen": 4, "mitschrift": 2, "kopf": 2, "wozu": 1, "ausformen": 3 } }
           rejected:
-            - { "seed": 1, "answer": { "pruefen": 1, "mitschrift": 2, "kopf": 2, "wozu": 1, "reihen": 3 } }
+            - { "seed": 1, "answer": { "pruefen": 1, "mitschrift": 2, "kopf": 2, "wozu": 1, "ausformen": 3 } }
   - type: section
     id: regel
     title: Drei Fragen zum Protokoll
@@ -111,8 +113,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          **Mitschrift einer Sitzung der Kanu-AG (ausgedacht):** 14.09.2026, 15.00–15.40, Bootshaus. Da: Juna, Leo, Mina,
-          Frau Lorenz. Es fehlt: Sam. Punkte: Bootspflege, Ausflug. „Boote samstags putzen, alle 2 Wochen“, „Juna macht
+          **Mitschrift einer Sitzung der Garten-AG (ausgedacht):** 14.09.2026, 15.00–15.40, Schulgarten. Da: Juna, Leo, Mina,
+          Frau Lorenz. Es fehlt: Sam. Punkte: Beetpflege, Ausflug. „Beete samstags jäten, alle 2 Wochen“, „Juna macht
           die Liste“, „Ausflug 26.9.?? Leo findet's super“, „Entscheidung nächstes Mal“.
       - type: open-task
         id: eigenes-protokoll
@@ -132,11 +134,15 @@ blocks:
               source: /protokoll/ergebnisse-und-wiedergabe/#regel,
             }
         solution: |
-          **Anlass:** Sitzung der Kanu-AG · 14.09.2026, 15.00 bis 15.40 Uhr, Bootshaus
+          **Anlass:** Sitzung der Garten-AG · 14.09.2026, 15.00 bis 15.40 Uhr, Schulgarten
 
           **Anwesend:** Juna, Leo, Mina, Frau Lorenz · **Es fehlt:** Sam · **Protokoll:** Juna
 
-          **Tagesordnung:** 1. Bootspflege, 2. Ausflug
+          **Tagesordnung:** 1. Beetpflege, 2. Ausflug
 
-          1. Die AG putzt die Boote alle zwei Wochen samstags. Juna führt die Liste.
+          1. Die AG jätet die Beete alle zwei Wochen samstags. Juna führt die Liste.
           2. Als Termin für den Ausflug ist der 26.09. im Gespräch. Die Entscheidung fällt in der nächsten Sitzung.
+      - type: text
+        text: |
+          Damit hat Juna alle Stationen geschafft: Lebenslauf, Anschreiben, Gespräch, Praktikum, Vortrag und Protokoll.
+          Jedes Mal half dieselbe Frage: Wer liest oder hört das, und was sucht dieser Mensch?

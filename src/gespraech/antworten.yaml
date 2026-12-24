@@ -55,7 +55,7 @@ blocks:
     blocks:
       - type: single-choice
         id: schwaeche
-        text: Juna wird nach ihrer Schwäche gefragt. Welche Antwort ist ehrlich, ohne sie zu schönen oder sich abzuwerten?
+        text: Juna wird nach ihrer Schwäche gefragt. Welche Antwort ist ehrlich, ohne sie zu beschönigen oder sich abzuwerten?
         options:
           - text: "„Eigentlich habe ich keine Schwächen, da fällt mir nichts ein.“"
             correct: false

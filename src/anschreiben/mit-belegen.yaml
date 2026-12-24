@@ -16,21 +16,23 @@ blocks:
           Juna hat geschrieben: „Ich bin teamfähig.“ Frau Mondschein fragt sich: **Woher weiß ich, dass das stimmt?**
       - type: single-choice
         id: bester-beleg
-        text: Welcher Satz beantwortet Frau Mondscheins Frage am besten?
+        text: |
+          Juna schreibt: „Ich kann gut mit anderen zusammenarbeiten.“ Vier Belege stehen zur Wahl. Welcher trägt genau
+          diese Behauptung?
         options:
-          - text: "Ich bin wirklich sehr teamfähig, arbeite gern mit anderen und helfe überall mit."
+          - text: "„Im Sommer habe ich jeden Morgen um sechs Uhr allein Zeitungen ausgetragen.“"
             correct: false
-            info: Lauter gesagt, aber noch immer nur behauptet.
-          - text: "Im Kanu-Verein trainiere ich seit März mit zwei anderen die Kindergruppe."
+            info: Eine echte Tätigkeit, aber sie zeigt frühes Aufstehen, nicht Zusammenarbeit.
+          - text: "„Im Kanu-Verein leite ich seit März 2025 zu dritt die Kindergruppe.“"
             correct: true
-            info: Eine Tätigkeit, die man nachfragen kann. Die Teamarbeit zeigt sich darin.
-          - text: "Teamfähigkeit ist mir in jeder Lebenslage wichtig."
+            info: Eine Tätigkeit, die ohne Zusammenarbeit nicht geht und die man nachfragen kann.
+          - text: "„Im Kanu-Verein bin ich seit fünf Jahren Mitglied und gern dabei.“"
             correct: false
-            info: Was dir wichtig ist, zeigt noch nicht, was du tust.
-          - text: "In meiner Familie verstehen sich alle gut miteinander."
+            info: Mitglied sein sagt noch nicht, was man mit anderen zusammen tut.
+          - text: "„Meine Lehrerin findet, dass ich ein richtiger Teammensch bin.“"
             correct: false
-            info: Das sagt nichts über Junas eigenes Tun.
-        explanation: Ein Beleg ist etwas, das du getan hast.
+            info: Eine fremde Meinung ohne Beispiel ist noch kein Beleg.
+        explanation: Ein Beleg muss zur Behauptung passen, nicht nur wahr sein.
   - type: section
     id: regel
     title: Behauptung und Beleg
@@ -42,8 +44,8 @@ blocks:
         caption: Die drei Teile des Textes.
         header: ["Teil", "Das steht darin"]
         rows:
-          - ["Einleitung", "worum es geht und woher du die Stelle kennst"]
-          - ["Hauptteil", "was du kannst, mit Beleg, und warum gerade dieser Betrieb"]
+          - ["Einleitung", "worum es geht, woher du die Stelle kennst und warum gerade dieser Betrieb"]
+          - ["Hauptteil", "was du kannst, mit Beleg"]
           - ["Schluss", "Bitte um ein Gespräch"]
       - type: note
         title: Ein Satz, den viele schreiben
@@ -95,19 +97,19 @@ blocks:
         id: warum-hier
         text: Juna will begründen, warum sie gerade zu Mondschein möchte. Welcher Satz passt?
         options:
-          - text: "Ihre Bäckerei ist nur fünf Minuten von unserer Wohnung entfernt, das wäre praktisch."
+          - text: "„Ihre Bäckerei ist bekannt und beliebt, deshalb möchte ich dorthin.“"
             correct: false
-            info: Ein kurzer Weg ist praktisch, sagt aber nichts über Interesse am Betrieb.
-          - text: "Ich habe gehört, dass Praktika bei Ihnen ziemlich entspannt sind."
+            info: Ein Lob, das zu jeder beliebten Bäckerei passt, und nichts über Junas Wunsch.
+          - text: "„Ich möchte viel lernen, und bei Ihnen lernt man sicher eine Menge.“"
             correct: false
-            info: Das klingt, als wolle Juna wenig tun.
-          - text: "Irgendwo muss ich mein Praktikum ja machen."
+            info: Das könnte Juna an jeden Betrieb schreiben.
+          - text: "„Sie backen schon seit dreißig Jahren in unserer schönen Stadt.“"
             correct: false
-            info: Damit sagt Juna, dass ihr der Betrieb egal ist.
-          - text: "Sie setzen Ihren Sauerteig selbst an, und genau das möchte ich lernen."
+            info: Eine Tatsache über den Betrieb, aber kein Grund für Juna.
+          - text: "„Sie setzen Ihren Sauerteig selbst an, und genau das möchte ich lernen.“"
             correct: true
             info: Etwas Bestimmtes aus dem Betrieb, verbunden mit dem eigenen Wunsch.
-        explanation: Nenn etwas, das nur auf diesen Betrieb zutrifft.
+        explanation: Nenn etwas, das nur auf diesen Betrieb zutrifft, und was es mit dir zu tun hat.
         links:
           - title: Anschreiben (Bundesagentur für Arbeit)
             url: "https://www.arbeitsagentur.de/bildung/bewerbung/anschreiben"
@@ -125,10 +127,10 @@ blocks:
                 "seed": 1,
                 "answer":
                   {
-                    "backen": "hauptteil",
-                    "gespraech": "schluss",
-                    "betrieb": "hauptteil",
                     "zeit": "einleitung",
+                    "gespraech": "schluss",
+                    "betrieb": "einleitung",
+                    "backen": "hauptteil",
                     "fragen": "schluss",
                     "verein": "hauptteil",
                   },
@@ -138,10 +140,10 @@ blocks:
                 "seed": 1,
                 "answer":
                   {
-                    "backen": "schluss",
+                    "zeit": "schluss",
                     "gespraech": "schluss",
-                    "betrieb": "hauptteil",
-                    "zeit": "einleitung",
+                    "betrieb": "einleitung",
+                    "backen": "hauptteil",
                     "fragen": "schluss",
                     "verein": "hauptteil",
                   },

@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Prüfen und selbst schreiben
+title: Anschreiben prüfen und schreiben
 description: Plane dein Anschreiben, finde Mängel in Entwürfen und schreib ein eigenes.
 competencies: [bewerbungsschreiben]
 scope: |
@@ -11,7 +11,9 @@ blocks:
     title: Plane deinen Weg
     blocks:
       - type: text
-        text: Ein Anschreiben entsteht in vier Stationen. Tipp eine Karte an, dann eine Station.
+        text: |
+          Ein Anschreiben entsteht in vier Stationen, dem **Schreibfahrplan**: Ziel und Adressat (wer liest, und wozu?), Plan,
+          Schreiben, Überarbeiten. Tipp eine Karte an, dann eine Station.
       - type: vue-component
         id: fahrplan-anschreiben
         component: Schreibfahrplan
@@ -57,6 +59,8 @@ blocks:
     id: uebung
     title: Finde die Mängel
     blocks:
+      - type: text
+        text: Die Fragen 1 und 2 stammen vom Lebenslauf. Am Anschreiben prüfst du jetzt die neuen Fragen 3 und 4.
       - type: vue-component
         id: anschreiben-pruefen
         component: Checkliste
@@ -76,7 +80,7 @@ blocks:
               }
       - type: single-choice
         id: letzter-blick
-        text: Vor dem Abschicken liest Juna noch einmal. Was findet Frau Mondscheins Namen, falls er falsch geschrieben ist?
+        text: Womit findet Juna am sichersten heraus, ob sie Frau Mondscheins Namen richtig geschrieben hat?
         options:
           - text: Die Rechtschreibprüfung, denn sie kennt alle Namen.
             correct: false
@@ -97,15 +101,16 @@ blocks:
     blocks:
       - type: text
         text: |
-          **Sam Winter (ausgedacht)** bewirbt sich um ein Schülerpraktikum in der Bäckerei Mondschein, Marktplatz 3,
-          12345 Neustadt, vom 12. bis 23. April 2027. Sam wohnt im Kastanienweg 12, 12345 Neustadt. Sam kocht seit
-          März 2025 freitags für fünf Personen, hat im August 2026 im Hofladen Gemüse verkauft und mag an der Bäckerei,
-          dass dort noch mit eigenem Sauerteig gebacken wird.
+          **Sam Winter (ausgedacht)** hat am Aushang auf dem Marktplatz gelesen, dass die Bäckerei Mondschein,
+          Marktplatz 3, 12345 Neustadt, vom 12. bis 23. April 2027 Praktikumsplätze anbietet. Sam wohnt im Kastanienweg
+          12, 12345 Neustadt, Telefon 01234 777888, E-Mail sam.winter\@example.org. Sam kocht seit März 2025 freitags
+          für fünf Personen und plant dabei die Mengen. Im August 2026 hat Sam im Hofladen Gemüse verkauft und gemerkt:
+          Mit Kundschaft spreche ich gern. An der Bäckerei reizt Sam, dass dort noch mit eigenem Sauerteig gebacken wird.
       - type: open-task
         id: eigenes-anschreiben
         task: |
-          Schreib Sams Anschreiben, mit allen Teilen. Plane zuerst, schreib dann und prüf ihn mit den Fragen der
-          Checkliste. Deine eigenen Daten brauchst du nicht.
+          Schreib Sams Anschreiben, mit allen Teilen. Plane zuerst, schreib dann und prüf ihn mit den Fragen 3 und 4
+          der Checkliste. Deine eigenen Daten brauchst du nicht.
         points:
           - { text: "Alle Teile stehen in der richtigen Reihenfolge.", source: /anschreiben/teile-und-form/#regel }
           - {
@@ -118,7 +123,7 @@ blocks:
               source: /anschreiben/mit-belegen/#regel,
             }
         solution: |
-          Sam Winter, Kastanienweg 12, 12345 Neustadt
+          Sam Winter, Kastanienweg 12, 12345 Neustadt, 01234 777888, sam.winter\@example.org
 
           Bäckerei Mondschein, Frau Mondschein, Marktplatz 3, 12345 Neustadt
 
@@ -128,8 +133,8 @@ blocks:
 
           Sehr geehrte Frau Mondschein,
 
-          bei Ihnen wird noch mit eigenem Sauerteig gebacken, und genau das möchte ich in meinem Schülerpraktikum
-          kennenlernen.
+          am Aushang auf dem Marktplatz habe ich gelesen, dass Sie im April Praktikumsplätze anbieten. Bei Ihnen wird
+          noch mit eigenem Sauerteig gebacken, und genau das möchte ich kennenlernen.
 
           Seit März 2025 koche ich jeden Freitag für fünf Personen. Dabei plane ich Mengen und achte auf die Zeit. Im
           August 2026 habe ich im Hofladen Gemüse verkauft und gemerkt, dass ich gern mit Kundschaft spreche.

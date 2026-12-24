@@ -72,23 +72,25 @@ blocks:
                 "answer":
                   { "s3": "locker", "l2": "locker", "p1": "passt", "l3": "locker", "p3": "passt", "s2": "steif" },
               }
-      - type: multiple-choice
-        id: verhalten
-        text: Was tut Leo (ausgedacht) im Gespräch gut?
+      - type: single-choice
+        id: mitschnitt
+        text: |
+          Aus Leos Gespräch (ausgedacht): Frau Mondschein: „Warum möchtest du bei uns arbeiten?“ Leo: „Ich bin pünktlich,
+          ordentlich und habe gute Noten in Mathe.“ Was ist das Problem?
         options:
-          - text: Er lässt Frau Mondschein ausreden, bevor er antwortet.
-            correct: true
-            info: So hört er die ganze Frage.
-          - text: Er schaut beim Sprechen auf sein Handy.
+          - text: Leo spricht zu locker und benutzt Wörter aus der Jugendsprache.
             correct: false
-            info: Das zeigt, dass er woanders ist.
-          - text: Er sieht Frau Mondschein beim Zuhören an.
+            info: Der Satz ist Standardsprache und höflich genug.
+          - text: Leo antwortet nicht auf die Frage, er zählt nur Eigenschaften auf.
             correct: true
-            info: Blickkontakt zeigt Aufmerksamkeit.
-          - text: Er redet ohne Pause, damit keine Stille entsteht.
+            info: Gefragt ist nach dem Grund für diesen Betrieb. Der fehlt.
+          - text: Leo redet zu steif, so spricht niemand in einem Gespräch.
             correct: false
-            info: Eine kurze Pause zum Nachdenken ist gut.
-        explanation: Zuhören gehört zum Gespräch genauso wie Antworten.
+            info: Gestelzt ist der Satz nicht.
+          - text: Leo darf über Schulnoten im Gespräch überhaupt nicht sprechen.
+            correct: false
+            info: Noten darf man nennen, wenn sie zur Frage passen.
+        explanation: Erst die Frage beantworten, dann mit einem Beispiel belegen.
   - type: section
     id: probe
     title: Jetzt du
@@ -112,6 +114,8 @@ blocks:
           - { text: "Meine Schwäche war echt, und ich habe gesagt, was ich tue.", source: /gespraech/antworten/#regel }
           - { text: "Ich habe mindestens eine eigene Frage gestellt.", source: /gespraech/vorbereiten/#regel }
         solution: |
+          **Sam:** Guten Tag, Frau Mondschein. Ich bin Sam Winter.
+
           **Frau Mondschein:** Warum möchtest du zu uns?
 
           **Sam:** Ich koche jeden Freitag für fünf Personen und möchte sehen, wie man in einer Backstube für viele plant.

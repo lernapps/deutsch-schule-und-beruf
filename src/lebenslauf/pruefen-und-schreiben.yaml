@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Prüfen und selbst schreiben
+title: Lebenslauf prüfen und schreiben
 description: Plane mit dem Schreibfahrplan, finde Mängel mit der Checkliste und schreib einen eigenen Lebenslauf.
 competencies: [lebenslauf]
 scope: |
@@ -11,7 +11,9 @@ blocks:
     title: Plane deinen Weg
     blocks:
       - type: text
-        text: Ein Lebenslauf entsteht in vier Stationen. Tipp eine Karte an, dann eine Station.
+        text: |
+          Ein Lebenslauf entsteht in vier Stationen, dem **Schreibfahrplan**: Ziel und Adressat (wer liest, und wozu?), Plan,
+          Schreiben, Überarbeiten. Tipp eine Karte an, dann eine Station.
       - type: vue-component
         id: fahrplan-lebenslauf
         component: Schreibfahrplan
@@ -102,7 +104,7 @@ blocks:
         text: |
           **Sam Winter (ausgedacht)** möchte ein Schülerpraktikum in der Bäckerei Mondschein machen. Das weißt du über
           Sam: wohnt im Kastanienweg 12, 12345 Neustadt, E-Mail sam.winter\@example.org, Telefon 01234 777888. Geboren
-          am 02.05.2011. Seit 08/2021 Realschule Neustadt, Klasse 9a, davor 08/2017 bis 07/2021 Eichenschule. Ferienjob
+          am 02.05.2011. Seit 08/2021 Realschule Neustadt, Klasse 10a, davor 08/2017 bis 07/2021 Eichenschule. Ferienjob
           im Hofladen im 08/2026. Zukunftstag in einer Gärtnerei im 04/2026. Kocht seit 03/2025 freitags für die
           Familie. Spricht Englisch gut. Der Onkel ist Pilot. Sam mag am liebsten Regentage.
       - type: open-task
@@ -131,7 +133,7 @@ blocks:
           **Persönliche Daten:** Sam Winter, Kastanienweg 12, 12345 Neustadt, sam.winter\@example.org, 01234 777888,
           geboren am 02.05.2011
 
-          **Schulbildung:** seit 08/2021 Realschule Neustadt, Klasse 9a · 08/2017 – 07/2021 Eichenschule
+          **Schulbildung:** seit 08/2021 Realschule Neustadt, Klasse 10a · 08/2017 – 07/2021 Eichenschule
 
           **Praktika und Erfahrungen:** 08/2026 Ferienjob im Hofladen · 04/2026 Zukunftstag in einer Gärtnerei
 

@@ -53,7 +53,7 @@ blocks:
         rows:
           - ["Das Neueste steht oben.", "07/2026 vor 04/2026"]
           - ["Alle Zeiträume haben dieselbe Form.", "08/2018 – 07/2022, nicht einmal „Sommer 2022“"]
-          - ["Eine Lücke über zwei Monate erklärst du kurz.", "02/2025 – 06/2025 Kur und Erholung"]
+          - ["Eine Lücke über zwei Monate erklärst du kurz.", "08/2025 – 01/2026 Aushilfe in einem Café"]
       - type: note
         title: Ort, Datum, Unterschrift
         blocks:
@@ -101,21 +101,22 @@ blocks:
       - type: single-choice
         id: luecke
         text: |
-          Sam (ausgedacht) war von 01/2026 bis 06/2026 krank und hat in dieser Zeit keine Schule besucht. Was ist gut?
+          Kim (ausgedacht) hat die Schule im 07/2025 beendet und erst im 02/2026 eine Ausbildung begonnen. Dazwischen hat
+          Kim in einem Café ausgeholfen. Was gehört in den Lebenslauf?
         options:
-          - text: "Kurz und sachlich eintragen: 01/2026 – 06/2026 Genesung nach Krankheit"
+          - text: "Eine Zeile: 08/2025 – 01/2026 Aushilfe in einem Café"
             correct: true
-            info: Die Zeit ist erklärt, mehr muss man nicht verraten.
-          - text: Die Zeiten davor und danach so umschreiben, dass es aussieht, als ob gar nichts fehlt
+            info: Die Zeit ist kurz und ehrlich erklärt.
+          - text: Das Ende der Schule auf 01/2026 verschieben, damit es passt
             correct: false
             info: Erfundene Daten fallen auf und sind unehrlich.
-          - text: Die Lücke lassen, weil niemand nach Daten schaut
+          - text: Nichts, denn eine Aushilfe ist kein richtiger Beruf
             correct: false
-            info: Frau Mondschein sieht die Lücke und fragt sich, was war.
-          - text: Die ganze Krankengeschichte mit Arztterminen aufschreiben
+            info: Dann bleibt ein halbes Jahr offen, obwohl Kim etwas getan hat.
+          - text: "Nur einen Satz darunter: „Danach habe ich eine Weile gejobbt.“"
             correct: false
-            info: Das ist privat und gehört nicht in den Lebenslauf.
-        explanation: Eine Lücke erklärt man kurz und ehrlich, ohne private Einzelheiten.
+            info: Ohne Zeitraum und außerhalb der Tabelle erklärt der Satz die Lücke nicht.
+        explanation: Eine Lücke über zwei Monate füllst du mit dem, was du in der Zeit getan hast.
       - type: matching
         id: zeitleiste-reparieren
         text: |
@@ -131,24 +132,6 @@ blocks:
         distractors:
           - Die älteren Einträge ganz streichen.
         explanation: Prüfe Reihenfolge, Form, Lücken und das Ende des Blattes nacheinander.
-      - type: single-choice
-        id: unterschrift
-        text: |
-          Ein Freund sagt: „Ohne Unterschrift ist der Lebenslauf ungültig.“ Was stimmt?
-        options:
-          - text: Sie ist nicht unbedingt notwendig, aber eine sichere Wahl.
-            correct: true
-            info: So rät es auch die Bundesagentur für Arbeit.
-          - text: Er hat recht, ohne Unterschrift wird er nicht gelesen.
-            correct: false
-            info: Eine Pflicht gibt es nicht.
-          - text: Eine Unterschrift ist verboten, weil sie zu privat ist.
-            correct: false
-            info: Verboten ist sie nicht.
-          - text: Nur der Name des Betriebs gehört ganz unten hin.
-            correct: false
-            info: Unten stehen, wenn überhaupt, Ort, Datum und die eigene Unterschrift.
-        explanation: Ort, Datum und Unterschrift sind üblich, aber keine Pflicht.
         links:
           - title: Lebenslauf (Bundesagentur für Arbeit)
             url: "https://www.arbeitsagentur.de/bildung/bewerbung/lebenslauf"

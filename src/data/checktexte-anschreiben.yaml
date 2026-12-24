@@ -31,7 +31,7 @@
       }
     - {
         frage: beleg,
-        satz: 3,
+        satz: 6,
         neu: true,
         text: "Ich bin die ideale Praktikantin für Sie.",
         grund: "Eine Behauptung ohne jeden Beleg.",
@@ -61,7 +61,7 @@
     - "Ich freue mich auf Ihre Antwort."
     - "Mit freundlichen Grüßen"
   varianten:
-    - { satz: 4, text: "Jeden Sonntag backe ich mit meiner Oma, so kenne ich Rezepte und Mengen." }
+    - { satz: 4, text: "Jeden Samstag koche ich für die Familie, so kenne ich Rezepte und Mengen." }
   maengel:
     - { frage: beleg, satz: 4, text: "Mit Geld kann ich super umgehen.", grund: "Hier fehlt, woran man das sieht." }
     - { frage: beleg, satz: 5, text: "Ich bin kontaktfreudig und freundlich.", grund: "Nur behauptet, ohne Beispiel." }
@@ -89,7 +89,7 @@
   auftrag: "Minas Anschreiben an Frau Mondschein, Zeile für Zeile (ausgedacht). Die Anschriften und das Datum sind geprüft."
   fragen: [beleg, form]
   saetze:
-    - "Anfrage zu einem Schülerpraktikum im April 2027"
+    - "Bewerbung um ein Praktikum in der Backstube, April 2027"
     - "Sehr geehrte Frau Mondschein,"
     - "beim Zukunftstag in der Konditorei Zuckerhut habe ich gemerkt, dass mich das Backen begeistert."
     - "Dort habe ich zwei Stunden lang Törtchen verziert und dabei sorgfältig gearbeitet."

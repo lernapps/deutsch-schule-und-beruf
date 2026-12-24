@@ -12,7 +12,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Juna erzählt der Klasse von ihrem Praktikum in der Bäckerei Mondschein. Alle hören zu und sehen auf die Folie.
+          Juna hat den Platz bekommen und war im April 2027 zwei Wochen in der Bäckerei Mondschein. Jetzt erzählt sie der
+          Klasse davon. Alle hören zu und sehen auf die Folie.
       - type: single-choice
         id: ablesen
         text: Auf Junas Folie steht ihr ganzer Text in Sätzen. Was passiert vermutlich?
@@ -51,7 +52,7 @@ blocks:
           - type: text
             text: |
               Auch bei eigenen Bildern schreibst du dazu, woher sie stammen, etwa „eigene Zeichnung“. Fremde Bilder darfst
-              du nicht einfach benutzen.
+              du nicht ohne Weiteres benutzen. Frag deine Lehrkraft, was für den Unterricht erlaubt ist.
   - type: section
     id: uebung
     title: Wähle und benenne
@@ -129,7 +130,7 @@ blocks:
           - { left: "Elf Stichworte auf einmal", right: "Auf zwei Folien verteilen oder streichen" }
           - { left: "Hellgelb auf Weiß", right: "Eine dunkle Schriftfarbe wählen" }
           - { left: "Ein Zeichentrick-Hund neben dem Ofen", right: "Ein Bild wählen, das den Ofen zeigt" }
-          - { left: "Ein Foto aus dem Netz ohne Angabe", right: "Herkunft klären und dazuschreiben" }
+          - { left: "Ein Foto aus dem Netz ohne Angabe", right: "Prüfen, ob man es nutzen darf, und die Quelle nennen" }
         distractors:
           - Die Schrift kursiv setzen
         explanation: Jeder Rat behebt genau ein Problem.

@@ -14,7 +14,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Juna weiß aus dem Aushang: Die Bäckerei gehört Frau Mondschein, und sie liest die Bewerbungen selbst.
+          Mit dem Lebenslauf schickt Juna ein **Bewerbungsschreiben**, auch Anschreiben genannt. Frau Mondschein liest die
+          Bewerbungen selbst.
       - type: single-choice
         id: anrede-waehlen
         text: Welche Anrede zeigt ihr, dass Juna genau an diese Bäckerei schreibt?
@@ -40,12 +41,15 @@ blocks:
         caption: Ein Bewerbungsschreiben von oben nach unten.
         header: ["Teil", "Bei Juna"]
         rows:
-          - ["Absender", "Juna Berg, Ahornweg 5, 12345 Neustadt"]
+          - [
+              "Absender mit Telefon und E-Mail",
+              "Juna Berg, Ahornweg 5, 12345 Neustadt, 01234 567890, juna.berg\\@example.org",
+            ]
           - ["Empfänger mit Ansprechperson", "Bäckerei Mondschein, Frau Mondschein, Marktplatz 3, 12345 Neustadt"]
           - ["Ort und Datum", "Neustadt, 03.09.2026"]
           - ["Betreff", "Bewerbung um ein Schülerpraktikum im April 2027"]
           - ["Anrede", "Sehr geehrte Frau Mondschein,"]
-          - ["Einleitung, Hauptteil, Schluss", "worum es geht, was du kannst, Bitte um ein Gespräch"]
+          - ["Einleitung, Hauptteil, Schluss", "worum es geht und warum hier, was du kannst, Bitte um ein Gespräch"]
           - ["Grußformel und Unterschrift", "Mit freundlichen Grüßen, darunter mit der Hand"]
           - ["Anlagen", "Lebenslauf, Zeugnis"]
       - type: note
@@ -75,7 +79,7 @@ blocks:
             - {
                 "seed": 1,
                 "answer":
-                  ["absender", "empfaenger", "datum", "betreff", "anrede", "text", "gruss", "unterschrift", "anlagen"],
+                  ["absender", "datum", "empfaenger", "betreff", "anrede", "text", "gruss", "unterschrift", "anlagen"],
               }
           rejected:
             - {
@@ -124,7 +128,7 @@ blocks:
           - text: "Mit freundlichen Grüßen."
             correct: false
             info: Nach der Grußformel steht kein Punkt.
-          - text: "Anfrage zu einem Schülerpraktikum im April 2027"
+          - text: "Bewerbung um ein Praktikum in der Backstube, April 2027"
             correct: true
             info: Ein Betreff ohne Punkt und ohne das Wort „Betreff“.
           - text: "Freundliche Grüße,"

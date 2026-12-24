@@ -44,12 +44,18 @@ blocks:
           - ["Plan", "Beispiele zu ihren Stärken und zwei eigene Fragen notieren"]
           - ["Sprechen", "Antworten laut in ganzen Sätzen formulieren"]
           - ["Probe", "Mit jemandem üben und ändern, was stockt"]
+      - type: text
+        text: |
+          Am Tag selbst: Plane den Weg so, dass du **pünktlich** bist, und zieh saubere, ordentliche Kleidung an, die zum
+          Betrieb passt.
+      - type: text
+        text: Im Gespräch ist mit der Station „Schreiben“ das Sprechen gemeint.
       - type: note
         title: Gespräch per Video
         blocks:
           - type: text
             text: |
-              Prüfe vorher Ton und Bild, such einen ruhigen Ort und schau beim Antworten in die Kamera.
+              Manche Betriebe laden per Video ein. Prüfe dann vorher Ton und Bild, such einen ruhigen Ort und schau beim Antworten in die Kamera.
   - type: section
     id: uebung
     title: Plane und prüfe
@@ -105,15 +111,15 @@ blocks:
           - text: "„Wobei darf ich in den zwei Wochen mithelfen?“"
             correct: true
             info: Juna will wissen, was sie tun und lernen kann.
-          - text: "„Wann ist endlich Feierabend?“"
+          - text: "„Wie oft darf ich früher gehen?“"
             correct: false
             info: Das klingt, als wolle sie schnell wieder gehen.
           - text: "„Wie setzen Sie den Sauerteig an?“"
             correct: true
             info: Eine Frage zum Handwerk, die zum Betrieb passt.
-          - text: "„Gibt es hier auch Freibrot für mich?“"
+          - text: "„Wie viel Geld bekomme ich für die zwei Wochen?“"
             correct: false
-            info: Es geht zuerst darum, was Juna selbst geben will.
+            info: Ein Schülerpraktikum wird in der Regel nicht bezahlt.
         explanation: Gute Fragen drehen sich um Arbeit, Aufgaben und den Betrieb.
         links:
           - title: Vorstellungsgespräch (Bundesagentur für Arbeit)

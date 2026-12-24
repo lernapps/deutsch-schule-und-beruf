@@ -135,8 +135,10 @@ blocks:
           - { text: "Bilder helfen dem Thema und haben eine Quelle.", source: /folien/folien-pruefen/#regel }
           - { text: "Ich habe frei gesprochen und nicht vorgelesen.", source: /folien/verbessern-und-vortragen/#regel }
         solution: |
-          **Folie 1: Um 6 Uhr geht es los** · Teig abwiegen · Brote formen
+          **Folie 1: Start um 6 Uhr** · Teig abwiegen · Brote formen
 
           **Folie 2: Am Ofen** · 250 Grad · Zeit im Blick
 
           **Folie 3: Im Laden** · Verkauf ab 7 Uhr · Kundschaft begrüßen
+
+          Zu den Bildern steht jeweils „Bild: eigene Zeichnung“.

@@ -27,6 +27,7 @@ Wiederholt am Kapitelanfang (nicht geübt): textverarbeitung, formeller-brief, s
 - Inhaltsseite: `einstieg` (erste Frage vor der Erklärung), `regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler), `uebung` (leicht nach schwer, mindestens vier Übungen, mindestens eine Frage).
 - Die letzte Seite jedes Kapitels endet mit einer offenen Aufgabe (`open-task`, Punkte als Checkliste, Musterlösung).
 - Gebaut: `lebenslauf` (rubriken, reihenfolge, pruefen-und-schreiben), `anschreiben` (teile-und-form, mit-belegen, pruefen-und-schreiben), `gespraech` (vorbereiten, antworten, sprache-und-probe), `folien` (folien-pruefen, verbessern-und-vortragen), `protokoll` (kopf-und-formen, ergebnisse-und-wiedergabe, pruefen-und-schreiben).
+- Junas Daten (überall gleich): geboren 14.03.2012, Ahornweg 5, 12345 Neustadt; Gymnasium Neustadt Klasse 9b seit 08/2022; Zukunftstag Tischlerei Holzwurm 04/2026; Ferienjob Zeitungen 07/2026; backt seit 09/2024 sonntags mit der Oma; Kanu seit 09/2021, Kindergruppe seit 03/2025. Leo kocht (nicht backt), Sam ist die Person der offenen Aufgaben.
 - Geschichte: Juna (ausgedacht) bewirbt sich um ein Praktikum in der ausgedachten Bäckerei Mondschein bei Frau Mondschein in Neustadt. Jede Seite kennzeichnet Juna als ausgedacht, wo Daten vorkommen.
 
 ## Terminology

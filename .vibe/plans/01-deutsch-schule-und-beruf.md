@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 12, usable-at-360px: 1 }
+failedChecks: { checks-pass: 13, usable-at-360px: 1 }
 ---
 
 # Plan: deutsch-schule-und-beruf, first version

@@ -21,7 +21,7 @@
         id: interessen,
         name: Interessen und Engagement,
         frage: "Was machst du freiwillig in deiner Freizeit, auch für andere?",
-        anzahl: 1,
+        anzahl: 2,
       }
   bausteine:
     - { id: name, feld: person, text: "Juna Berg", hinweis: "So weiß man, wer schreibt." }
@@ -47,38 +47,28 @@
         hinweis: "Juna ist dort zur Schule gegangen.",
       }
     - {
-        id: kita,
-        gruppe: praxis,
-        feld: praxis,
-        text: "03/2025: Schülerpraktikum in der Kita Sonnenschein, zwei Wochen",
-        hinweis: "Ein Praktikum ist ein Schritt in die Arbeitswelt.",
-      }
-    - {
-        id: zeitung,
-        gruppe: praxis,
-        feld: praxis,
-        text: "07/2026: Ferienjob, Zeitungen austragen",
-        hinweis: "Ein Ferienjob ist Arbeit, die Juna schon gemacht hat.",
-      }
-    - {
         id: englisch,
         feld: kenntnisse,
         text: "Englisch: gut in Wort und Schrift",
         hinweis: "Sprachen zeigen, was du kannst.",
       }
     - {
+        id: zeitung,
+        feld: praxis,
+        text: "07/2026: Ferienjob, Zeitungen austragen",
+        hinweis: "Ein Ferienjob ist Arbeit, die Juna schon gemacht hat.",
+      }
+    - {
         id: franzoesisch,
-        gruppe: sprache2,
         feld: kenntnisse,
         text: "Französisch: Grundkenntnisse",
         hinweis: "Sprachen zeigen, was du kannst.",
       }
     - {
-        id: spanisch,
-        gruppe: sprache2,
-        feld: kenntnisse,
-        text: "Spanisch: Grundkenntnisse",
-        hinweis: "Sprachen zeigen, was du kannst.",
+        id: backen,
+        feld: interessen,
+        text: "seit 09/2024: sonntags Brot backen mit der Oma",
+        hinweis: "Das macht Juna gern, und es passt zur Bäckerei.",
       }
     - { id: text, feld: kenntnisse, text: "Textverarbeitung: sicher", hinweis: "Das ist eine Fähigkeit am Computer." }
     - {
@@ -97,23 +87,12 @@
         hinweis: "Juna macht das freiwillig für andere.",
       }
     - {
-        id: klassensprecherin,
-        gruppe: freizeit,
-        feld: interessen,
-        text: "seit 08/2025: Klassensprecherin",
-        hinweis: "Juna übernimmt freiwillig eine Aufgabe für andere.",
-      }
-    - {
         id: essen,
         text: "Lieblingsessen: Spaghetti mit Zimt",
         hinweis: "Frau Mondschein will wissen, ob Juna zum Betrieb passt. Sagt diese Angabe etwas dazu?",
       }
     - { id: eltern, text: "Beruf des Vaters: Dachdecker", hinweis: "Es geht um Juna, nicht um ihre Familie." }
-    - {
-        id: hamster,
-        text: "Mein Hamster heißt Gouda",
-        hinweis: "Sagt das etwas darüber, was Juna kann oder gemacht hat?",
-      }
+    - { id: hamster, text: "Mag keine Montage", hinweis: "Sagt das etwas darüber, was Juna kann oder gemacht hat?" }
     - {
         id: serie,
         text: "Lieblingsserie: Die Raumpiraten",

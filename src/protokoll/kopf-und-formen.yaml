@@ -11,7 +11,9 @@ blocks:
     title: Tom war krank
     blocks:
       - type: text
-        text: Die Klasse wertet das Praktikum aus. Tom war krank. Juna führt das Protokoll (ausgedacht).
+        text: |
+          Die Klasse wertet mit Herrn Kaya das Praktikum aus und plant einen Vortragsabend, an dem auch Juna erzählt.
+          Tom war krank. Juna führt das Protokoll (ausgedacht).
       - type: single-choice
         id: was-braucht-tom
         text: Tom will wissen, was beschlossen wurde. Was hilft ihm am meisten?
@@ -45,7 +47,7 @@ blocks:
       - type: text
         text: |
           Beide beginnen mit demselben **Kopf**. Am häufigsten steht ein Protokoll im **Präsens**; manchmal ist auch die
-          Vergangenheit üblich. Halte dich an eine Zeit.
+          Vergangenheit üblich. Halte dich an eine Zeit. Am Ende unterschreibt, wer das Protokoll geführt hat, mit Datum.
   - type: section
     id: uebung
     title: Kopf und Formen
@@ -101,29 +103,52 @@ blocks:
                   },
               }
       - type: matching
-        id: form-waehlen
-        text: Welche Form passt?
+        id: kopf-nutzen
+        text: Tom liest den Kopf. Was erfährt er aus welchem Teil?
         pairs:
-          - { left: "Die Klasse will nur wissen, was beschlossen ist.", right: Ergebnisprotokoll }
-          - { left: "Man will nachlesen, warum die Aula gewählt wurde.", right: Verlaufsprotokoll }
+          - { left: "Datum", right: "ob eine Frist schon vorbei ist" }
+          - { left: "Anwesende und Fehlende", right: "wer noch informiert werden muss" }
+          - { left: "Protokollführung", right: "bei wem er nachfragen kann" }
+          - { left: "Tagesordnung", right: "welche Themen in welcher Folge dran waren" }
         distractors:
-          - Inhaltsangabe
-          - Erlebnisbericht
-        explanation: Das Ziel entscheidet über die Form.
+          - wie die Stimmung in der Klasse war
+        explanation: Jeder Teil des Kopfes beantwortet eine Frage der Person, die gefehlt hat.
       - type: single-choice
-        id: anwesende
-        text: Warum notiert Juna, wer fehlt?
+        id: form-waehlen
+        text: |
+          Protokoll A: „Die Klasse beschließt: Der Vortragsabend findet in der Aula statt.“ Protokoll B: „Sam schlägt die
+          Pausenhalle vor. Leo wendet ein, sie sei zu klein. Die Klasse beschließt die Aula.“ Welche Frage kann nur B
+          beantworten?
         options:
-          - text: Damit klar ist, wen man noch informieren muss.
+          - text: Wo findet der Vortragsabend statt?
+            correct: false
+            info: Das steht in beiden.
+          - text: Wer hat den Vortragsabend beschlossen?
+            correct: false
+            info: Auch A sagt, dass die Klasse beschließt.
+          - text: Warum wurde es nicht die Pausenhalle?
             correct: true
-            info: Tom braucht die Ergebnisse noch.
-          - text: Damit die Lehrkraft die Noten dazu aufschreiben kann.
+            info: Nur das Verlaufsprotokoll nennt Vorschlag und Einwand.
+          - text: Was kostet die Miete der Aula?
             correct: false
-            info: Das Protokoll ist keine Notenliste.
-          - text: Damit das Protokoll länger und wichtiger aussieht.
+            info: Das steht in keinem der beiden.
+        explanation: Das Ergebnisprotokoll hält fest, was gilt, das Verlaufsprotokoll auch, wie es dazu kam.
+      - type: single-choice
+        id: unklar
+        text: |
+          Junas Mitschrift zum Ausflug: „26.9.?? / Leo: super / nächstes Mal“. Welcher Satz gehört ins
+          Ergebnisprotokoll?
+        options:
+          - text: Der Ausflug findet am 26.09. statt.
             correct: false
-            info: Länge ist kein Ziel.
-          - text: Damit die Fehlenden später kritisiert werden können.
+            info: Die Fragezeichen zeigen, dass nichts beschlossen ist.
+          - text: Leo findet den Ausflug am 26.09. super.
             correct: false
-            info: Es geht um Information, nicht um Vorwürfe.
-        explanation: Ein Protokoll soll auch den Fehlenden helfen.
+            info: Eine Meinung ist kein Ergebnis.
+          - text: Zum Ausflug wurde nichts gesagt.
+            correct: false
+            info: Es wurde gesprochen, nur noch nicht entschieden.
+          - text: Über den Termin, etwa den 26.09., wird nächstes Mal entschieden.
+            correct: true
+            info: Der Satz gibt den Stand wieder, ohne mehr zu behaupten.
+        explanation: Ein Protokoll macht aus Unsicherem keinen Beschluss. Im Zweifel fragst du nach.
