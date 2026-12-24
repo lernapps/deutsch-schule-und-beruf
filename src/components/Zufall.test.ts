@@ -50,3 +50,42 @@ test("die richtige Antwort verrät sich nicht durch ihre Länge", () => {
   console.log("Richtige Antwort deutlich am längsten:", laengste.map((f) => f.id).join(", "));
   expect(laengste.length).toBeLessThanOrEqual(Math.floor(fragen.length * 0.25));
 });
+
+// E27: Jede Übungskomponente jeder Seite, mit den Daten dieser App, über viele Startwerte.
+const daten = import.meta.glob("../data/*.yaml", { query: "?raw", import: "default", eager: true }) as Record<
+  string,
+  string
+>;
+const logik = import.meta.glob(["./*.ts", "!./*.test.ts"], { eager: true }) as Record<string, Logik>;
+interface Logik {
+  generate(seed: number, props: unknown): unknown;
+  solution(task: unknown): unknown;
+  wrong(task: unknown): unknown;
+  check(task: unknown, answer: unknown): boolean;
+  reason(task: unknown, answer: unknown, props: unknown): string | undefined;
+}
+const aufloesen = (v: unknown): unknown => {
+  if (typeof v !== "object" || v === null || Array.isArray(v)) return v;
+  const o = v as Record<string, unknown>;
+  if (typeof o["data"] === "string") return parse(daten[`../data/${o["data"]}.yaml`] as string);
+  return Object.fromEntries(Object.entries(o).map(([k, x]) => [k, aufloesen(x)]));
+};
+const uebungen = Object.values(seiten)
+  .flatMap((raw) => (parse(raw) as { blocks?: { blocks?: Record<string, unknown>[] }[] }).blocks ?? [])
+  .flatMap((abschnitt) => abschnitt.blocks ?? [])
+  .filter((b) => b["type"] === "vue-component" && b["examples"] !== undefined);
+
+test("jede Übungskomponente: Lösung richtig, falsche Antwort falsch und begründet, über 300 Startwerte", () => {
+  expect(uebungen.length).toBeGreaterThanOrEqual(10);
+  for (const b of uebungen) {
+    const m = logik[`./${b["component"] as string}.ts`] as Logik;
+    const props = aufloesen(b["props"]);
+    for (let seed = 1; seed <= 300; seed++) {
+      const task = m.generate(seed, props);
+      const wo = `${b["id"] as string}, Startwert ${seed}`;
+      expect(m.check(task, m.solution(task)), wo).toBe(true);
+      expect(m.check(task, m.wrong(task)), wo).toBe(false);
+      expect(m.reason(task, m.wrong(task), props), wo).toBeTruthy();
+    }
+  }
+});

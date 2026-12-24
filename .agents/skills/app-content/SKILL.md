@@ -26,6 +26,7 @@ Wiederholt am Kapitelanfang (nicht geübt): textverarbeitung, formeller-brief, s
 - Je Kapitel: Seite `das-brauchst-du` (recap, höchstens zwei Kontrollfragen), dann Inhaltsseiten.
 - Inhaltsseite: `einstieg` (erste Frage vor der Erklärung), `regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler), `uebung` (leicht nach schwer, mindestens vier Übungen, mindestens eine Frage).
 - Die letzte Seite jedes Kapitels endet mit einer offenen Aufgabe (`open-task`, Punkte als Checkliste, Musterlösung).
+- Gebaut: `lebenslauf` (rubriken, reihenfolge, pruefen-und-schreiben), `anschreiben` (teile-und-form, mit-belegen, pruefen-und-schreiben), `gespraech` (vorbereiten, antworten, sprache-und-probe), `folien` (folien-pruefen, verbessern-und-vortragen), `protokoll` (kopf-und-formen, ergebnisse-und-wiedergabe, pruefen-und-schreiben).
 - Geschichte: Juna (ausgedacht) bewirbt sich um ein Praktikum in der ausgedachten Bäckerei Mondschein bei Frau Mondschein in Neustadt. Jede Seite kennzeichnet Juna als ausgedacht, wo Daten vorkommen.
 
 ## Terminology
@@ -41,7 +42,8 @@ Wiederholt am Kapitelanfang (nicht geübt): textverarbeitung, formeller-brief, s
 - Folien (`Folienpruefer`): beste Folie wählen; störendes Merkmal nennen.
 - Mängel prüfen (`Checkliste`, K-02): 0 bis 2 Mängel, Zahl erst nach dem ersten Prüfen.
 - Ordnen (`Ordnen`), Sortieren (`Sortieren`).
-- Schreibfahrplan (K-01): Karten an vier Stationen.
+- Schreibfahrplan (K-01): Karten an vier Stationen; bei Sprechformen steht je Station ein `zusatz` (Station 3 „Sprechen“, 4 „Probe“).
+- `Checkliste` zählt Zeilen (Lebenslauf, Brief, Protokoll); Fragen in `checkfragen.yaml` und `checkfragen-protokoll.yaml`.
 - Feste Fragen (`single-choice`, `multiple-choice`, `matching`): gleich viele Optionen, Lösungsposition wechselt, Ablenker aus demselben Text.
 - Offene Aufgabe (`open-task`).
 - Absurde Sätze nur in generierten Übungen, etwa einer von sieben; Erklärungen alltäglich.
@@ -59,7 +61,7 @@ Wiederholt am Kapitelanfang (nicht geübt): textverarbeitung, formeller-brief, s
 
 ## Adding a chapter or round
 
-- Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten; in `src/app.yaml` eintragen; Daten in `src/data/`; vorhandene Komponenten verwenden; Test `src/components/*.test.ts` erweitern; `npx --no -- lernapps check`; committen.
+- Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten; in `src/app.yaml` eintragen; Daten in `src/data/`; vorhandene Komponenten verwenden (`Zufall.test.ts` prüft jede Übungskomponente über viele Startwerte); 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt; `npx --no -- lernapps check`; committen.
 
 ## Rules learned from mistakes
 

@@ -2,3 +2,14 @@
 title: Das Vorstellungsgespräch
 summary: Vorbereiten, auf Fragen antworten, den passenden Ton treffen und mit jemandem proben.
 pages: [das-brauchst-du, vorbereiten, antworten, sprache-und-probe]
+selfAssessment:
+  pages:
+    - exercises:
+        - /gespraech/vorbereiten/#ablauf-ordnen
+        - /gespraech/vorbereiten/#eigene-fragen
+    - exercises:
+        - /gespraech/antworten/#schwaechen-sortieren
+        - /gespraech/antworten/#frage-antwort
+    - exercises:
+        - /gespraech/sprache-und-probe/#register-sortieren
+        - /gespraech/sprache-und-probe/#verhalten

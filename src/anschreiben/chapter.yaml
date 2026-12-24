@@ -2,3 +2,14 @@
 title: Das Bewerbungsschreiben
 summary: Aufbau und Form, Belege statt Behauptungen, prüfen und selbst schreiben.
 pages: [das-brauchst-du, teile-und-form, mit-belegen, pruefen-und-schreiben]
+selfAssessment:
+  pages:
+    - exercises:
+        - /anschreiben/teile-und-form/#teile-ordnen
+        - /anschreiben/teile-und-form/#zeichen
+    - exercises:
+        - /anschreiben/mit-belegen/#belege-sortieren
+        - /anschreiben/mit-belegen/#absaetze-sortieren
+    - exercises:
+        - /anschreiben/pruefen-und-schreiben/#anschreiben-pruefen
+        - /anschreiben/pruefen-und-schreiben/#anschreiben-pruefen
