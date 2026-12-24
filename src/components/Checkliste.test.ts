@@ -1,0 +1,33 @@
+import { expect, test } from "vite-plus/test";
+import { check, generate, reason, solution, wrong, type PropsCheckliste } from "./Checkliste.ts";
+
+const d: PropsCheckliste = {
+  fragen: [{ id: "ton", nr: 1, text: "Passt der Ton?", kapitel: 1, hinweis: "Sprich den Satz aus." }],
+  vorlagen: [
+    {
+      id: "a",
+      auftrag: "Prüfe.",
+      fragen: ["ton"],
+      saetze: ["Guten Tag.", "Ich frage höflich.", "Vielen Dank."],
+      maengel: [
+        { frage: "ton", satz: 1, text: "Hi!" },
+        { frage: "ton", satz: 2, text: "Sag mal schnell." },
+      ],
+    },
+  ],
+  bisKapitel: 1,
+  alle: true,
+  texte: [],
+};
+
+test("0, 1 und 2 Mängel kommen vor; Lösung richtig, falsch falsch", () => {
+  const zahlen = new Set<number>();
+  for (let seed = 1; seed <= 200; seed++) {
+    const task = generate(seed, d);
+    zahlen.add(task.maengel.length);
+    expect(check(task, solution(task))).toBe(true);
+    expect(check(task, wrong(task))).toBe(false);
+    expect(reason(task, wrong(task), d)).toBeDefined();
+  }
+  expect([...zahlen].sort()).toEqual([0, 1, 2]);
+});
