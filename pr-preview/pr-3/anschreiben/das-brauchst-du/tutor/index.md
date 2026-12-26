@@ -43,6 +43,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Die Teile eines sachlichen Briefs, kurz wiederholt, bevor du dich bewirbst.
 
+Ein Lebenslauf sagt, was war. Warum du gerade zu diesem Betrieb willst, sagt er nicht. Dafür legst du einen Brief dazu, und der ist gebaut wie jeder sachliche Brief.
+
 **Sachlicher Brief und E-Mail:** Ich kann einen sachlichen Brief oder eine E-Mail mit Betreff, Anrede und
 Grußformel schreiben. Ein Bewerbungsschreiben ist ein solcher Brief.
 

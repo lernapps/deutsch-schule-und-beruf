@@ -43,6 +43,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Was zu einem Referat gehört, kurz wiederholt, bevor du Folien dazu gestaltest.
 
+Nach dem Praktikum soll Juna der Klasse erzählen, was sie erlebt hat. Das ist ein kurzes Referat, und Folien können dabei helfen.
+
 **Referat:** Ich kann ein Referat vorbereiten: Informationen sammeln, ordnen, gliedern und frei vortragen.
 
 Vom Stoff zum Vortrag.:

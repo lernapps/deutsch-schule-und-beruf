@@ -43,33 +43,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Aus der Mitschrift das Richtige wählen und Aussagen sachlich wiedergeben.
 
+Den Kopf kannst du füllen. Schwieriger ist, was darunter kommt: In der Mitschrift stehen Beschlüsse, Vorschläge und Gemecker durcheinander. Wer alles abschreibt, macht leicht aus einer Idee einen Beschluss oder aus Ärger eine Tatsache.
+
 ### Junas Mitschrift
 
 In Junas Mitschrift steht: „Aula 20.5.!!“, „Leo: Halle zu klein“, „Mina + Leo Einladungen“, „Stunde zog sich“.
 
 - Aufgabe `ins-protokoll` (unten)
 
-### Sachlich wiedergeben
+### Was gilt, und wer etwas meint
 
-Vom Gesagten zum Protokollsatz.:
-- Gesagt | Protokollsatz
-- Mina: „Leo und ich machen die Einladungen!“ | Mina und Leo übernehmen die Einladungen.
-- „Die Halle ist doch viel zu klein.“ | Leo wendet ein, die Halle sei zu klein.
+Termin und Einladungen gelten auch morgen noch, deshalb gehören sie ins Ergebnisprotokoll. Leos Einwand war ein Schritt auf dem Weg, und dass die Stunde lang war, ist eine Meinung. Beschlossenes schreibst du als Tatsache hin: „Mina und Leo übernehmen die Einladungen.“
 
-Was beschlossen ist, steht als Tatsache da. Was jemand meint oder vorschlägt, steht in **indirekter Rede**.
+Was jemand meint oder vorschlägt, ist keine Tatsache. Im Verlaufsprotokoll steht es deshalb in **indirekter Rede**, damit man sieht, wessen Aussage es ist. Aus Leos Notiz „Halle zu klein“ wird zum Beispiel „Leo wendet ein, die Halle sei zu klein.“ Aus Sams Satz vom 05.05., „Ich habe morgen Zeit“, wird so in vier Schritten: Die Person anpassen (aus „ich“ wird „er“). Das Verb in den **Konjunktiv I** setzen: Meist hängst du an den Wortstamm ein -e (er habe, sie bringe, er könne), aus „sein“ wird „er sei“; sieht er aus wie die normale Form, nimm den **Konjunktiv II** (sie hätten). Zeit- und Ortswörter anpassen (aus „morgen“ wird „am 06.05.“). Ein Redewort ohne Wertung wählen, etwa „sagt“, „erklärt“ oder „wendet ein“. Ergebnis: „Sam sagt, er habe am 06.05. Zeit.“
+
+Nicht ins Protokoll gehört „Sam jammert, er hat morgen Zeit“: Das wertet, lässt die fremde Rede schlecht erkennen, und „morgen“ stimmt beim Lesen nicht mehr.
+
+**Merke: Beschlossenes steht als Tatsache da, Gemeintes in indirekter Rede, und nichts wird bewertet.**
 
 - **indirekte Rede**: Indirekte Rede gibt wieder, was jemand gesagt hat, ohne Anführungszeichen, etwa „Sam sagt, er sei krank“.
 
 - **Konjunktiv**: Eine Form des Verbs. Konjunktiv I: er sei, sie habe. Konjunktiv II: sie wären, sie hätten. Indikativ ist die normale Form: er ist, sie hat.
-
-In vier Schritten zur indirekten Rede. Sam sagt am 05.05. „Ich habe morgen Zeit.“:
-- Schritt | Ergebnis
-- 1. Wer spricht? Die Person anpassen. | ich wird zu er
-- 2. Verb in den Konjunktiv I. Sieht er aus wie der Indikativ, Konjunktiv II. | er habe (sie hätten)
-- 3. Zeit- und Ortswörter anpassen. | morgen wird zu am 06.05.
-- 4. Ein Redewort ohne Wertung wählen: sagt, erklärt, wendet ein. | Sam sagt, er habe am 06.05. Zeit.
-
-Falsch wäre: „Sam jammert, er hat morgen Zeit.“ Das wertet, steht im Indikativ, und „morgen“ stimmt später nicht.
 
 ### Auswählen und wiedergeben
 
@@ -81,10 +75,7 @@ Falsch wäre: „Sam jammert, er hat morgen Zeit.“ Das wertet, steht im Indika
 
 - Aufgabe `konjunktiv` (unten)
 
-### Jetzt du
-
-Sitzung am 05.05. Mina sagt: „Ich bringe morgen die Liste mit.“ Leo sagt: „Wir haben zu wenige Stühle.“ Sam
-sagt: „Die Aula ist am 20. frei.“
+### Für Herrn Kaya
 
 - Aufgabe `umformen-rede` (unten)
 
@@ -164,8 +155,7 @@ sagt: „Die Aula ist am 20. frei.“
   - Nr. 52: Junas Mitschrift: Welcher Satz gehört wohin? ins Ergebnisprotokoll · nur ins Verlaufsprotokoll · in kein Protokoll - Leo erzählt, dass sein Hamster Gouda heißt. - Nach kurzer Diskussion stimmen die Schülerinnen und Schüler ab. - Der Vortragsabend findet am 20. Mai in der Aula statt. - Mina und Leo übernehmen die Einladungen. - Die Stunde war total langweilig. - Leo hält die Pausenhalle für zu klein. → Lösung: - Leo erzählt, dass sein Hamster Gouda heißt. → in kein Protokoll - Nach kurzer Diskussion stimmen die Schülerinnen und Schüler ab. → nur ins Verlaufsprotokoll - Der Vortragsabend findet am 20. Mai in der Aula statt. → ins Ergebnisprotokoll - Mina und Leo übernehmen die Einladungen. → ins Ergebnisprotokoll - Die Stunde war total langweilig. → in kein Protokoll - Leo hält die Pausenhalle für zu klein. → nur ins Verlaufsprotokoll
   - Nr. 53: Junas Mitschrift: Welcher Satz gehört wohin? ins Ergebnisprotokoll · nur ins Verlaufsprotokoll · in kein Protokoll - Nach kurzer Diskussion stimmen die Schülerinnen und Schüler ab. - Der Vortragsabend findet am 20. Mai in der Aula statt. - Mina und Leo übernehmen die Einladungen. - Die Stunde war total langweilig. - Leo hält die Pausenhalle für zu klein. - Zuerst schlägt Sam die Pausenhalle vor, dann bringt Mina die Aula ins Spiel. → Lösung: - Nach kurzer Diskussion stimmen die Schülerinnen und Schüler ab. → nur ins Verlaufsprotokoll - Der Vortragsabend findet am 20. Mai in der Aula statt. → ins Ergebnisprotokoll - Mina und Leo übernehmen die Einladungen. → ins Ergebnisprotokoll - Die Stunde war total langweilig. → in kein Protokoll - Leo hält die Pausenhalle für zu klein. → nur ins Verlaufsprotokoll - Zuerst schlägt Sam die Pausenhalle vor, dann bringt Mina die Aula ins Spiel. → nur ins Verlaufsprotokoll
   - Nr. 54: Junas Mitschrift: Welcher Satz gehört wohin? ins Ergebnisprotokoll · nur ins Verlaufsprotokoll · in kein Protokoll - Zuerst schlägt Sam die Pausenhalle vor, dann bringt Mina die Aula ins Spiel. - Der Vortragsabend findet am 20. Mai in der Aula statt. - Die Klasse legt eine Liste mit Praktikumsbetrieben an. - Die Stunde war total langweilig. - Leo hält die Pausenhalle für zu klein. - Nach kurzer Diskussion stimmen die Schülerinnen und Schüler ab. → Lösung: - Zuerst schlägt Sam die Pausenhalle vor, dann bringt Mina die Aula ins Spiel. → nur ins Verlaufsprotokoll - Der Vortragsabend findet am 20. Mai in der Aula statt. → ins Ergebnisprotokoll - Die Klasse legt eine Liste mit Praktikumsbetrieben an. → ins Ergebnisprotokoll - Die Stunde war total langweilig. → in kein Protokoll - Leo hält die Pausenhalle für zu klein. → nur ins Verlaufsprotokoll - Nach kurzer Diskussion stimmen die Schülerinnen und Schüler ab. → nur ins Verlaufsprotokoll
-  - Nr. 55: Junas Mitschrift: Welcher Satz gehört wohin? ins Ergebnisprotokoll · nur ins Verlaufsprotokoll · in kein Protokoll - Mina und Leo übernehmen die Einladungen. - Die Klasse legt eine Liste mit Praktikumsbetrieben an. - Nach kurzer Diskussion stimmen die Schülerinnen und Schüler ab. - Der Vortragsabend findet am 20. Mai in der Aula statt. - Die Stunde war total langweilig. - Zuerst schlägt Sam die Pausenhalle vor, dann bringt Mina die Aula ins Spiel. → Lösung: - Mina und Leo übernehmen die Einladungen. → ins Ergebnisprotokoll - Die Klasse legt eine Liste mit Praktikumsbetrieben an. → ins Ergebnisprotokoll - Nach kurzer Diskussion stimmen die Schülerinnen und Schüler ab. → nur ins Verlaufsprotokoll - Der Vortragsabend findet am 20. Mai in der Aula statt. → ins Ergebnisprotokoll - Die Stunde war total langweilig. → in kein Protokoll - Zuerst schlägt Sam die Pausenhalle vor, dann bringt Mina die Aula ins Spiel. → nur ins Verlaufsprotokoll
-- Hier stehen die Nummern 1 bis 55 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 54 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe wertungsfrei
 
@@ -184,7 +174,7 @@ sagt: „Die Aula ist am 20. frei.“
 
 ### Aufgabe indirekt
 
-- Aufgabe: Die Sprecherinnen der 9b sagen: „Wir haben keine Stühle.“ Welcher Protokollsatz gibt das richtig wieder?
+- Aufgabe: Die Klassensprecherinnen sagen: „Wir haben keine Stühle.“ Welcher Protokollsatz gibt das richtig wieder?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Sprecherinnen erklären, sie haben keine Stühle. – „sie haben“ sieht aus wie der Indikativ, die fremde Rede ist nicht erkennbar.
@@ -197,25 +187,28 @@ sagt: „Die Aula ist am 20. frei.“
 
 ### Aufgabe konjunktiv
 
-- Aufgabe: In der Sitzung am 05.05. sagt Sam: „Ich kann morgen nicht kommen.“ Was steht im Protokoll?
+- Aufgabe: In der Sitzung am 05.05. sagt Mina: „Ich kann morgen nicht kommen.“ Was steht im Protokoll?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sam teilt mit, er könne morgen nicht kommen. – „Morgen“ stimmt nicht mehr, wenn man das Protokoll später liest.
-  - ✗ Sam teilt mit, er kann am 06.05. nicht kommen. – Der Indikativ lässt nicht erkennen, dass es Sams Aussage ist.
-  - ✓ Sam teilt mit, er könne am 06.05. nicht kommen. – Konjunktiv I und ein Datum statt „morgen“.
-  - ✗ Sam teilt mit, ich könne am 06.05. nicht kommen. – Aus „ich“ muss „er“ werden.
-- Lösung: Sam teilt mit, er könne am 06.05. nicht kommen.
+  - ✗ Mina teilt mit, sie könne morgen nicht kommen. – „Morgen“ stimmt nicht mehr, wenn man das Protokoll später liest.
+  - ✗ Mina teilt mit, sie kann am 06.05. nicht kommen. – Der Indikativ lässt nicht erkennen, dass es Minas Aussage ist.
+  - ✓ Mina teilt mit, sie könne am 06.05. nicht kommen. – Konjunktiv I und ein Datum statt „morgen“.
+  - ✗ Mina teilt mit, ich könne am 06.05. nicht kommen. – Aus „ich“ muss „sie“ werden.
+- Lösung: Mina teilt mit, sie könne am 06.05. nicht kommen.
 - Erklärung: Auch Zeitwörter wie „morgen“ passt man an, damit sie später noch stimmen.
 - Link: [../?via=tutor#konjunktiv](../?via=tutor#konjunktiv)
 
 ### Aufgabe umformen-rede
 
-- Aufgabe: Forme die drei Äußerungen für ein Verlaufsprotokoll um.
+- Aufgabe: Herr Kaya möchte nachlesen, wer beim Punkt „Vortragsabend“ was gesagt hat. Schreib aus der Mitschrift vom 05.05. den Abschnitt für das Verlaufsprotokoll.
+- Material:
+  - **Mitschrift, 05.05.:** Mina: „Ich bringe morgen die Liste mit.“ · Leo, genervt: „Wir haben viel zu wenige Stühle!“ · ein Handy klingelt · Sam: „Die Aula ist am 20.05. frei.“
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Keine Anführungszeichen, kein „ich“ und kein „wir“. Quelle: [/protokoll/ergebnisse-und-wiedergabe/#regel](../../../protokoll/ergebnisse-und-wiedergabe/#regel)
-  - P2 (Inhalt) Konjunktiv I, oder II, wenn I wie der Indikativ aussieht. Quelle: [/protokoll/ergebnisse-und-wiedergabe/#regel](../../../protokoll/ergebnisse-und-wiedergabe/#regel)
-  - P3 (Inhalt) Statt „morgen“ steht das Datum. Quelle: [/protokoll/ergebnisse-und-wiedergabe/#regel](../../../protokoll/ergebnisse-und-wiedergabe/#regel)
-- Musterantwort: Mina sagt, sie bringe die Liste am 06.05. mit. Leo erklärt, sie hätten zu wenige Stühle. Sam berichtet, die Aula sei am 20.05. frei.
+  - P1 (Inhalt) Von Mina steht da, sie bringe die Liste am 06.05. mit. Quelle: [/protokoll/ergebnisse-und-wiedergabe/#regel](../../../protokoll/ergebnisse-und-wiedergabe/#regel)
+  - P2 (Inhalt) Von Leo steht da, sie hätten viel zu wenige Stühle, ohne „genervt“. Quelle: [/protokoll/ergebnisse-und-wiedergabe/#regel](../../../protokoll/ergebnisse-und-wiedergabe/#regel)
+  - P3 (Inhalt) Von Sam steht da, die Aula sei am 20.05. frei. Quelle: [/protokoll/ergebnisse-und-wiedergabe/#regel](../../../protokoll/ergebnisse-und-wiedergabe/#regel)
+  - P4 (Inhalt) Das klingelnde Handy fehlt, weil es nichts zum Vortragsabend beiträgt. Quelle: [/protokoll/ergebnisse-und-wiedergabe/#regel](../../../protokoll/ergebnisse-und-wiedergabe/#regel)
+- Musterantwort: Mina sagt, sie bringe die Liste am 06.05. mit. Leo erklärt, sie hätten viel zu wenige Stühle. Sam berichtet, die Aula sei am 20.05. frei.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#umformen-rede](../?via=tutor#umformen-rede)

@@ -43,6 +43,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Textverarbeitung in Kürze: Tabelle, Absatz und Fettdruck, bevor du den Lebenslauf schreibst.
 
+Bevor dich ein Betrieb für ein Praktikum einlädt, liest dort jemand ein Blatt über dich: den Lebenslauf. Damit er ordentlich wird, brauchst du drei Werkzeuge aus der Textverarbeitung.
+
 Den Lebenslauf schreibst du später mit einem Textverarbeitungsprogramm, nicht in dieser App. Prüfe kurz die
 **Textverarbeitung**: Ich kann mit einem Textverarbeitungsprogramm einen Text schreiben, gliedern und formatieren.
 
@@ -55,4 +57,4 @@ Drei Werkzeuge, die du für den Lebenslauf brauchst.:
 Kurztest: Du willst, dass alle Jahreszahlen genau untereinander stehen. Womit geht das am saubersten?
 - mit vielen Leerzeichen: Leerzeichen verschieben sich, wenn sich die Schrift ändert.
 - mit einer Tabelle ✓: In einer Spalte stehen alle Einträge an derselben Kante.
-- mit der Leertaste und dem Lineal am Bildschirm: Das geht bei jeder Änderung wieder schief.
+- mit einer kleineren Schrift: Kleinere Schrift rückt nichts an dieselbe Kante.
