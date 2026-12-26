@@ -178,8 +178,8 @@ Für die Vorbereitung taugt derselbe **Schreibfahrplan** wie für die Briefe, nu
   - ✓ „Wobei darf ich in den zwei Wochen mithelfen?“ – Juna will wissen, was sie tun und lernen kann.
   - ✗ „Wie oft darf ich früher gehen?“ – Das klingt, als wolle sie schnell wieder gehen.
   - ✓ „Wer richtet morgens den Marktstand ein, und darf ich dabei helfen?“ – Eine Frage zur Arbeit, die zum Betrieb passt.
-  - ✗ „Wie viel Geld bekomme ich für die zwei Wochen?“ – Ein Schülerpraktikum wird in der Regel nicht bezahlt.
-- Lösung: „Wobei darf ich in den zwei Wochen mithelfen?“; „Wer richtet morgens den Marktstand ein, und darf ich dabei helfen?“
+  - ✓ „Was sollte ich am ersten Morgen mitbringen?“ – Juna denkt schon an die Arbeit und will gut vorbereitet sein.
+- Lösung: „Wobei darf ich in den zwei Wochen mithelfen?“; „Wer richtet morgens den Marktstand ein, und darf ich dabei helfen?“; „Was sollte ich am ersten Morgen mitbringen?“
 - Erklärung: Gute Fragen drehen sich um Arbeit, Aufgaben und den Betrieb.
 - Link: [../?via=tutor#eigene-fragen](../?via=tutor#eigene-fragen)
 

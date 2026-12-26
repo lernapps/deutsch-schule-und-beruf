@@ -192,7 +192,7 @@ Und wenn du eine Frage nicht verstehst, frag höflich nach.
   - ✗ Sie nickt und antwortet auf gut Glück irgendetwas. – Die Antwort geht leicht an der Frage vorbei.
   - ✓ Sie fragt: „Meinen Sie die Arbeit am Morgen oder im Laden?“ – Eine Nachfrage zeigt, was unklar ist, und dass Juna zuhört.
   - ✗ Sie wechselt zu einem Thema, das sie besser kennt. – Frau Mondscheins Frage bleibt offen.
-  - ✓ Sie bittet: „Könnten Sie die Frage noch einmal stellen?“ – Höflich und ehrlich. So kann sie auf das antworten, was gefragt ist.
-- Lösung: Sie fragt: „Meinen Sie die Arbeit am Morgen oder im Laden?“; Sie bittet: „Könnten Sie die Frage noch einmal stellen?“
+  - ✗ Sie sagt: „Ja, klar“, und hofft, dass ihre Antwort passt. – Dann weiß Frau Mondschein nicht, dass etwas unklar war.
+- Lösung: Sie fragt: „Meinen Sie die Arbeit am Morgen oder im Laden?“
 - Erklärung: Nachfragen ist besser als raten.
 - Link: [../?via=tutor#nicht-verstanden](../?via=tutor#nicht-verstanden)
