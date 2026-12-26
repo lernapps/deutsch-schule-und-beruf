@@ -43,6 +43,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Mitschreiben in Stichpunkten, kurz wiederholt, bevor du ein Protokoll schreibst.
 
+In Sitzungen wird viel geredet und manches beschlossen. Damit später noch klar ist, was gilt, schreibt jemand ein Protokoll, und das beginnt mit einer Mitschrift.
+
 **Mitschreiben beim Zuhören:** Ich kann beim Zuhören Notizen machen und das Wichtigste festhalten.
 
 So wird aus Gesagtem eine Mitschrift.:

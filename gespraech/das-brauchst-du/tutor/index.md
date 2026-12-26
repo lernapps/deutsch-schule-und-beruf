@@ -43,6 +43,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Sprache passend zur Situation wählen, kurz wiederholt, bevor du ins Gespräch gehst.
 
+Gefällt einem Betrieb deine Bewerbung, lädt er dich oft zum Gespräch ein. Dort zählt neben dem Inhalt auch, wie du sprichst.
+
 **Sprachregister wählen:** Ich kann je nach Gesprächspartner und Situation die passende Sprache wählen. Ein
 **Register** ist eine Art zu sprechen, die zu einer Situation passt.
 

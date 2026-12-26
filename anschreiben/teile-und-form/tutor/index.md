@@ -43,44 +43,49 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Was in ein Bewerbungsschreiben gehört, in welcher Reihenfolge und mit welchen Zeichen.
 
-### Der erste Eindruck
+Junas Lebenslauf steht. Legt sie ihn allein auf die Theke, weiß Frau Mondschein nicht, was sie damit soll. Deshalb kommt ein **Bewerbungsschreiben** dazu, auch Anschreiben genannt. Du brauchst es für jedes Praktikum und jede Stelle, um die du dich bewirbst.
 
-Mit dem Lebenslauf schickt Juna ein **Bewerbungsschreiben**, auch Anschreiben genannt. Frau Mondschein liest die
-Bewerbungen selbst.
+### Ein Zettel im Briefkasten
 
 - Aufgabe `anrede-waehlen` (unten)
 
-### Teile, Reihenfolge und Zeichen
+### Jeder Teil beantwortet eine Frage
 
-Ein Bewerbungsschreiben von oben nach unten.:
-- Teil | Bei Juna
-- Absender mit Telefon und E-Mail | Juna Berg, Ahornweg 5, 12345 Neustadt, 01234 567890, juna.berg\@example.org
-- Empfänger mit Ansprechperson | Bäckerei Mondschein, Frau Mondschein, Marktplatz 3, 12345 Neustadt
-- Ort und Datum | Neustadt, 03.09.2026
-- Betreff | Bewerbung um ein Schülerpraktikum im April 2027
-- Anrede | Sehr geehrte Frau Mondschein,
-- Einleitung, Hauptteil, Schluss | worum es geht und warum hier, was du kannst, Bitte um ein Gespräch
-- Grußformel und Unterschrift | Mit freundlichen Grüßen, darunter mit der Hand
-- Anlagen | Lebenslauf, Zeugnis
+Dem Zettel fehlt, was die Leserin zum Handeln braucht. Ein Bewerbungsschreiben liefert es in einer festen Reihenfolge, so wie die Fragen beim Lesen auftauchen.
 
-**Merke: Drei Zeichenregeln**
+Ganz oben steht, wer schreibt und wie man antwortet: der **Absender** mit Telefon und E-Mail-Adresse. Darunter, an wen der Brief geht: der **Empfänger** mit der Ansprechperson. Dann **Ort und Datum**. Bevor Frau Mondschein liest, will sie wissen, worum es geht. Das sagt der **Betreff** in einer Zeile, ohne das Wort „Betreff“ und ohne Punkt. Erst dann spricht Juna sie an: In der **Anrede** steht der Name, wenn man ihn kennt, danach meist ein Komma, und es geht klein weiter, also „vom 12. April an …“. Es folgt der Text: Die **Einleitung** sagt, worum es geht, der **Hauptteil**, was du mitbringst, der **Schluss** bittet um ein Gespräch. Darunter stehen die **Grußformel** ohne Punkt und ohne Komma, die **Unterschrift** und die **Anlagen**, also was beiliegt.
 
-**Betreff** ohne das Wort „Betreff“ und ohne Punkt. Nach der **Anrede** meist ein Komma, danach klein weiter, also „vom 12. April an …“, nicht „Vom …“.
-Nach der **Grußformel** kein Punkt und kein Komma.
+**Merke: Jeder Teil beantwortet eine Frage der Leserin. Komma nach der Anrede, kein Zeichen nach Betreff und Grußformel.**
 
 ### Setz den Brief zusammen
 
-- Aufgabe `teile-ordnen` (unten)
+- Aufgabe `anrede-name` (unten)
+
+- Aufgabe `betreff-waehlen` (unten)
 
 - Aufgabe `teil-fehlt` (unten)
 
-- Aufgabe `betreff-waehlen` (unten)
+- Aufgabe `teile-ordnen` (unten)
 
 - Aufgabe `zeichen` (unten)
 
 ### Aufgabe anrede-waehlen
 
-- Aufgabe: Welche Anrede zeigt ihr, dass Juna genau an diese Bäckerei schreibt?
+- Aufgabe: Stell dir vor, Frau Mondschein findet diesen Zettel. Was kann sie damit nicht tun?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Juna antworten – Es steht keine Anschrift, Nummer oder E-Mail-Adresse da, und „Juna“ allein reicht nicht.
+  - ✗ merken, dass jemand ein Praktikum sucht – Das steht im ersten Satz.
+  - ✓ erkennen, ob der Zettel neu ist oder vom Vorjahr – Ein Datum fehlt.
+  - ✗ lesen, welcher Vorname unter dem Zettel steht – Der Vorname steht darunter.
+  - ✓ die richtigen Wochen für das Praktikum frei halten – Kein Zeitraum ist genannt.
+- Lösung: Juna antworten; erkennen, ob der Zettel neu ist oder vom Vorjahr; die richtigen Wochen für das Praktikum frei halten
+- Erklärung: Was der Zettel nicht verrät, muss ein Bewerbungsschreiben liefern.
+- Link: [../?via=tutor#anrede-waehlen](../?via=tutor#anrede-waehlen)
+
+### Aufgabe anrede-name
+
+- Aufgabe: Juna weiß aus dem Aushang, an wen sie schreibt. Welche Anrede zeigt Frau Mondschein, dass der Brief genau an sie geht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sehr geehrte Damen und Herren, – So schreibt man, wenn man keinen Namen kennt. Juna kennt ihn.
@@ -89,7 +94,28 @@ Nach der **Grußformel** kein Punkt und kein Komma.
   - ✗ Liebe Frau Mondschein, – „Liebe“ passt, wenn man sich schon kennt.
 - Lösung: Sehr geehrte Frau Mondschein,
 - Erklärung: Wenn du die Ansprechperson kennst, sprich sie mit Namen an.
-- Link: [../?via=tutor#anrede-waehlen](../?via=tutor#anrede-waehlen)
+- Link: [../?via=tutor#anrede-name](../?via=tutor#anrede-name)
+
+### Aufgabe betreff-waehlen
+
+- Aufgabe: Welche Zeile passt als Betreff für Leos Bewerbung (ausgedacht)?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Bewerbung um ein Schülerpraktikum im April 2027 – Anliegen und Zeitraum in wenigen Wörtern, ohne Satzzeichen am Ende.
+  - ✗ Bewerbung um ein Schülerpraktikum im April 2027. – Nach dem Betreff steht kein Punkt.
+  - ✗ Ich möchte gern bei Ihnen ein Praktikum machen. – Ein ganzer Satz ist kein Betreff.
+  - ✗ Bewerbung – Zu allgemein. Worum und für wann, erfährt man nicht.
+- Lösung: Bewerbung um ein Schülerpraktikum im April 2027
+- Erklärung: Der Betreff nennt kurz und sachlich das Anliegen.
+- Link: [../?via=tutor#betreff-waehlen](../?via=tutor#betreff-waehlen)
+
+### Aufgabe teil-fehlt
+
+- Aufgabe: Frau Mondschein bekommt Bewerbungen, denen etwas fehlt. Welcher Teil ist es?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Sie weiß nicht, wohin sie antworten soll. – Absender; Sie weiß nicht, ob es um ein Praktikum oder eine Lehre geht, ohne alles zu lesen. – Betreff; Sie sieht nicht, ob der Brief von letzter Woche oder vom Vorjahr ist. – Datum; Sie erfährt nicht, dass ein Zeugnis dabei sein sollte. – Anlagen
+- Erklärung: Jeder Teil beantwortet eine Frage der Leserin.
+- Link: [../?via=tutor#teil-fehlt](../?via=tutor#teil-fehlt)
 
 ### Aufgabe teile-ordnen
 
@@ -157,29 +183,7 @@ Nach der **Grußformel** kein Punkt und kein Komma.
   - Nr. 55: Leos Brief ist durcheinander. Ordne die Teile von oben nach unten. - Schülerpraktikum im April 2027 - Sehr geehrte Frau Mondschein, - Als Kassenwart rechne ich jeden Monat die Beiträge ab. - Neustadt, 05.09.2026 - Bäckerei Mondschein, Frau Mondschein, Marktplatz 3 - Leo Sommer, Birkenring 8, 12345 Neustadt, Telefon und E-Mail - Mit freundlichen Grüßen - auf Ihrer Internetseite habe ich von den Praktika gelesen. - Über eine Einladung zum Gespräch freue ich mich. → Lösung: 1. Leo Sommer, Birkenring 8, 12345 Neustadt, Telefon und E-Mail 2. Neustadt, 05.09.2026 3. Bäckerei Mondschein, Frau Mondschein, Marktplatz 3 4. Schülerpraktikum im April 2027 5. Sehr geehrte Frau Mondschein, 6. auf Ihrer Internetseite habe ich von den Praktika gelesen. 7. Als Kassenwart rechne ich jeden Monat die Beiträge ab. 8. Über eine Einladung zum Gespräch freue ich mich. 9. Mit freundlichen Grüßen
   - Nr. 56: Junas Anschreiben ist durcheinander. Ordne die Teile von oben nach unten. - Juna Berg, Ahornweg 5, 12345 Neustadt, mit Telefonnummer und E-Mail-Adresse - Anlagen: Lebenslauf, Zeugnis - Bäckerei Mondschein, Frau Mondschein, Marktplatz 3, 12345 Neustadt - Bewerbung um ein Schülerpraktikum im April 2027 - Juna Berg (mit der Hand) - Mit freundlichen Grüßen - Neustadt, 03.09.2026 - ich möchte gern Ihre Bäckerei kennenlernen. - Sehr geehrte Frau Mondschein, → Lösung: 1. Juna Berg, Ahornweg 5, 12345 Neustadt, mit Telefonnummer und E-Mail-Adresse 2. Bäckerei Mondschein, Frau Mondschein, Marktplatz 3, 12345 Neustadt 3. Neustadt, 03.09.2026 4. Bewerbung um ein Schülerpraktikum im April 2027 5. Sehr geehrte Frau Mondschein, 6. ich möchte gern Ihre Bäckerei kennenlernen. 7. Mit freundlichen Grüßen 8. Juna Berg (mit der Hand) 9. Anlagen: Lebenslauf, Zeugnis
   - Nr. 57: Minas Brief ist durcheinander. Ordne die Teile von oben nach unten. - Freundliche Grüße - Anlagen: Lebenslauf - Mina Roth (mit der Hand) - Dort habe ich zwei Stunden lang Törtchen verziert. - Sehr geehrte Frau Mondschein, - beim Zukunftstag habe ich gemerkt, dass mich das Backen begeistert. - Bäckerei Mondschein, Frau Mondschein, Marktplatz 3 - Praktikum in der Backstube, April 2027 → Lösung: 1. Bäckerei Mondschein, Frau Mondschein, Marktplatz 3 2. Praktikum in der Backstube, April 2027 3. Sehr geehrte Frau Mondschein, 4. beim Zukunftstag habe ich gemerkt, dass mich das Backen begeistert. 5. Dort habe ich zwei Stunden lang Törtchen verziert. 6. Freundliche Grüße 7. Mina Roth (mit der Hand) 8. Anlagen: Lebenslauf
-  - Nr. 58: Leos Brief ist durcheinander. Ordne die Teile von oben nach unten. - Als Kassenwart rechne ich jeden Monat die Beiträge ab. - Schülerpraktikum im April 2027 - Sehr geehrte Frau Mondschein, - Bäckerei Mondschein, Frau Mondschein, Marktplatz 3 - Neustadt, 05.09.2026 - Über eine Einladung zum Gespräch freue ich mich. - Leo Sommer, Birkenring 8, 12345 Neustadt, Telefon und E-Mail - Mit freundlichen Grüßen - auf Ihrer Internetseite habe ich von den Praktika gelesen. → Lösung: 1. Leo Sommer, Birkenring 8, 12345 Neustadt, Telefon und E-Mail 2. Bäckerei Mondschein, Frau Mondschein, Marktplatz 3 3. Neustadt, 05.09.2026 4. Schülerpraktikum im April 2027 5. Sehr geehrte Frau Mondschein, 6. auf Ihrer Internetseite habe ich von den Praktika gelesen. 7. Als Kassenwart rechne ich jeden Monat die Beiträge ab. 8. Über eine Einladung zum Gespräch freue ich mich. 9. Mit freundlichen Grüßen
-- Hier stehen die Nummern 1 bis 58 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe teil-fehlt
-
-- Aufgabe: Frau Mondschein bekommt Bewerbungen, denen etwas fehlt. Welcher Teil ist es?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Sie weiß nicht, wohin sie antworten soll. – Absender; Sie weiß nicht, ob es um ein Praktikum oder eine Lehre geht, ohne alles zu lesen. – Betreff; Sie sieht nicht, ob der Brief von letzter Woche oder vom Vorjahr ist. – Datum; Sie erfährt nicht, dass ein Zeugnis dabei sein sollte. – Anlagen
-- Erklärung: Jeder Teil beantwortet eine Frage der Leserin.
-- Link: [../?via=tutor#teil-fehlt](../?via=tutor#teil-fehlt)
-
-### Aufgabe betreff-waehlen
-
-- Aufgabe: Welche Zeile passt als Betreff für Leos Bewerbung (ausgedacht)?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Bewerbung um ein Schülerpraktikum im April 2027 – Anliegen und Zeitraum in wenigen Wörtern, ohne Satzzeichen am Ende.
-  - ✗ Bewerbung um ein Schülerpraktikum im April 2027. – Nach dem Betreff steht kein Punkt.
-  - ✗ Ich möchte gern bei Ihnen ein Praktikum machen. – Ein ganzer Satz ist kein Betreff.
-  - ✗ Bewerbung – Zu allgemein. Worum und für wann, erfährt man nicht.
-- Lösung: Bewerbung um ein Schülerpraktikum im April 2027
-- Erklärung: Der Betreff nennt kurz und sachlich das Anliegen.
-- Link: [../?via=tutor#betreff-waehlen](../?via=tutor#betreff-waehlen)
+- Hier stehen die Nummern 1 bis 57 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe zeichen
 
@@ -190,7 +194,7 @@ Nach der **Grußformel** kein Punkt und kein Komma.
   - ✗ Mit freundlichen Grüßen. – Nach der Grußformel steht kein Punkt.
   - ✓ Bewerbung um ein Praktikum in der Backstube, April 2027 – Ein Betreff ohne Punkt und ohne das Wort „Betreff“.
   - ✗ Freundliche Grüße, – Nach der Grußformel steht auch kein Komma.
-  - ✗ Sehr geehrte Frau Mondschein, / Vom 12. bis 23. April … – Nach dem Komma der Anrede geht es klein weiter.
+  - ✗ Sehr geehrte Frau Mondschein, (neue Zeile) Vom 12. bis 23. April … – Nach dem Komma der Anrede geht es klein weiter.
 - Lösung: Sehr geehrte Frau Mondschein,; Bewerbung um ein Praktikum in der Backstube, April 2027
 - Erklärung: Komma nach der Anrede, nichts nach Betreff und Grußformel.
 - Link: [../?via=tutor#zeichen](../?via=tutor#zeichen)

@@ -43,26 +43,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Das Neueste steht oben, alle Zeiträume sehen gleich aus, Lücken werden erklärt.
 
-### Was liest man zuerst?
+Du weißt jetzt, was in welche Rubrik kommt. Offen ist, in welcher Reihenfolge die Zeilen stehen. Daran liegt es, ob Frau Mondschein beim ersten Blick sieht, was du jetzt machst, und ob eine Zeit ohne Eintrag nach etwas aussieht, das du verschweigst.
 
-Frau Mondschein liest von oben nach unten. Sie will wissen, was Juna **jetzt** macht.
+### Was stimmt hier nicht?
 
 - Aufgabe `welche-oben` (unten)
 
-### Drei Regeln für die Zeiträume
+### Wer überfliegt, liest links
 
-So bleibt die Zeitleiste lesbar.:
-- Regel | Beispiel
-- Das Neueste steht oben. | 07/2026 vor 04/2026
-- Alle Zeiträume haben dieselbe Form. | 08/2018 – 07/2022, nicht einmal „Sommer 2022“
-- Eine Lücke über zwei Monate erklärst du kurz. | 09/2024 – 12/2024 Umzug und Schulwechsel
+Alle drei Funde stören aus demselben Grund: Wer ein Blatt überfliegt, liest vor allem die linke Spalte. Steht oben die älteste Angabe, sieht die Leserin zuerst, was lange her ist. Deshalb steht in jeder Rubrik **das Neueste oben**; sortiert wird nach dem Beginn, deshalb steht, was noch läuft, meist ganz oben.
 
-**Merke: Ort, Datum, Unterschrift**
+Damit sie Zeiträume vergleichen kann, sehen alle gleich aus, zum Beispiel Monat und Jahr: 09/2024 – 07/2025. Bleiben dann **mehr als zwei Monate** ohne Eintrag, fragt sie sich, was da war. Trag kurz und ehrlich ein, was du in der Zeit getan hast.
 
-Am Ende stehen oft **Ort, Datum und Unterschrift**. Das ist nicht unbedingt notwendig, schadet aber nicht:
-Viele Betriebe kennen es so. Wenn du unsicher bist, setz es darunter.
+Unter der Tabelle stehen oft Ort, Datum und Unterschrift. Unbedingt nötig ist das nicht, schadet aber nicht. Wenn du unsicher bist, setz es darunter.
 
-### Ordne und prüfe
+**Merke: Neuestes oben, alle Zeiträume in einer Form, keine Lücke ohne Erklärung.**
+
+### Ordne und begründe
 
 - Aufgabe `eintraege-ordnen` (unten)
 
@@ -74,15 +71,16 @@ Viele Betriebe kennen es so. Wenn du unsicher bist, setz es darunter.
 
 ### Aufgabe welche-oben
 
-- Aufgabe: Welche Schulbildung hilft ihr am schnellsten?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Toni (ausgedacht) zeigt dir diese Rubrik. Jede Zeile ist wahr, und trotzdem stockt man beim Lesen. Lies nur die linke Spalte: Was fällt dir auf?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Fassung B, weil die heutige Schule gleich oben steht – Die wichtigste Angabe ist die erste, die Frau Mondschein liest.
-  - ✗ Fassung A, weil man das Leben von Anfang an erzählt – Ein Lebenslauf ist keine Geschichte. Die Leserin sucht zuerst den heutigen Stand.
-  - ✗ Fassung A, weil die kürzere Zeile oben stehen soll – Die Länge der Zeile spielt keine Rolle.
-  - ✗ Beide gleich, weil darin dieselben Angaben stehen – Die Angaben sind gleich, aber man findet sie nicht gleich schnell.
-- Lösung: Fassung B, weil die heutige Schule gleich oben steht
-- Erklärung: In jeder Rubrik steht das Neueste oben.
+  - ✗ Für eine Schulbildung sind es zu wenige Zeilen. – Zwei Schulen sind zwei Zeilen. Mehr braucht es nicht.
+  - ✓ Oben steht nicht, was Toni heute macht. – Die heutige Schule steht erst in der zweiten Zeile.
+  - ✓ Die zwei Zeiträume sind verschieden geschrieben. – Einmal Monat und Jahr, einmal eine Jahreszeit.
+  - ✗ Die beiden Schulen haben verschiedene Namen. – Das muss so sein, es sind zwei Schulen.
+  - ✓ Zwischen den beiden Schulen fehlen Monate. – Die erste endet im Februar 2022, die zweite beginnt erst im Sommer.
+- Lösung: Oben steht nicht, was Toni heute macht.; Die zwei Zeiträume sind verschieden geschrieben.; Zwischen den beiden Schulen fehlen Monate.
+- Erklärung: Reihenfolge, Form und Lücke: Alle drei sieht man an der linken Spalte.
 - Link: [../?via=tutor#welche-oben](../?via=tutor#welche-oben)
 
 ### Aufgabe eintraege-ordnen
@@ -177,7 +175,7 @@ Viele Betriebe kennen es so. Wenn du unsicher bist, setz es darunter.
 
 ### Aufgabe luecke
 
-- Aufgabe: Kim (ausgedacht) hat die Schule im 07/2025 beendet und erst im 02/2026 eine Ausbildung begonnen. Dazwischen hat Kim in einem Café ausgeholfen. Was gehört in den Lebenslauf?
+- Aufgabe: Kim (ausgedacht) hat die Schule im Juli 2025 beendet und erst im Februar 2026 eine Ausbildung begonnen. Dazwischen hat Kim in einem Café ausgeholfen. Was gehört in den Lebenslauf?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Eine Zeile: 08/2025 – 01/2026 Aushilfe in einem Café – Die Zeit ist kurz und ehrlich erklärt.
@@ -190,8 +188,13 @@ Viele Betriebe kennen es so. Wenn du unsicher bist, setz es darunter.
 
 ### Aufgabe zeitleiste-reparieren
 
-- Aufgabe: Sam (ausgedacht) hat vier Probleme in der Zeitleiste. Was hilft jeweils?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Der Ferienjob von 2026 steht unter dem Praktikum von 2025. – Die beiden Einträge tauschen.; Einmal steht 09/2025, darunter „im Frühling“. – Auch dort Monat und Jahr schreiben.; Zwischen zwei Schulzeiten fehlen fünf Monate. – Die Zeit kurz und ehrlich eintragen.; Sam ist unsicher, ob unter die Tabelle etwas gehört. – Ort, Datum und Unterschrift als sichere Wahl.
-- Erklärung: Prüfe Reihenfolge, Form, Lücken und das Ende des Blattes nacheinander.
+- Aufgabe: Sam (ausgedacht) war im April 2026 beim Zukunftstag und hat im August 2026 im Hofladen gejobbt. Sam schreibt den Zukunftstag nach oben, „weil er zuerst war“. Was antwortest du?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Oben steht, was länger gedauert hat, denn ein einzelner Tag zählt weniger.“ – Die Dauer entscheidet nicht über den Platz.
+  - ✗ „Die Reihenfolge ist egal, solange bei jeder Zeile Monat und Jahr dabeistehen.“ – Mit Datum kann man zwar suchen, aber man findet den heutigen Stand nicht auf den ersten Blick.
+  - ✗ „Oben steht, was besser zur Bäckerei passt, das Datum spielt dann keine Rolle.“ – Bei Einträgen mit Zeitraum ordnet die Zeit. Nach der Stelle ordnest du nur Interessen ohne Zeitraum.
+  - ✓ „Oben steht das Jüngste, denn die Leserin will zuerst deinen heutigen Stand sehen.“ – So findet sie das Aktuelle, ohne die ganze Liste zu lesen.
+- Lösung: „Oben steht das Jüngste, denn die Leserin will zuerst deinen heutigen Stand sehen.“
+- Erklärung: Bei Einträgen mit Zeitraum entscheidet allein die Zeit.
 - Link: [../?via=tutor#zeitleiste-reparieren](../?via=tutor#zeitleiste-reparieren)
