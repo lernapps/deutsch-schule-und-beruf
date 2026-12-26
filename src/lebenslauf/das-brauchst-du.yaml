@@ -8,6 +8,8 @@ scope: |
 blocks:
   - type: text
     text: |
+      Bevor dich ein Betrieb für ein Praktikum einlädt, liest dort jemand ein Blatt über dich: den Lebenslauf. Damit er ordentlich wird, brauchst du drei Werkzeuge aus der Textverarbeitung.
+
       Den Lebenslauf schreibst du später mit einem Textverarbeitungsprogramm, nicht in dieser App. Prüfe kurz die
       **Textverarbeitung**: Ich kann mit einem Textverarbeitungsprogramm einen Text schreiben, gliedern und formatieren.
   - type: table

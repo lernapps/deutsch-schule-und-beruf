@@ -6,16 +6,20 @@ scope: |
   Eine überladene Folie wird nach Gedanken auf zwei Folien verteilt, Unwichtiges wird gestrichen. Beim Vortrag spricht
   man frei zu den Zuhörenden und nutzt die Folien nur als Stütze.
 blocks:
+  - type: text
+    text: |
+      Du erkennst jetzt, was an einer Folie stört. Am häufigsten ist es schlicht zu viel. Dann musst du entscheiden, was zusammengehört und was wegkann. Danach nützt die beste Folie nur, wenn du frei dazu sprichst.
   - type: section
     id: einstieg
-    title: Zu voll
+    title: Acht Stichworte
     blocks:
-      - type: text
-        text: |
-          Juna hat eine Folie mit acht Stichworten zum Backen und zum Verkaufen. Niemand liest das beim Zuhören.
       - type: single-choice
         id: zu-voll
-        text: Was macht sie am besten?
+        text: |
+          Das steht auf Junas Folie. Versuch, es in einem Blick zu erfassen. Was macht Juna am besten?
+        material:
+          - type: text
+            text: "**Praktikum:** Mehl mischen · kneten · formen · backen · grüßen · kassieren · einpacken · putzen"
         options:
           - text: Sie macht die Schrift kleiner, dann passt alles drauf.
             correct: false
@@ -32,26 +36,15 @@ blocks:
         explanation: Ein Gedanke je Folie.
   - type: section
     id: regel
-    title: Teilen und sprechen
+    title: Teilen, streichen, frei sprechen
     blocks:
-      - type: example
-        title: Aus einer Folie werden zwei
-        blocks:
-          - type: text
-            text: |
-              **Vorher:** „Brot und Laden“ mit sechs Punkten: Mehl mischen, kneten, backen, grüßen, kassieren, einpacken.
+      - type: text
+        text: |
+          In der langen Reihe stecken mehrere Gedanken: Brot backen, verkaufen und aufräumen. Kleinere Schrift ändert daran nichts. Juna sortiert nach Gedanken, zum Beispiel „Brot backen“ mit mischen, kneten, formen, backen und „Verkaufen“ mit grüßen, kassieren, einpacken. Das Putzen streicht sie, wenn sie dazu nichts erzählen will. Eine Probe hilft: Braucht die Überschrift ein „und“, sind es oft zwei Folien.
 
-              **Nachher:** „Brot backen“ mit Mehl mischen, kneten, backen. „Verkaufen“ mit grüßen, kassieren, einpacken.
+          Beim Vortrag sind die Stichworte Junas Gedächtnisstütze. Sie sieht zur Klasse, nicht zur Wand, und bildet ihre Sätze selbst. Weil das beim ersten Mal selten klappt, hilft wieder der Fahrplan: an die Klasse denken, planen, **sprechen** und eine **Probe**, laut und mit gestoppter Zeit.
 
-              Probe: Passt die Überschrift über alle Punkte? Brauchst du ein „und“, sind es oft zwei Folien.
-      - type: table
-        caption: So bereitet Juna den Vortrag vor.
-        header: ["Station", "Das tut Juna"]
-        rows:
-          - ["Ziel und Adressat", "Die Klasse soll verstehen, was Juna gelernt hat"]
-          - ["Plan", "Gedanken ordnen, je einen pro Folie"]
-          - ["Sprechen", "Frei zu den Leuten reden, Folie nur als Stütze"]
-          - ["Probe", "Laut üben und die Zeit stoppen"]
+          **Merke: Eine Folie, ein Gedanke. Die Sätze kommen von dir.**
   - type: section
     id: uebung
     title: Teile und plane
@@ -128,30 +121,30 @@ blocks:
             - { "seed": 1, "answer": { "kuerzen": 1, "folien": 2, "gliedern": 2, "publikum": 1, "blick": 3 } }
   - type: section
     id: vortrag
-    title: Jetzt du
+    title: Aus Junas Notizblock
     blocks:
-      - type: text
-        text: |
-          Du hältst einen Vortrag von etwa zwei Minuten: **Ein Morgen in der Bäckerei Mondschein** (ausgedacht). Das
-          weißt du: Arbeitsbeginn 6 Uhr, Teig abwiegen, Brote formen, Ofen 250 Grad, ab 7 Uhr Verkauf.
       - type: open-task
         id: drei-folien
         task: |
-          Gestalte drei Folien dazu in einem Programm oder auf Papier. Halt den Vortrag vor einer Person und stopp die
-          Zeit. Schreib auf, was du ändern willst.
+          Juna hat nur ihren Notizblock und soll in zwei Minuten der Klasse von einem Morgen in der Bäckerei erzählen. Entwirf für sie drei Folien, auf Papier oder am Computer, und schreib auf, was sie zu Folie 1 sagen könnte. Halt den Vortrag dann vor einer Person und stopp die Zeit.
+        material:
+          - type: text
+            text: |
+              **Junas Notizblock:** um 6 angefangen · Teig abgewogen · Hund von Frau Mondschein heißt Brösel · Brote geformt · Ofen 250 Grad · immer auf die Uhr geschaut · ab 7 Uhr verkauft · Brötchen kostet 60 Cent · Wechselgeld gegeben · Foto von einem Ofen aus dem Netz, weiß nicht, von wem
         points:
-          - { text: "Jede Folie hat einen Gedanken und wenige Stichworte.", source: /folien/folien-pruefen/#regel }
-          - { text: "Die Schrift ist groß, der Kontrast stark.", source: /folien/folien-pruefen/#regel }
-          - { text: "Bilder helfen dem Thema und haben eine Quelle.", source: /folien/folien-pruefen/#regel }
-          - { text: "Ich habe frei gesprochen und nicht vorgelesen.", source: /folien/verbessern-und-vortragen/#regel }
+          - text: "Die drei Folien folgen dem Morgen: Teig vorbereiten, Ofen, Verkauf."
+            source: /folien/verbessern-und-vortragen/#regel
+          - text: "Den Hund und den Brötchenpreis habe ich gestrichen, weil sie nichts darüber sagen, wie Junas Morgen ablief."
+            source: /folien/verbessern-und-vortragen/#regel
+          - text: "Auf den Folien stehen nur Stichworte unter je einer Überschrift; ganze Sätze stehen nur in dem, was Juna sagt."
+            source: /folien/folien-pruefen/#regel
+          - text: "Das Foto aus dem Netz habe ich nicht verwendet, weil seine Herkunft unbekannt ist; eine eigene Zeichnung hat die Angabe „eigene Zeichnung“."
+            source: /folien/folien-pruefen/#regel
         solution: |
-          **Folie 1: Start um 6 Uhr** · Teig abwiegen · Brote formen
+          **Folie 1: Teig vorbereiten** · Start 6 Uhr · abwiegen · Brote formen
 
-          **Folie 2: Am Ofen** · 250 Grad · Zeit im Blick
+          **Folie 2: Am Ofen** · 250 Grad · Uhr im Blick · Bild: eigene Zeichnung
 
-          **Folie 3: Im Laden** · Verkauf ab 7 Uhr · Kundschaft begrüßen
+          **Folie 3: Verkauf** · ab 7 Uhr · Wechselgeld geben
 
-          Zu den Bildern steht jeweils „Bild: eigene Zeichnung“.
-
-          Gesprochen zu Folie 1: „Um sechs Uhr ging es für mich los. Zuerst habe ich den Teig abgewogen und dann die Brote
-          geformt.“
+          Zu Folie 1: „Um sechs Uhr ging es für mich los. Zuerst habe ich den Teig abgewogen, und dann haben wir die Brote geformt.“

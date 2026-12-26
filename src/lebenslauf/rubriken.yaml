@@ -7,16 +7,13 @@ scope: |
   Kenntnisse sowie Interessen und Engagement. Jede Rubrik beantwortet eine Frage der Person, die ihn liest. Ein Foto
   ist kein Muss. Die Angaben über die Familie braucht man nicht.
 blocks:
+  - type: text
+    text: |
+      Tabellen kannst du anlegen. Jetzt brauchst du eine für einen Ernstfall: Am Marktplatz hängt ein Aushang, „Bäckerei Mondschein: Schülerpraktikum im April 2027. Wir setzen unseren Sauerteig noch selbst an.“ Juna möchte hin. Frau Mondschein, der die Bäckerei gehört, bekommt viele Bewerbungen und liest jede nur kurz. Was sie in dieser kurzen Zeit nicht findet, nützt Juna nichts.
   - type: section
     id: einstieg
-    title: Juna will das Praktikum
+    title: Such die Jahreszahl
     blocks:
-      - type: text
-        text: |
-          Am Marktplatz hängt ein Aushang: „Bäckerei Mondschein: Schülerpraktikum im April 2027. Wir setzen unseren
-          Sauerteig noch selbst an.“ Juna möchte hin. Frau Mondschein, der die Bäckerei gehört, bekommt viele
-          Bewerbungen und liest jede nur kurz. Deshalb schickt Juna einen **tabellarischen Lebenslauf** mit: eine
-          Tabelle, in der links steht, wann etwas war, und rechts, was es war.
       - type: single-choice
         id: was-sucht-sie
         text: Frau Mondschein will wissen, wann Juna zuletzt einen Ferienjob hatte. In welcher Fassung findet sie das am schnellsten, und warum?
@@ -50,51 +47,26 @@ blocks:
         explanation: Eine Tabelle zeigt, wo die nächste Angabe steht, ohne dass man alles lesen muss.
   - type: section
     id: regel
-    title: Die Rubriken und zwei Prüffragen
+    title: Warum die Tabelle gewinnt
     blocks:
-      - type: definition
-        term: Rubrik
-        explanation: Eine Rubrik ist ein Abschnitt mit eigener Überschrift, zum Beispiel „Schulbildung“.
-      - type: definition
-        term: Engagement
-        explanation: Engagement heißt, dass du dich freiwillig für andere einsetzt, zum Beispiel im Verein.
-      - type: table
-        caption: Wer den Lebenslauf liest, hier Frau Mondschein, sucht in jeder Rubrik eine Antwort.
-        header: ["Rubrik", "Ihre Frage"]
-        rows:
-          - ["Persönliche Daten", "Wer bist du, und wie erreiche ich dich?"]
-          - ["Schulbildung", "Welche Schulen hast du besucht?"]
-          - ["Praktika und Erfahrungen", "Was hast du schon in der Arbeitswelt ausprobiert?"]
-          - ["Kenntnisse", "Was kannst du?"]
-          - ["Interessen und Engagement", "Was machst du freiwillig?"]
       - type: text
         text: |
-          Prüfe jede Angabe mit zwei Fragen. **Beantwortet sie eine der fünf Fragen?** Und **sagt sie der Bäckerei etwas
-          über dich?** Interessen dürfen stehen, oft zwei oder drei. Was zur Stelle passt, etwa Backen oder frühes
-          Aufstehen, kommt nach vorn. Was nichts darüber sagt, wie du bei der Arbeit bist, lässt du weg. Die
-          Reihenfolge in einer Rubrik: Einträge mit Zeitraum stehen nach der Zeit, das Neueste oben. Interessen ohne Zeitraum
-          ordnest du danach, was zur Stelle passt. Mehr dazu auf der nächsten Seite.
-      - type: example
-        title: Die zwei Prüffragen an drei Angaben
-        blocks:
-          - type: text
-            text: |
-              Junas Freund Leo (ausgedacht) hat ein Praktikum in einer Gärtnerei gemacht. Beide Prüffragen sind mit Ja beantwortet. Die Angabe gehört in die Rubrik Praktika und Erfahrungen.
+          In der Tabelle hast du den Ferienjob gefunden, ohne den Rest zu lesen, weil jede Angabe ihren festen Platz hat. Deshalb schickt Juna einen **tabellarischen Lebenslauf**: links steht, wann etwas war, rechts, was es war.
 
-              Leo schläft gern lange. Das sagt der Bäckerei nichts Gutes über ihn: weglassen.
+          Ein Lebenslauf geht noch einen Schritt weiter und sortiert die Zeilen nach den Fragen, die Frau Mondschein hat. Wer bist du, und wie erreicht sie dich? Das steht unter **Persönliche Daten**. Wo hast du gelernt? **Schulbildung**. Was hast du schon in der Arbeitswelt ausprobiert? **Praktika und Erfahrungen**. Was kannst du, etwa am Computer oder in Sprachen? **Kenntnisse**. Und was tust du freiwillig? **Interessen und Engagement**. So ein Abschnitt mit eigener Überschrift heißt **Rubrik**.
 
-              Leo spielt gern Strategiespiele und kocht jeden Samstag. Beides darf unter Interessen stehen, das Kochen
-              steht zuerst.
-      - type: note
-        title: Darauf achten viele nicht
-        blocks:
-          - type: text
-            text: |
-              In der Schulbildung kannst du den Abschluss nennen, den du anstrebst. Die Berufe der Eltern braucht niemand. Die E-Mail-Adresse sollte sachlich klingen. Ein **Foto** ist freiwillig. Wenn du eins beilegst, dann ein sachliches
-              Porträt.
+          Daraus folgt auch, was wegbleibt. Eine Zeile, die keine dieser Fragen beantwortet oder der Bäckerei nichts über Juna sagt, kostet nur Lesezeit: Die Berufe der Eltern etwa sagen nichts über Juna. Interessen dürfen stehen, oft zwei oder drei, und was zur Stelle passt, kommt nach vorn. Auch die E-Mail-Adresse liest Frau Mondschein, deshalb sollte sie sachlich klingen. Bei der Schule darfst du den Abschluss nennen, den du anstrebst. Ein **Foto** ist freiwillig; wenn du eins beilegst, dann ein sachliches Porträt.
+
+          **Merke: Jede Zeile beantwortet eine Frage der Person, die liest. Sonst gehört sie nicht hinein.**
+      - type: definition
+        term: Rubrik
+        explanation: "Eine Rubrik ist ein Abschnitt mit eigener Überschrift, zum Beispiel „Schulbildung“."
+      - type: definition
+        term: Engagement
+        explanation: "Engagement heißt, dass du dich freiwillig für andere einsetzt, zum Beispiel im Verein."
   - type: section
     id: uebung
-    title: Prüfe und fülle
+    title: Entscheide und begründe
     blocks:
       - type: single-choice
         id: mail-adresse
@@ -113,6 +85,28 @@ blocks:
             correct: false
             info: Aus Kürzeln und einer Zahl erkennt man nicht, wer schreibt.
         explanation: Eine eigene Adresse aus Vor- und Nachname ist die sichere Wahl.
+      - type: single-choice
+        id: foto
+        text: |
+          Juna will ein Urlaubsfoto mit Sonnenbrille beilegen. „Ohne Foto wird man aussortiert“, sagt ihre Freundin.
+          Was rätst du Juna?
+        options:
+          - text: Ein Foto ist freiwillig. Wenn, dann ein passendes, sonst keins.
+            correct: true
+            info: So rät es auch die Bundesagentur für Arbeit, die bei der Berufswahl hilft. Ein Urlaubsfoto passt nicht.
+          - text: Ein Foto ist freiwillig, also darfst du auch das Urlaubsfoto nehmen.
+            correct: false
+            info: Freiwillig heißt nicht beliebig. Ein Urlaubsfoto passt nicht zu einer Bewerbung.
+          - text: Fotos sind verboten, das Blatt wird sonst zurückgeschickt.
+            correct: false
+            info: Verboten ist ein Foto nicht.
+          - text: Die Freundin hat recht, ein Foto ist bei Praktika Pflicht.
+            correct: false
+            info: Auch für ein Praktikum gibt es keine Pflicht zum Foto.
+        explanation: Ein Foto kann dabei sein, muss aber nicht.
+        links:
+          - title: Lebenslauf (Bundesagentur für Arbeit)
+            url: "https://www.arbeitsagentur.de/bildung/bewerbung/lebenslauf"
       - type: multiple-choice
         id: nicht-rein
         text: |
@@ -132,28 +126,6 @@ blocks:
             correct: false
             info: Klingt passend, sagt aber nichts über Leo selbst.
         explanation: Es zählt, was über dich etwas sagt und bei dieser Stelle hilft.
-      - type: single-choice
-        id: foto
-        text: |
-          Juna will ein Urlaubsfoto mit Sonnenbrille beilegen. „Ohne Foto wird man aussortiert“, sagt ihre Freundin.
-          Was rätst du Juna?
-        options:
-          - text: Ein Foto ist freiwillig. Wenn, dann ein passendes, sonst keins.
-            correct: true
-            info: So rät es auch die Bundesagentur für Arbeit, die bei der Berufswahl hilft. Ein Urlaubsfoto passt nicht.
-          - text: Ein Foto ist freiwillig, also passt auch das Urlaubsfoto.
-            correct: false
-            info: Freiwillig heißt nicht beliebig. Ein Urlaubsfoto passt nicht zu einer Bewerbung.
-          - text: Fotos sind verboten, das Blatt wird sonst zurückgeschickt.
-            correct: false
-            info: Verboten ist ein Foto nicht.
-          - text: Die Freundin hat recht, ein Foto ist bei Praktika Pflicht.
-            correct: false
-            info: Auch für ein Praktikum gibt es keine Pflicht zum Foto.
-        explanation: Ein Foto kann dabei sein, muss aber nicht.
-        links:
-          - title: Lebenslauf (Bundesagentur für Arbeit)
-            url: "https://www.arbeitsagentur.de/bildung/bewerbung/lebenslauf"
       - type: vue-component
         id: rubriken-legen
         component: Dokumentlegen

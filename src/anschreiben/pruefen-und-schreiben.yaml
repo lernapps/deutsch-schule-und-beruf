@@ -6,14 +6,51 @@ scope: |
   Du planst ein Bewerbungsschreiben mit dem Schreibfahrplan, prüfst Entwürfe mit drei neuen Fragen (Belege? Form? Inhalt?) und
   schreibst ein eigenes Anschreiben für eine ausgedachte Person.
 blocks:
+  - type: text
+    text: |
+      Du kannst die Teile setzen und Behauptungen belegen. Im fertigen Brief muss beides zugleich stimmen, und dazu jeder Name und jedes Datum. Einen abgeschickten Brief holst du nicht zurück.
   - type: section
-    id: plan
-    title: Plane deinen Weg
+    id: einstieg
+    title: Ein Buchstabe
+    blocks:
+      - type: single-choice
+        id: letzter-blick
+        text: |
+          Juna hat ihren Entwurf dreimal gelesen und findet ihn fertig. In diesen zwei Zeilen steckt trotzdem ein Fehler. Womit hätte sie ihn sicher gefunden?
+        material:
+          - type: text
+            text: "Sehr geehrte Frau Mondshein,"
+          - type: text
+            text: "vom 12. bis 23. April 2027 möchte ich in Ihrer Bäckerei ein Praktikum machen."
+        options:
+          - text: Die Rechtschreibprüfung, denn sie kennt alle Namen.
+            correct: false
+            info: Eigennamen kennt sie oft nicht und schlägt manchmal sogar Falsches vor.
+          - text: Ein Vergleich des Namens Buchstabe für Buchstabe mit dem Aushang.
+            correct: true
+            info: Nur die Quelle zeigt, wie der Name richtig geschrieben wird.
+          - text: Lautes Vorlesen des ganzen Briefs, denn dann klingt ein falscher Name seltsam.
+            correct: false
+            info: Viele Schreibweisen klingen gleich.
+          - text: Ein zweites Mal schnell überfliegen reicht dafür aus.
+            correct: false
+            info: Beim Überfliegen liest man, was man erwartet.
+        explanation: Namen und Daten prüft man an der Quelle.
+  - type: section
+    id: regel
+    title: Vergleichen statt wiedererkennen
     blocks:
       - type: text
         text: |
-          Ein Anschreiben entsteht in vier Stationen, dem **Schreibfahrplan**: Ziel und Adressat (wer liest, und wozu?), Plan,
-          Schreiben, Überarbeiten. Ordne diesmal genau: Manche Karte klingt nach Schreiben und ist Überarbeiten.
+          Im Namen fehlt das c: Er heißt Mondschein. Beim Lesen sieht man, was man erwartet, deshalb hilft nur der Vergleich mit der Quelle, hier mit dem Aushang. Aus demselben Grund geht Juna auch beim Anschreiben nach dem **Schreibfahrplan** vor: Ziel und Adressat klären, planen, schreiben und dann getrennt überarbeiten. Ordne gleich genau: Manche Karte klingt nach Schreiben und ist Überarbeiten.
+
+          Zum Überarbeiten wächst die Checkliste vom Lebenslauf. Die Fragen 1 und 2 kennst du, neu sind die Fragen 3 bis 5.
+
+          **Merke: Namen und Daten prüfst du an der Quelle, alles andere Frage für Frage.**
+  - type: section
+    id: uebung
+    title: Plane und prüfe
+    blocks:
       - type: vue-component
         id: fahrplan-anschreiben
         component: Schreibfahrplan
@@ -42,10 +79,6 @@ blocks:
             - { "seed": 1, "answer": { "zeichen": 4, "folge": 2, "belege": 2, "betrieb": 1, "saetze": 3 } }
           rejected:
             - { "seed": 1, "answer": { "zeichen": 1, "folge": 2, "belege": 2, "betrieb": 1, "saetze": 3 } }
-  - type: section
-    id: regel
-    title: Die Checkliste wächst
-    blocks:
       - type: vue-component
         id: liste-2
         component: ChecklisteAnzeige
@@ -56,29 +89,6 @@ blocks:
         nojs: |
           Neu: Steht zu jeder Behauptung über dich ein Beleg? Stimmen Betreff, Anrede, Grußformel und ihre Zeichen? Nennst du
           Praktikum, Zeitraum und Grund und bittest du um ein Gespräch?
-  - type: section
-    id: uebung
-    title: Finde die Mängel
-    blocks:
-      - type: text
-        text: Die Fragen 1 und 2 stammen vom Lebenslauf. Am Anschreiben prüfst du jetzt die neuen Fragen 3, 4 und 5.
-      - type: single-choice
-        id: letzter-blick
-        text: Womit findet Juna am sichersten heraus, ob sie Frau Mondscheins Namen richtig geschrieben hat?
-        options:
-          - text: Die Rechtschreibprüfung, denn sie kennt alle Namen.
-            correct: false
-            info: Eigennamen kennt sie oft nicht und schlägt manchmal sogar Falsches vor.
-          - text: Ein Vergleich des Namens Buchstabe für Buchstabe mit dem Aushang.
-            correct: true
-            info: Nur die Quelle zeigt, wie der Name richtig geschrieben wird.
-          - text: Lautes Vorlesen des ganzen Briefs, denn dann klingt ein falscher Name seltsam.
-            correct: false
-            info: Viele Schreibweisen klingen gleich.
-          - text: Ein zweites Mal schnell überfliegen reicht dafür aus.
-            correct: false
-            info: Beim Überfliegen liest man, was man erwartet.
-        explanation: Namen und Daten prüft man an der Quelle.
       - type: vue-component
         id: anschreiben-pruefen
         component: Checkliste
@@ -111,31 +121,27 @@ blocks:
               }
   - type: section
     id: schreiben
-    title: Jetzt du
+    title: Sams ganzer Brief
     blocks:
-      - type: text
-        text: |
-          **Sam Winter (ausgedacht)** hat am Aushang auf dem Marktplatz gelesen, dass die Bäckerei Mondschein,
-          Marktplatz 3, 12345 Neustadt, vom 12. bis 23. April 2027 Praktikumsplätze anbietet. Sam wohnt im Kastanienweg
-          12, 12345 Neustadt, Telefon 01234 777888, E-Mail sam.winter\@example.org. Sam kocht seit März 2025 freitags
-          für fünf Personen und plant dabei die Mengen. Im August 2026 hat Sam im Hofladen Gemüse verkauft und gemerkt:
-          Mit Kundschaft spreche ich gern. An der Bäckerei reizt Sam, dass dort noch mit eigenem Sauerteig gebacken wird.
       - type: open-task
         id: eigenes-anschreiben
         task: |
-          Schreib Sams Anschreiben, mit allen Teilen. Plane zuerst, schreib dann und prüf es mit den Fragen 3 bis 5
-          der Checkliste. Deine eigenen Daten brauchst du nicht.
+          Sam (ausgedacht) hat den Aushang gesehen und will sich bewerben. Schreib aus Aushang und Notizen Sams ganzes Anschreiben. Plane zuerst, schreib dann und prüf es mit den Fragen 3 bis 5. Deine eigenen Daten brauchst du nicht.
+        material:
+          - type: text
+            text: |
+              **Aushang:** Bäckerei Mondschein, Marktplatz 3, 12345 Neustadt. Schülerpraktikum vom 12. bis 23. April 2027. Wir setzen unseren Sauerteig noch selbst an.
+
+              **Sams Notizen:** Kastanienweg 12, 12345 Neustadt, 01234 777888, sam.winter\@example.org · koche seit März 2025 freitags für fünf Personen und plane die Mengen · August 2026 im Hofladen Gemüse verkauft, mit Kundschaft spreche ich gern · Sauerteig reizt mich · mag Regentage
         points:
-          - { text: "Alle Teile stehen in der richtigen Reihenfolge.", source: /anschreiben/teile-und-form/#regel }
-          - {
-              text: "Betreff, Anrede und Grußformel haben die richtigen Zeichen.",
-              source: /anschreiben/teile-und-form/#regel,
-            }
-          - { text: "Zu jeder Stärke steht etwas, das Sam getan hat.", source: /anschreiben/mit-belegen/#regel }
-          - {
-              text: "Ich sage, warum gerade diese Bäckerei, und bitte um ein Gespräch.",
-              source: /anschreiben/mit-belegen/#regel,
-            }
+          - text: "Der Betreff nennt Schülerpraktikum und April 2027, die Anrede nennt Frau Mondschein, danach geht es klein weiter, und die Grußformel hat kein Zeichen."
+            source: /anschreiben/teile-und-form/#regel
+          - text: "Ich habe den 12. bis 23. April 2027 genannt und als Grund für diese Bäckerei den eigenen Sauerteig."
+            source: /anschreiben/mit-belegen/#regel
+          - text: "Als Belege stehen das Kochen am Freitag (Mengen planen) und der Verkauf im Hofladen (Umgang mit Kundschaft) da."
+            source: /anschreiben/mit-belegen/#regel
+          - text: "Am Schluss bitte ich um ein Gespräch, und darunter steht der Lebenslauf als Anlage."
+            source: /anschreiben/teile-und-form/#regel
         solution: |
           Sam Winter, Kastanienweg 12, 12345 Neustadt, 01234 777888, sam.winter\@example.org
 

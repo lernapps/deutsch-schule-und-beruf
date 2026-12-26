@@ -6,58 +6,48 @@ scope: |
   Der Kopf nennt Anlass, Datum, Ort, Beginn und Ende, Anwesende, Protokollführung und Tagesordnung. Ein
   Ergebnisprotokoll hält Beschlüsse und Ergebnisse fest, ein Verlaufsprotokoll auch den Weg dorthin.
 blocks:
+  - type: text
+    text: |
+      Nach dem Praktikum wertet die Klasse mit Herrn Kaya die zwei Wochen aus und plant einen Vortragsabend, an dem auch Juna erzählt. Tom ist an dem Tag krank. Juna führt das **Protokoll** (alles ausgedacht). Im Klassenrat, im Verein oder später im Beruf liest so ein Blatt, wer gefehlt hat oder sich nicht mehr erinnert.
   - type: section
     id: einstieg
-    title: Tom war krank
+    title: Ein Zettel für Tom
     blocks:
-      - type: text
-        text: |
-          Die Klasse wertet mit Herrn Kaya das Praktikum aus und plant einen Vortragsabend, an dem auch Juna erzählt.
-          Tom war krank. Juna führt das Protokoll (ausgedacht).
-      - type: single-choice
+      - type: multiple-choice
         id: was-braucht-tom
-        text: Tom will wissen, was beschlossen wurde. Was hilft ihm am meisten?
+        text: |
+          Jemand schreibt Tom nur: „Wir nehmen die Aula. Mina kümmert sich.“ Welche Fragen kann Tom damit nicht beantworten?
         options:
-          - text: Eine Zusammenfassung mit Ergebnissen und wer was tut.
+          - text: "Welcher Ort wurde gewählt?"
+            correct: false
+            info: "Die Aula steht da."
+          - text: "Wofür ist die Aula?"
             correct: true
-            info: Er findet das Wichtige, ohne alles zu lesen.
-          - text: Jeder Redebeitrag wörtlich, in der Reihenfolge des Gesprächs.
+            info: "Der Anlass fehlt."
+          - text: "Wann wurde das beschlossen?"
+            correct: true
+            info: "Ein Datum fehlt."
+          - text: "Wer kümmert sich?"
             correct: false
-            info: Er müsste lange suchen.
-          - text: Junas Meinung, wie gut die Stunde war.
-            correct: false
-            info: Eine Meinung sagt nicht, was beschlossen ist.
-          - text: Ein Foto von der Tafel ohne Erklärung.
-            correct: false
-            info: Ohne Sätze bleibt unklar, was gilt.
-        explanation: Ein Protokoll hält fest, was für später gilt.
+            info: "Mina steht da."
+          - text: "Wen kann er fragen, der mitgeschrieben hat?"
+            correct: true
+            info: "Niemand steht als Verfasser da."
+        explanation: "Wer nicht dabei war, braucht mehr als das Ergebnis."
   - type: section
     id: regel
-    title: Kopf und zwei Formen
+    title: Für jemanden, der nicht dabei war
     blocks:
-      - type: definition
-        term: Tagesordnung
-        explanation: Die Tagesordnung ist die Liste der Punkte, über die gesprochen wird.
-      - type: table
-        caption: Der Kopf. Jeder Teil beantwortet eine Frage der Person, die gefehlt hat.
-        header: ["Teil", "Frage"]
-        rows:
-          - ["Anlass", "Worum ging es?"]
-          - ["Datum mit Beginn und Ende", "Wann war es?"]
-          - ["Ort", "Wo war es?"]
-          - ["Anwesende und Fehlende", "Wer war da, wer muss noch informiert werden?"]
-          - ["Protokollführung", "Wen kann ich fragen?"]
-          - ["Tagesordnung", "Welche Punkte standen auf dem Plan?"]
-      - type: table
-        caption: Zwei Formen des Protokolls.
-        header: ["Form", "Enthält"]
-        rows:
-          - ["Ergebnisprotokoll", "Ergebnisse, Beschlüsse, Aufgaben"]
-          - ["Verlaufsprotokoll", "auch Vorschläge, Gründe und den Ablauf"]
       - type: text
         text: |
-          Beide beginnen mit demselben **Kopf**. Am häufigsten steht ein Protokoll im **Präsens**; manchmal ist auch die
-          Vergangenheit üblich. Halte dich an eine Zeit. Am Ende unterschreibt, wer das Protokoll geführt hat, mit Datum.
+          Juna und die anderen wissen, worum es ging. Tom weiß es nicht. Deshalb beginnt ein Protokoll mit einem **Kopf**, der seine Fragen beantwortet: den **Anlass**, das **Datum** mit Beginn und Ende, den **Ort**, die **Anwesenden** und die **Fehlenden** (wer muss noch informiert werden?), die **Protokollführung** (wen kann man fragen?) und die **Tagesordnung**.
+
+          Darunter kommt, je nach Zweck, eine von zwei Formen. Das **Ergebnisprotokoll** hält nur fest, was gilt: Ergebnisse, Beschlüsse und Aufgaben. Das **Verlaufsprotokoll** zeigt auch den Weg dorthin, also Vorschläge und Gründe. Meist steht ein Protokoll im **Präsens**; manchmal ist auch die Vergangenheit üblich. Bleib bei einer Zeit. Am Ende unterschreibt mit Datum, wer es geführt hat.
+
+          **Merke: Schreib so, dass jemand handeln kann, der nicht dabei war.**
+      - type: definition
+        term: Tagesordnung
+        explanation: "Die Tagesordnung ist die Liste der Punkte, über die gesprochen wird."
   - type: section
     id: uebung
     title: Kopf und Formen
@@ -112,17 +102,24 @@ blocks:
                     "anwesend": ["anwesend"],
                   },
               }
-      - type: matching
+      - type: single-choice
         id: kopf-nutzen
-        text: Tom liest den Kopf. Was erfährt er aus welchem Teil?
-        pairs:
-          - { left: "Datum", right: "ob eine Frist schon vorbei ist" }
-          - { left: "Anwesende und Fehlende", right: "wer noch informiert werden muss" }
-          - { left: "Protokollführung", right: "bei wem er nachfragen kann" }
-          - { left: "Tagesordnung", right: "welche Themen in welcher Folge dran waren" }
-        distractors:
-          - wie die Stimmung in der Klasse war
-        explanation: Jeder Teil des Kopfes beantwortet eine Frage der Person, die gefehlt hat.
+        text: |
+          Im Kopf steht: „Anwesende: Klasse 9b“. Tom war krank. Warum ist das für ein Protokoll ein Problem?
+        options:
+          - text: "Alle Anwesenden müssen mit Vor- und Nachnamen aufgezählt sein."
+            correct: false
+            info: "Eine Klasse darf man als Klasse nennen, die Fehlenden aber dazu."
+          - text: "Anwesende gehören ans Ende des Protokolls, nicht in den Kopf."
+            correct: false
+            info: "Sie stehen im Kopf."
+          - text: "Bei Sitzungen in der Schule zählt nur, welche Lehrkraft da war."
+            correct: false
+            info: "Auch die Klasse ist beteiligt."
+          - text: "Wer das liest, denkt, Tom sei dabei gewesen und wisse Bescheid."
+            correct: true
+            info: "Deshalb stehen Fehlende mit Namen da."
+        explanation: "Zu den Anwesenden gehören die Fehlenden."
       - type: single-choice
         id: form-waehlen
         text: |

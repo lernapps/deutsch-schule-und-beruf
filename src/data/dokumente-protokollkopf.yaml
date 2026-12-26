@@ -10,21 +10,31 @@
     - { id: fuehrung, name: Protokollführung, frage: "Wer schreibt mit?", anzahl: 1 }
     - { id: tagesordnung, name: Tagesordnung, frage: "Welche Punkte standen auf dem Plan?", anzahl: 1 }
   bausteine:
-    - { id: anlass, feld: anlass, text: "Auswertung des Schülerpraktikums", hinweis: "Er nennt das Thema." }
-    - { id: zeit, feld: zeit, text: "05.05.2027, 8.00 bis 8.45 Uhr", hinweis: "Zahlen mit Tag und Uhrzeit." }
-    - { id: ort, feld: ort, text: "Raum 12", hinweis: "Er nennt den Raum." }
+    - {
+        id: anlass,
+        feld: anlass,
+        text: "Auswertung des Schülerpraktikums",
+        hinweis: "Welche Frage zur Sitzung beantwortet dieser Zettel?",
+      }
+    - {
+        id: zeit,
+        feld: zeit,
+        text: "05.05.2027, 8.00 bis 8.45 Uhr",
+        hinweis: "Was sagen diese Zahlen über die Sitzung?",
+      }
+    - { id: ort, feld: ort, text: "Raum 12", hinweis: "Fragt jemand damit nach wann oder wo?" }
     - {
         id: anwesend,
         feld: anwesend,
         text: "Klasse 9b, Herr Kaya; es fehlt: Tom",
-        hinweis: "Er nennt Personen, auch Fehlende.",
+        hinweis: "Wer braucht diese Namen später?",
       }
-    - { id: fuehrung, feld: fuehrung, text: "Juna Berg", hinweis: "Eine Person führt das Protokoll." }
+    - { id: fuehrung, feld: fuehrung, text: "Juna Berg", hinweis: "Ein einzelner Name: Wofür steht er?" }
     - {
         id: tagesordnung,
         feld: tagesordnung,
         text: "1. Liste der Betriebe, 2. Vortragsabend",
-        hinweis: "Nummerierte Punkte.",
+        hinweis: "Was zählt diese Liste auf?",
       }
     - {
         id: wetter,
@@ -44,12 +54,17 @@
     - { id: fuehrung, name: "Protokollführung", frage: "Wer schreibt mit?", anzahl: 1 }
     - { id: tagesordnung, name: "Tagesordnung", frage: "Welche Punkte standen auf dem Plan?", anzahl: 1 }
   bausteine:
-    - { id: anlass, feld: anlass, text: "Klassenrat zum Wandertag", hinweis: "Er nennt das Thema." }
+    - {
+        id: anlass,
+        feld: anlass,
+        text: "Klassenrat zum Wandertag",
+        hinweis: "Welche Frage zur Sitzung beantwortet dieser Zettel?",
+      }
     - { id: zeit, feld: zeit, text: "09.03.2027, 11.45 bis 12.30 Uhr", hinweis: "Tag und Uhrzeit." }
-    - { id: ort, feld: ort, text: "Raum 8", hinweis: "Er nennt den Raum." }
-    - { id: anwesend, feld: anwesend, text: "Klasse 9b; es fehlt: Mina", hinweis: "Er nennt Personen." }
-    - { id: fuehrung, feld: fuehrung, text: "Sam Winter", hinweis: "Eine Person führt das Protokoll." }
-    - { id: tagesordnung, feld: tagesordnung, text: "1. Ziel, 2. Kosten", hinweis: "Nummerierte Punkte." }
+    - { id: ort, feld: ort, text: "Raum 8", hinweis: "Fragt jemand damit nach wann oder wo?" }
+    - { id: anwesend, feld: anwesend, text: "Klasse 9b; es fehlt: Mina", hinweis: "Wer braucht diese Angabe später?" }
+    - { id: fuehrung, feld: fuehrung, text: "Sam Winter", hinweis: "Ein einzelner Name: Wofür steht er?" }
+    - { id: tagesordnung, feld: tagesordnung, text: "1. Ziel, 2. Kosten", hinweis: "Was zählt diese Liste auf?" }
     - { id: wetter, gruppe: a, text: "Wir wandern zum Waldsee", hinweis: "Was steht erst unter den Punkten?" }
     - { id: laune, gruppe: b, text: "nach der großen Pause", hinweis: "Ist die Uhrzeit damit genau?" }
 - id: sprecher
@@ -63,17 +78,27 @@
     - { id: fuehrung, name: "Protokollführung", frage: "Wer schreibt mit?", anzahl: 1 }
     - { id: tagesordnung, name: "Tagesordnung", frage: "Welche Punkte standen auf dem Plan?", anzahl: 1 }
   bausteine:
-    - { id: anlass, feld: anlass, text: "Gestaltung des Pausenhofs", hinweis: "Er nennt das Thema." }
+    - {
+        id: anlass,
+        feld: anlass,
+        text: "Gestaltung des Pausenhofs",
+        hinweis: "Welche Frage zur Sitzung beantwortet dieser Zettel?",
+      }
     - { id: zeit, feld: zeit, text: "12.10.2026, 13.15 bis 14.00 Uhr", hinweis: "Tag und Uhrzeit." }
-    - { id: ort, feld: ort, text: "Raum 3", hinweis: "Er nennt den Raum." }
+    - { id: ort, feld: ort, text: "Raum 3", hinweis: "Fragt jemand damit nach wann oder wo?" }
     - {
         id: anwesend,
         feld: anwesend,
         text: "alle 9 aus den Klassen, Frau Albers; niemand fehlt",
-        hinweis: "Er nennt Personen.",
+        hinweis: "Wer braucht diese Angabe später?",
       }
-    - { id: fuehrung, feld: fuehrung, text: "Mina Roth", hinweis: "Eine Person führt das Protokoll." }
-    - { id: tagesordnung, feld: tagesordnung, text: "1. Sitzbänke, 2. Fahrradständer", hinweis: "Nummerierte Punkte." }
+    - { id: fuehrung, feld: fuehrung, text: "Mina Roth", hinweis: "Ein einzelner Name: Wofür steht er?" }
+    - {
+        id: tagesordnung,
+        feld: tagesordnung,
+        text: "1. Sitzbänke, 2. Fahrradständer",
+        hinweis: "Was zählt diese Liste auf?",
+      }
     - {
         id: wetter,
         gruppe: a,

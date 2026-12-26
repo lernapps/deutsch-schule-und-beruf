@@ -6,6 +6,9 @@ scope: |
   Ins Ergebnisprotokoll kommen Ergebnisse, Beschlüsse und verteilte Aufgaben, keine Nebensachen und keine Wertungen.
   Aussagen werden sachlich wiedergegeben, oft in indirekter Rede, ohne wörtliche Rede.
 blocks:
+  - type: text
+    text: |
+      Den Kopf kannst du füllen. Schwieriger ist, was darunter kommt: In der Mitschrift stehen Beschlüsse, Vorschläge und Gemecker durcheinander. Wer alles abschreibt, macht leicht aus einer Idee einen Beschluss oder aus Ärger eine Tatsache.
   - type: section
     id: einstieg
     title: Junas Mitschrift
@@ -32,35 +35,23 @@ blocks:
         explanation: Ergebnisse, Beschlüsse und Aufgaben zählen.
   - type: section
     id: regel
-    title: Sachlich wiedergeben
+    title: Was gilt, und wer etwas meint
     blocks:
-      - type: table
-        caption: Vom Gesagten zum Protokollsatz.
-        header: ["Gesagt", "Protokollsatz"]
-        rows:
-          - ["Mina: „Leo und ich machen die Einladungen!“", "Mina und Leo übernehmen die Einladungen."]
-          - ["„Die Halle ist doch viel zu klein.“", "Leo wendet ein, die Halle sei zu klein."]
       - type: text
         text: |
-          Was beschlossen ist, steht als Tatsache da. Was jemand meint oder vorschlägt, steht in **indirekter Rede**.
+          Termin und Einladungen gelten auch morgen noch, deshalb gehören sie ins Ergebnisprotokoll. Leos Einwand war ein Schritt auf dem Weg, und dass die Stunde lang war, ist eine Meinung. Beschlossenes schreibst du als Tatsache hin: „Mina und Leo übernehmen die Einladungen.“
+
+          Was jemand meint oder vorschlägt, ist keine Tatsache. Im Verlaufsprotokoll steht es deshalb in **indirekter Rede**, damit man sieht, wessen Aussage es ist. Aus Sams Satz vom 05.05., „Ich habe morgen Zeit“, wird so in vier Schritten: Die Person anpassen (aus „ich“ wird „er“). Das Verb in den **Konjunktiv I** setzen (er habe); sieht er aus wie die normale Form, nimm den **Konjunktiv II** (sie hätten). Zeit- und Ortswörter anpassen (aus „morgen“ wird „am 06.05.“). Ein Redewort ohne Wertung wählen, etwa „sagt“, „erklärt“ oder „wendet ein“. Ergebnis: „Sam sagt, er habe am 06.05. Zeit.“
+
+          Falsch wäre „Sam jammert, er hat morgen Zeit“: Das wertet, lässt die fremde Rede nicht erkennen, und „morgen“ stimmt beim Lesen nicht mehr.
+
+          **Merke: Beschlossenes steht als Tatsache da, Gemeintes in indirekter Rede, und nichts wird bewertet.**
       - type: definition
         term: indirekte Rede
-        explanation: Indirekte Rede gibt wieder, was jemand gesagt hat, ohne Anführungszeichen, etwa „Sam sagt, er sei krank“.
+        explanation: "Indirekte Rede gibt wieder, was jemand gesagt hat, ohne Anführungszeichen, etwa „Sam sagt, er sei krank“."
       - type: definition
         term: Konjunktiv
-        explanation: |
-          Eine Form des Verbs. Konjunktiv I: er sei, sie habe. Konjunktiv II: sie wären, sie hätten. Indikativ ist die
-          normale Form: er ist, sie hat.
-      - type: table
-        caption: In vier Schritten zur indirekten Rede. Sam sagt am 05.05. „Ich habe morgen Zeit.“
-        header: ["Schritt", "Ergebnis"]
-        rows:
-          - ["1. Wer spricht? Die Person anpassen.", "ich wird zu er"]
-          - ["2. Verb in den Konjunktiv I. Sieht er aus wie der Indikativ, Konjunktiv II.", "er habe (sie hätten)"]
-          - ["3. Zeit- und Ortswörter anpassen.", "morgen wird zu am 06.05."]
-          - ["4. Ein Redewort ohne Wertung wählen: sagt, erklärt, wendet ein.", "Sam sagt, er habe am 06.05. Zeit."]
-      - type: text
-        text: "Falsch wäre: „Sam jammert, er hat morgen Zeit.“ Das wertet, steht im Indikativ, und „morgen“ stimmt später nicht."
+        explanation: "Eine Form des Verbs. Konjunktiv I: er sei, sie habe. Konjunktiv II: sie wären, sie hätten. Indikativ ist die normale Form: er ist, sie hat."
   - type: section
     id: uebung
     title: Auswählen und wiedergeben
@@ -156,25 +147,24 @@ blocks:
         explanation: Auch Zeitwörter wie „morgen“ passt man an, damit sie später noch stimmen.
   - type: section
     id: umformen
-    title: Jetzt du
+    title: Für Herrn Kaya
     blocks:
-      - type: text
-        text: |
-          Sitzung am 05.05. Mina sagt: „Ich bringe morgen die Liste mit.“ Leo sagt: „Wir haben zu wenige Stühle.“ Sam
-          sagt: „Die Aula ist am 20. frei.“
       - type: open-task
         id: umformen-rede
-        task: Forme die drei Äußerungen für ein Verlaufsprotokoll um.
+        task: |
+          Herr Kaya möchte nachlesen, wer beim Punkt „Vortragsabend“ was gesagt hat. Schreib aus der Mitschrift vom 05.05. den Abschnitt für das Verlaufsprotokoll.
+        material:
+          - type: text
+            text: |
+              **Mitschrift, 05.05.:** Mina: „Ich bringe morgen die Liste mit.“ · Leo, genervt: „Wir haben viel zu wenige Stühle!“ · ein Handy klingelt · Sam: „Die Aula ist am 20.05. frei.“
         points:
-          - {
-              text: "Keine Anführungszeichen, kein „ich“ und kein „wir“.",
-              source: /protokoll/ergebnisse-und-wiedergabe/#regel,
-            }
-          - {
-              text: "Konjunktiv I, oder II, wenn I wie der Indikativ aussieht.",
-              source: /protokoll/ergebnisse-und-wiedergabe/#regel,
-            }
-          - { text: "Statt „morgen“ steht das Datum.", source: /protokoll/ergebnisse-und-wiedergabe/#regel }
+          - text: "Von Mina steht da, sie bringe die Liste am 06.05. mit."
+            source: /protokoll/ergebnisse-und-wiedergabe/#regel
+          - text: "Von Leo steht da, sie hätten viel zu wenige Stühle, ohne „genervt“."
+            source: /protokoll/ergebnisse-und-wiedergabe/#regel
+          - text: "Von Sam steht da, die Aula sei am 20.05. frei."
+            source: /protokoll/ergebnisse-und-wiedergabe/#regel
+          - text: "Das klingelnde Handy fehlt, weil es nichts zum Vortragsabend beiträgt."
+            source: /protokoll/ergebnisse-und-wiedergabe/#regel
         solution: |
-          Mina sagt, sie bringe die Liste am 06.05. mit. Leo erklärt, sie hätten zu wenige Stühle. Sam berichtet, die Aula
-          sei am 20.05. frei.
+          Mina sagt, sie bringe die Liste am 06.05. mit. Leo erklärt, sie hätten viel zu wenige Stühle. Sam berichtet, die Aula sei am 20.05. frei.

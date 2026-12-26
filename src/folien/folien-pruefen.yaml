@@ -6,17 +6,20 @@ scope: |
   Eine gute Folie hat wenige Stichworte statt ganzer Sätze, große Schrift mit starkem Kontrast, einen Gedanken je Folie
   und ein Bild nur, wenn es zum Thema hilft, mit Angabe der Quelle.
 blocks:
+  - type: text
+    text: |
+      Juna hat den Platz bekommen und war im April 2027 zwei Wochen in der Bäckerei Mondschein. Jetzt erzählt sie der Klasse davon. Folien können ihr dabei helfen oder alle zum Lesen bringen, während niemand zuhört. Das gilt für jeden Vortrag, den du hältst.
   - type: section
     id: einstieg
-    title: Juna berichtet der Klasse
+    title: Junas erster Versuch
     blocks:
-      - type: text
-        text: |
-          Juna hat den Platz bekommen und war im April 2027 zwei Wochen in der Bäckerei Mondschein. Jetzt erzählt sie der
-          Klasse davon. Alle hören zu und sehen auf die Folie.
       - type: single-choice
         id: ablesen
-        text: Auf Junas Folie steht ihr ganzer Text in Sätzen. Was passiert vermutlich?
+        text: |
+          Lies die Folie und stell dir vor, Juna redet dabei weiter. Was passiert in der Klasse vermutlich?
+        material:
+          - type: text
+            text: "**Mein Morgen.** Um sechs Uhr habe ich angefangen. Zuerst habe ich den Teig abgewogen. Dann habe ich mit Frau Mondschein die Brote geformt. Danach kamen sie in den Ofen, und ab sieben Uhr haben wir verkauft."
         options:
           - text: Die Klasse hört gespannt zu und schaut kaum hin.
             correct: false
@@ -33,49 +36,37 @@ blocks:
         explanation: Folien stützen, sie ersetzen den Vortrag nicht.
   - type: section
     id: regel
-    title: Sieben Fragen an jede Folie
+    title: Die Folie ist nicht für das Lesen da
     blocks:
-      - type: table
-        caption: So prüft Juna ihre Folien.
-        header: ["Merkmal", "Gut ist", "Sonst passiert"]
-        rows:
-          - ["Menge", "höchstens etwa fünf Punkte", "Die Klasse liest und hört nicht zu."]
-          - ["Sprache", "Stichworte statt ganzer Sätze", "Juna liest ab."]
-          - ["Schriftgröße", "groß genug für die letzte Reihe", "Hinten erkennt man nichts."]
-          - ["Kontrast", "dunkel auf hell oder umgekehrt", "Die Schrift verschwindet."]
-          - ["Gedanken", "ein Thema je Folie", "Man weiß nicht, worum es gerade geht."]
-          - ["Bild", "nur, wenn es das Thema zeigt", "Das Bild lenkt ab."]
-          - ["Quelle", "steht beim Bild", "Niemand weiß, woher es stammt."]
-      - type: example
-        title: Schlecht und gut
-        blocks:
-          - type: text
-            text: |
-              **Schlecht:** Überschrift „Brot“, darunter: „Am Anfang habe ich das Mehl abgewogen und dann alles geknetet.“
+      - type: text
+        text: |
+          Vermutlich hast du gelesen und dabei nicht weitergedacht. So geht es der Klasse: Lesen und Zuhören zugleich klappt schlecht. Eine Folie soll deshalb in einem Blick erfasst sein und dann den Blick wieder freigeben.
 
-              **Gut:** Überschrift „Teig machen“, darunter drei Stichworte: Mehl abwiegen · Wasser zugeben · kneten.
-      - type: note
-        title: Bildquellen
-        blocks:
-          - type: text
-            text: |
-              Auch bei eigenen Bildern schreibst du dazu, woher sie stammen, etwa „eigene Zeichnung“. Fremde Bilder darfst
-              du nicht ohne Weiteres benutzen. Frag deine Lehrkraft, was für den Unterricht erlaubt ist.
+          Daraus folgt alles Weitere. Auf der Folie stehen **wenige Stichworte** statt ganzer Sätze, höchstens etwa fünf; die Sätze sagt Juna selbst. Jede Folie hat **einen Gedanken**, sonst weiß niemand, worum es gerade geht. Damit man auch hinten nicht rätselt, ist die **Schrift groß** und der **Kontrast** stark, also dunkel auf hell oder umgekehrt. Ein **Bild** steht nur da, wenn es das Thema zeigt, sonst zieht es die Augen weg. Und beim Bild steht die **Quelle**, auch bei einem eigenen, etwa „eigene Zeichnung“. Fremde Bilder darfst du nicht ohne Weiteres benutzen; frag deine Lehrkraft, was für den Unterricht erlaubt ist.
+
+          **Merke: Die Folie stützt, was du sagst. Sie sagt es nicht noch einmal.**
   - type: section
     id: uebung
-    title: Wähle und benenne
+    title: Wähle und begründe
     blocks:
-      - type: matching
+      - type: single-choice
         id: rat
-        text: Leo bittet um Rat zu seiner Folie. Welcher Rat passt zu welchem Problem?
-        pairs:
-          - { left: "Elf Stichworte auf einmal", right: "Auf zwei Folien verteilen oder streichen" }
-          - { left: "Hellgelb auf Weiß", right: "Eine dunkle Schriftfarbe wählen" }
-          - { left: "Ein Zeichentrick-Hund neben dem Ofen", right: "Ein Bild wählen, das den Ofen zeigt" }
-          - { left: "Ein Foto aus dem Netz ohne Angabe", right: "Prüfen, ob man es nutzen darf, und die Quelle nennen" }
-        distractors:
-          - Die Folie länger stehen lassen
-        explanation: Jeder Rat behebt genau ein Problem.
+        text: |
+          Leos Folie heißt „Brot“. Darunter steht groß und dunkel: „Am Anfang wiegt man alles genau ab.“ und „Danach wird der Teig lange geknetet.“ Was rätst du Leo?
+        options:
+          - text: "Mach die Schrift noch größer, dann lesen auch hinten alle mit."
+            correct: false
+            info: "Die Schrift ist schon groß. Das Mitlesen ist das Problem."
+          - text: "Stell ein Bild dazu, dann wirkt die Folie nicht so textlastig."
+            correct: false
+            info: "Die Sätze bleiben stehen und werden weiter mitgelesen."
+          - text: "Verteil die Sätze auf zwei Folien, dann steht auf jeder nur einer."
+            correct: false
+            info: "Beides gehört zum selben Gedanken, und Sätze bleiben es auch dann."
+          - text: "Kürz die Sätze zu Stichworten, dann erzählst du sie selbst."
+            correct: true
+            info: "„Abwiegen“ und „kneten“ sind schnell erfasst, den Rest sagt Leo."
+        explanation: "Frag zuerst, was beim Zuhören stört, und behebe genau das."
       - type: vue-component
         id: beste-folie
         component: Folienpruefer

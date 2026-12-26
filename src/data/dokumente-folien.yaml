@@ -6,12 +6,17 @@
     - { id: backen, name: "Folie 1: In der Backstube", frage: "Wie entsteht das Brot?" }
     - { id: laden, name: "Folie 2: Im Laden", frage: "Was passiert mit der Kundschaft?" }
   bausteine:
-    - { id: abwiegen, feld: backen, text: "Teig abwiegen", hinweis: "Das gehört zum Backen." }
-    - { id: formen, feld: backen, text: "Brote formen", hinweis: "Das gehört zum Backen." }
-    - { id: ofen, feld: backen, text: "Brötchen nachbacken", hinweis: "Das gehört zum Backen." }
-    - { id: gruessen, feld: laden, text: "Kundschaft begrüßen", hinweis: "Das geschieht vor der Theke." }
-    - { id: kasse, feld: laden, text: "Wechselgeld geben", hinweis: "Das geschieht an der Kasse." }
-    - { id: regal, feld: laden, text: "Brote ins Regal räumen", hinweis: "Das geschieht dort, wo verkauft wird." }
+    - { id: abwiegen, feld: backen, text: "Teig abwiegen", hinweis: "Wo stehst du, wenn du das tust?" }
+    - { id: formen, feld: backen, text: "Brote formen", hinweis: "Ist das Brot da schon fertig?" }
+    - {
+        id: ofen,
+        feld: backen,
+        text: "Brötchen nachbacken",
+        hinweis: "Womit geschieht das, mit dem Ofen oder mit der Kasse?",
+      }
+    - { id: gruessen, feld: laden, text: "Kundschaft begrüßen", hinweis: "Wer muss dafür da sein?" }
+    - { id: kasse, feld: laden, text: "Wechselgeld geben", hinweis: "Wann wechselt Geld die Hand?" }
+    - { id: regal, feld: laden, text: "Brote ins Regal räumen", hinweis: "Wo steht das Regal, aus dem verkauft wird?" }
     - {
         id: bus,
         gruppe: raus,

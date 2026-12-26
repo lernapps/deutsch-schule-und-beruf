@@ -7,6 +7,8 @@ scope: |
 blocks:
   - type: text
     text: |
+      In Sitzungen wird viel geredet und manches beschlossen. Damit später noch klar ist, was gilt, schreibt jemand ein Protokoll, und das beginnt mit einer Mitschrift.
+
       **Mitschreiben beim Zuhören:** Ich kann beim Zuhören Notizen machen und das Wichtigste festhalten.
   - type: table
     caption: So wird aus Gesagtem eine Mitschrift.

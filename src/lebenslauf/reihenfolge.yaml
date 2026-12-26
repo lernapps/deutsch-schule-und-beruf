@@ -7,63 +7,57 @@ scope: |
   zum Beispiel Monat/Jahr. Längere Lücken (über zwei Monate) erklärt man kurz. Ort, Datum und Unterschrift am Ende
   sind nicht unbedingt notwendig, aber eine sichere Wahl.
 blocks:
+  - type: text
+    text: |
+      Du weißt jetzt, was in welche Rubrik kommt. Offen ist, in welcher Reihenfolge die Zeilen stehen. Daran liegt es, ob Frau Mondschein beim ersten Blick sieht, was du jetzt machst, und ob eine Zeit ohne Eintrag nach etwas aussieht, das du verschweigst.
   - type: section
     id: einstieg
-    title: Was liest man zuerst?
+    title: Was stimmt hier nicht?
     blocks:
-      - type: text
-        text: Frau Mondschein liest von oben nach unten. Sie will wissen, was Juna **jetzt** macht.
-      - type: single-choice
+      - type: multiple-choice
         id: welche-oben
-        text: Welche Schulbildung hilft ihr am schnellsten?
+        text: |
+          Toni (ausgedacht) zeigt dir diese Rubrik. Jede Zeile ist wahr, und trotzdem stockt man beim Lesen. Lies nur die linke Spalte: Was fällt dir auf?
         material:
           - type: table
-            caption: "Fassung A"
+            caption: "Schulbildung"
             header: ["Wann", "Was"]
             rows:
-              - ["08/2018 – 07/2022", "Grundschule am Stadtpark"]
-              - ["seit 08/2022", "Gymnasium Neustadt, Klasse 9b"]
-          - type: table
-            caption: "Fassung B"
-            header: ["Wann", "Was"]
-            rows:
-              - ["seit 08/2022", "Gymnasium Neustadt, Klasse 9b"]
-              - ["08/2018 – 07/2022", "Grundschule am Stadtpark"]
+              - ["08/2017 – 02/2021", "Eichenschule"]
+              - ["Sommer 2021 bis heute", "Realschule Neustadt"]
         options:
-          - text: Fassung B, weil die heutige Schule gleich oben steht
+          - text: "Für eine Schulbildung sind es zu wenige Zeilen."
+            correct: false
+            info: "Zwei Schulen sind zwei Zeilen. Mehr braucht es nicht."
+          - text: "Oben steht nicht, was Toni heute macht."
             correct: true
-            info: Die wichtigste Angabe ist die erste, die Frau Mondschein liest.
-          - text: Fassung A, weil man das Leben von Anfang an erzählt
+            info: "Die heutige Schule steht erst in der zweiten Zeile."
+          - text: "Die zwei Zeiträume sind verschieden geschrieben."
+            correct: true
+            info: "Einmal Monat und Jahr, einmal eine Jahreszeit."
+          - text: "Die beiden Schulen haben verschiedene Namen."
             correct: false
-            info: Ein Lebenslauf ist keine Geschichte. Die Leserin sucht zuerst den heutigen Stand.
-          - text: Fassung A, weil die kürzere Zeile oben stehen soll
-            correct: false
-            info: Die Länge der Zeile spielt keine Rolle.
-          - text: Beide gleich, weil darin dieselben Angaben stehen
-            correct: false
-            info: Die Angaben sind gleich, aber man findet sie nicht gleich schnell.
-        explanation: In jeder Rubrik steht das Neueste oben.
+            info: "Das muss so sein, es sind zwei Schulen."
+          - text: "Zwischen den beiden Schulen fehlen Monate."
+            correct: true
+            info: "Die erste endet im 02/2021, die zweite beginnt erst im Sommer."
+        explanation: "Reihenfolge, Form und Lücke: Alle drei sieht man an der linken Spalte."
   - type: section
     id: regel
-    title: Drei Regeln für die Zeiträume
+    title: Wer überfliegt, liest links
     blocks:
-      - type: table
-        caption: So bleibt die Zeitleiste lesbar.
-        header: ["Regel", "Beispiel"]
-        rows:
-          - ["Das Neueste steht oben.", "07/2026 vor 04/2026"]
-          - ["Alle Zeiträume haben dieselbe Form.", "08/2018 – 07/2022, nicht einmal „Sommer 2022“"]
-          - ["Eine Lücke über zwei Monate erklärst du kurz.", "09/2024 – 12/2024 Umzug und Schulwechsel"]
-      - type: note
-        title: Ort, Datum, Unterschrift
-        blocks:
-          - type: text
-            text: |
-              Am Ende stehen oft **Ort, Datum und Unterschrift**. Das ist nicht unbedingt notwendig, schadet aber nicht:
-              Viele Betriebe kennen es so. Wenn du unsicher bist, setz es darunter.
+      - type: text
+        text: |
+          Alle drei Funde stören aus demselben Grund: Wer ein Blatt überfliegt, liest vor allem die linke Spalte. Steht oben die älteste Angabe, sieht die Leserin zuerst, was lange her ist. Deshalb steht in jeder Rubrik **das Neueste oben**; bei einer Tätigkeit, die noch läuft, zählt ihr Beginn.
+
+          Damit sie Zeiträume vergleichen kann, sehen alle gleich aus, zum Beispiel Monat und Jahr: 09/2024 – 07/2025. Bleiben dann **mehr als zwei Monate** ohne Eintrag, fragt sie sich, was da war. Trag kurz und ehrlich ein, was du in der Zeit getan hast.
+
+          Unter der Tabelle stehen oft Ort, Datum und Unterschrift. Unbedingt nötig ist das nicht, schadet aber nicht. Wenn du unsicher bist, setz es darunter.
+
+          **Merke: Neuestes oben, alle Zeiträume in einer Form, keine Lücke ohne Erklärung.**
   - type: section
     id: uebung
-    title: Ordne und prüfe
+    title: Ordne und begründe
     blocks:
       - type: vue-component
         id: eintraege-ordnen
@@ -117,26 +111,21 @@ blocks:
             correct: false
             info: Ohne Zeitraum und außerhalb der Tabelle erklärt der Satz die Lücke nicht.
         explanation: Eine Lücke über zwei Monate füllst du mit dem, was du in der Zeit getan hast.
-      - type: matching
+      - type: single-choice
         id: zeitleiste-reparieren
         text: |
-          Sam (ausgedacht) hat vier Probleme in der Zeitleiste. Was hilft jeweils?
-        pairs:
-          - {
-              left: "Der Ferienjob von 2026 steht unter dem Praktikum von 2025.",
-              right: "Die beiden Einträge tauschen.",
-            }
-          - { left: "Einmal steht 09/2025, darunter „im Frühling“.", right: "Auch dort Monat und Jahr schreiben." }
-          - { left: "Zwischen zwei Schulzeiten fehlen fünf Monate.", right: "Die Zeit kurz und ehrlich eintragen." }
-          - {
-              left: "Sam ist unsicher, ob unter die Tabelle etwas gehört.",
-              right: "Ort, Datum und Unterschrift als sichere Wahl.",
-            }
-        distractors:
-          - Die älteren Einträge ganz streichen.
-          - Die Lücke mit einer erfundenen Tätigkeit füllen.
-          - Alle Daten weglassen.
-        explanation: Prüfe Reihenfolge, Form, Lücken und das Ende des Blattes nacheinander.
-        links:
-          - title: Lebenslauf (Bundesagentur für Arbeit)
-            url: "https://www.arbeitsagentur.de/bildung/bewerbung/lebenslauf"
+          Sam (ausgedacht) war im 04/2026 beim Zukunftstag und hat im 08/2026 im Hofladen gejobbt. Sam schreibt den Zukunftstag nach oben, „weil er zuerst war“. Was antwortest du?
+        options:
+          - text: "„Oben steht, was länger gedauert hat, denn ein Tag zählt weniger als vier Wochen.“"
+            correct: false
+            info: "Die Dauer entscheidet nicht über den Platz."
+          - text: "„Die Reihenfolge ist egal, solange bei jeder Zeile Monat und Jahr dabeistehen.“"
+            correct: false
+            info: "Mit Datum kann man zwar suchen, aber man findet den heutigen Stand nicht auf den ersten Blick."
+          - text: "„Oben steht, was besser zur Bäckerei passt, das Datum spielt dann keine Rolle.“"
+            correct: false
+            info: "Bei Einträgen mit Zeitraum ordnet die Zeit. Nach der Stelle ordnest du nur Interessen ohne Zeitraum."
+          - text: "„Oben steht das Jüngste, denn die Leserin will zuerst deinen heutigen Stand sehen.“"
+            correct: true
+            info: "So findet sie das Aktuelle, ohne die ganze Liste zu lesen."
+        explanation: "Bei Einträgen mit Zeitraum entscheidet allein die Zeit."

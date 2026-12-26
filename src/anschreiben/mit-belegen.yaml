@@ -7,13 +7,49 @@ scope: |
   nachfragen kann. Die Einleitung sagt, worum es geht und woher du die Stelle kennst. Der Schluss bittet um ein
   Gespräch.
 blocks:
+  - type: text
+    text: |
+      Die Teile des Briefs sitzen. Jetzt kommt der Inhalt, und dort schreiben viele dasselbe: teamfähig, zuverlässig, motiviert. Frau Mondschein muss aber glauben können, dass gerade diese Person passt. Das gilt auch, wenn du später um einen Ferienjob oder eine Lehrstelle bittest.
   - type: section
     id: einstieg
-    title: Woher soll sie das wissen?
+    title: Vier Anschreiben, ein Unterschied
+    blocks:
+      - type: single-choice
+        id: drei-bewerbungen
+        text: |
+          Frau Mondschein liest vier Sätze aus vier Anschreiben. Alle wollen dasselbe sagen: Auf mich ist Verlass. Bei welchem kann sie nachfragen, ob das stimmt?
+        options:
+          - text: "„Ich bin ein äußerst zuverlässiger und sehr motivierter Mensch.“"
+            correct: false
+            info: "Wonach sollte sie fragen? Es wird nur etwas behauptet."
+          - text: "„Zuverlässigkeit ist mir persönlich wirklich sehr wichtig.“"
+            correct: false
+            info: "Dass etwas wichtig ist, zeigt noch nicht, dass man es kann."
+          - text: "„Ich habe im Juli jeden Morgen um sechs Zeitungen ausgetragen.“"
+            correct: true
+            info: "Wo, wie lange, ist einmal etwas ausgefallen? Danach kann sie fragen."
+          - text: "„Alle, die mich kennen, sagen, dass ich zuverlässig bin.“"
+            correct: false
+            info: "Wer sind „alle“? Das lässt sich nicht nachfragen."
+        explanation: "Ein Satz überzeugt, wenn hinter ihm etwas Getanes steht."
+  - type: section
+    id: regel
+    title: Behauptung und Beleg
     blocks:
       - type: text
         text: |
-          Juna hat geschrieben: „Ich bin teamfähig.“ Frau Mondschein fragt sich: **Woher weiß ich, dass das stimmt?**
+          Nur der Satz mit den Zeitungen erzählt etwas, das geschehen ist. So eine Tatsache heißt **Beleg**. Prüfe jeden Satz über dich mit zwei Fragen: Woher weiß die Leserin das? Und kann sie nachfragen? Aus „Ich bin teamfähig“ wird so „Im Kanu-Verein leite ich zu dritt die Kindergruppe“. Der Beleg muss auch zur Behauptung passen: Frühes Aufstehen ist gut, zeigt aber keine Zusammenarbeit. Findest du für eine Stärke keinen Beleg, lass sie weg.
+
+          Diese Belege gehören in den **Hauptteil**. Davor sagt die **Einleitung**, worum es geht, woher du die Stelle kennst und warum gerade dieser Betrieb, mit etwas, das nur auf ihn zutrifft. Der **Schluss** bittet um ein Gespräch. Den Anfang „Hiermit bewerbe ich mich …“ kannst du dir sparen: Die Bundesagentur für Arbeit rät davon ab, denn dass du dich bewirbst, steht schon im Betreff.
+
+          **Merke: Keine Behauptung ohne etwas, das du getan hast.**
+      - type: definition
+        term: Beleg
+        explanation: "Ein Beleg ist eine Tatsache, die zeigt, dass eine Behauptung stimmt, am besten eine eigene Tätigkeit."
+  - type: section
+    id: uebung
+    title: Prüfe die Belege
+    blocks:
       - type: single-choice
         id: bester-beleg
         text: |
@@ -33,37 +69,22 @@ blocks:
             correct: false
             info: Eine fremde Meinung ohne Beispiel ist noch kein Beleg.
         explanation: Ein Beleg muss zur Behauptung passen, nicht nur wahr sein.
-  - type: section
-    id: regel
-    title: Behauptung und Beleg
-    blocks:
-      - type: definition
-        term: Beleg
-        explanation: Ein Beleg ist eine Tatsache, die zeigt, dass eine Behauptung stimmt, am besten eine eigene Tätigkeit.
-      - type: table
-        caption: Die drei Teile des Textes.
-        header: ["Teil", "Das steht darin"]
-        rows:
-          - ["Einleitung", "worum es geht, woher du die Stelle kennst, warum gerade dieser Betrieb"]
-          - ["Hauptteil", "was du kannst, mit Beleg"]
-          - ["Schluss", "Bitte um ein Gespräch"]
-      - type: table
-        caption: Probe zu jedem Satz über dich. Woher weiß die Leserin das? Kann sie nachfragen?
-        header: ["Nur behauptet", "Belegt"]
-        rows:
-          - ["Ich bin teamfähig.", "Im Kanu-Verein leite ich zu dritt die Kindergruppe."]
-          - ["Ich bin sehr zuverlässig.", "Ich habe ein Jahr lang keine Trainingsstunde ausfallen lassen."]
-      - type: note
-        title: Ein Satz, den viele schreiben
-        blocks:
-          - type: text
-            text: |
-              „Hiermit bewerbe ich mich …“ Die Bundesagentur für Arbeit rät davon ab: Dass du dich bewirbst, steht schon
-              im Betreff. Beginn mit etwas, das nur zu dir und diesem Betrieb passt.
-  - type: section
-    id: uebung
-    title: Finde und verbessere Belege
-    blocks:
+      - type: matching
+        id: beleg-zuordnen
+        text: Vier ausgedachte Jugendliche behaupten etwas. Welcher Beleg passt zu welcher Behauptung?
+        pairs:
+          - { left: "Ich kann gut rechnen.", right: "Im Verein stimmt die Kasse seit einem Jahr auf den Cent." }
+          - { left: "Ich stehe gern früh auf.", right: "Im Sommer war ich um sechs schon mit den Zeitungen unterwegs." }
+          - {
+              left: "Ich arbeite sorgfältig.",
+              right: "Beim Zukunftstag saß jede Verzierung auf allen vierzig Törtchen.",
+            }
+          - { left: "Ich kann mit Kindern umgehen.", right: "Freitags trainiere ich mit anderen die Sechsjährigen." }
+        distractors:
+          - Das sagen auch meine Freunde.
+          - Ich bin seit fünf Jahren Mitglied im Sportverein.
+          - Meine Lehrerin lobt mich oft.
+        explanation: Ein guter Beleg passt genau zu seiner Behauptung.
       - type: vue-component
         id: belege-sortieren
         component: Sortieren
@@ -88,22 +109,6 @@ blocks:
                 "answer":
                   { "interesse": "belegt", "alle": "ohne", "brot": "belegt", "frueh": "belegt", "team": "ohne" },
               }
-      - type: matching
-        id: beleg-zuordnen
-        text: Vier ausgedachte Jugendliche behaupten etwas. Welcher Beleg passt zu welcher Behauptung?
-        pairs:
-          - { left: "Ich kann gut rechnen.", right: "Im Verein stimmt die Kasse seit einem Jahr auf den Cent." }
-          - { left: "Ich stehe gern früh auf.", right: "Im Sommer war ich um sechs schon mit den Zeitungen unterwegs." }
-          - {
-              left: "Ich arbeite sorgfältig.",
-              right: "Beim Zukunftstag saß jede Verzierung auf allen vierzig Törtchen.",
-            }
-          - { left: "Ich kann mit Kindern umgehen.", right: "Freitags trainiere ich mit anderen die Sechsjährigen." }
-        distractors:
-          - Das sagen auch meine Freunde.
-          - Ich bin seit fünf Jahren Mitglied im Sportverein.
-          - Meine Lehrerin lobt mich oft.
-        explanation: Ein guter Beleg passt genau zu seiner Behauptung.
       - type: single-choice
         id: warum-hier
         text: Juna will begründen, warum sie gerade zu Mondschein möchte. Welcher Satz passt?
@@ -161,18 +166,24 @@ blocks:
               }
   - type: section
     id: verbessern
-    title: Jetzt du
+    title: Belegen oder streichen
     blocks:
-      - type: text
-        text: |
-          Sam (ausgedacht) schreibt: „Ich bin zuverlässig.“ Du weißt über Sam: Sam kocht freitags für fünf Personen und hat
-          im August 2026 im Hofladen Gemüse verkauft.
       - type: open-task
         id: beleg-schreiben
-        task: Mach aus Sams Behauptung ein bis zwei Sätze mit Beleg.
+        task: |
+          Sam (ausgedacht) schickt dir den Entwurf für den Hauptteil: „Ich bin zuverlässig. Ich kann gut mit Menschen. Ich bin ein absoluter Teamplayer.“ Überarbeite ihn für Frau Mondschein. Geh Behauptung für Behauptung vor: mit etwas vom Notizzettel belegen oder streichen.
+        material:
+          - type: text
+            text: |
+              **Sams Notizzettel:** koche seit März 2025 jeden Freitag für fünf Personen, kaufe selbst dafür ein · August 2026 im Hofladen Gemüse verkauft, gern mit den Leuten geredet · mag Regentage · schlafe am Wochenende lange
         points:
-          - { text: "Im Satz steht eine Tätigkeit von Sam.", source: /anschreiben/mit-belegen/#regel }
-          - { text: "Die Leserin könnte danach fragen.", source: /anschreiben/mit-belegen/#regel }
-          - { text: "Ich habe nichts erfunden.", source: /anschreiben/mit-belegen/#regel }
+          - text: "„Zuverlässig“ belege ich damit, dass Sam seit März 2025 jeden Freitag für fünf Personen kocht."
+            source: /anschreiben/mit-belegen/#regel
+          - text: "„Gut mit Menschen“ belege ich mit dem Gemüseverkauf im Hofladen im August 2026."
+            source: /anschreiben/mit-belegen/#regel
+          - text: "„Teamplayer“ habe ich gestrichen: Auf dem Zettel steht nichts, was Sam in einem Team getan hat."
+            source: /anschreiben/mit-belegen/#regel
+          - text: "Die Regentage und das Ausschlafen habe ich nicht verwendet, weil sie keine der Behauptungen stützen."
+            source: /anschreiben/mit-belegen/#regel
         solution: |
-          Darauf kann sich meine Familie verlassen: Ich koche jeden Freitag für fünf Personen.
+          „Seit März 2025 koche ich jeden Freitag für fünf Personen. Darauf verlässt sich meine Familie, deshalb kaufe ich rechtzeitig ein. Im August 2026 habe ich im Hofladen Gemüse verkauft und gemerkt, dass ich gern mit Kundschaft spreche.“
