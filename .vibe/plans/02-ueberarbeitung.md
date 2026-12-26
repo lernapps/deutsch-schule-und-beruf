@@ -156,7 +156,7 @@ page, which a link. -->
 
 - [x] (skipped: Übungs-ids und Selbsteinschätzung unverändert, der Build prüft sie) If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
-- [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
+- [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
 - [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
@@ -179,12 +179,14 @@ page, which a link. -->
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit; Recherche und Plan bestätigt (Orchestrator), Vorschau-PR 4 grün, Veröffentlichen steht beim Orchestrator. Nicht gemergt.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Keine Nachricht des Menschen; vom Orchestrator nur das Ja mit einer Vorgabe zur Checkliste beim Anschreiben.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Klassenangaben auch bei ausgedachten Figuren gestrichen (Nachtrag 1 streng gelesen).
+- Lernenden- und Fachprüfung macht allein der Fable-Prüfer.
+- Offen aus dessen Funden: Mehrfachauswahl oft zwei von vier; „zu steif“-Sätze überzeichnet; der Hinweis der Bundesagentur zu „Hiermit bewerbe ich mich“ wurde nicht erneut an der Quelle geprüft.
