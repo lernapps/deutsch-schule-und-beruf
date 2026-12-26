@@ -128,16 +128,16 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [x] (skipped: scope steht seit der ersten Version) Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Lebenslauf: drei Seiten umbauen, Wiederholung mit Anschluss
-- [ ] Anschreiben: drei Seiten umbauen, Wiederholung mit Anschluss
-- [ ] Gespräch: drei Seiten umbauen, Wiederholung mit Anschluss
-- [ ] Folien: zwei Seiten umbauen, Wiederholung mit Anschluss
-- [ ] Protokoll: drei Seiten umbauen, Wiederholung mit Anschluss
+- [x] Lebenslauf: drei Seiten umbauen, Wiederholung mit Anschluss
+- [x] Anschreiben: drei Seiten umbauen, Wiederholung mit Anschluss
+- [x] Gespräch: drei Seiten umbauen, Wiederholung mit Anschluss
+- [x] Folien: zwei Seiten umbauen, Wiederholung mit Anschluss
+- [x] Protokoll: drei Seiten umbauen, Wiederholung mit Anschluss
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
+- [x] (skipped: kein neues Muster: Überarbeitung: Lernenden- und Fachprüfung übernimmt der Fable-Prüfer zuletzt (Auftrag)) A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] (skipped: Überarbeitung: Lernenden- und Fachprüfung übernimmt der Fable-Prüfer zuletzt (Auftrag)) Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] (skipped: kein neues Muster) A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
