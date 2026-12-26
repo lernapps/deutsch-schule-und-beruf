@@ -55,9 +55,9 @@ In Junas Mitschrift steht: „Aula 20.5.!!“, „Leo: Halle zu klein“, „Min
 
 Termin und Einladungen gelten auch morgen noch, deshalb gehören sie ins Ergebnisprotokoll. Leos Einwand war ein Schritt auf dem Weg, und dass die Stunde lang war, ist eine Meinung. Beschlossenes schreibst du als Tatsache hin: „Mina und Leo übernehmen die Einladungen.“
 
-Was jemand meint oder vorschlägt, ist keine Tatsache. Im Verlaufsprotokoll steht es deshalb in **indirekter Rede**, damit man sieht, wessen Aussage es ist. Aus Sams Satz vom 05.05., „Ich habe morgen Zeit“, wird so in vier Schritten: Die Person anpassen (aus „ich“ wird „er“). Das Verb in den **Konjunktiv I** setzen (er habe); sieht er aus wie die normale Form, nimm den **Konjunktiv II** (sie hätten). Zeit- und Ortswörter anpassen (aus „morgen“ wird „am 06.05.“). Ein Redewort ohne Wertung wählen, etwa „sagt“, „erklärt“ oder „wendet ein“. Ergebnis: „Sam sagt, er habe am 06.05. Zeit.“
+Was jemand meint oder vorschlägt, ist keine Tatsache. Im Verlaufsprotokoll steht es deshalb in **indirekter Rede**, damit man sieht, wessen Aussage es ist. Aus Leos Notiz „Halle zu klein“ wird zum Beispiel „Leo wendet ein, die Halle sei zu klein.“ Aus Sams Satz vom 05.05., „Ich habe morgen Zeit“, wird so in vier Schritten: Die Person anpassen (aus „ich“ wird „er“). Das Verb in den **Konjunktiv I** setzen: Meist hängst du an den Wortstamm ein -e (er habe, sie bringe, er könne), aus „sein“ wird „er sei“; sieht er aus wie die normale Form, nimm den **Konjunktiv II** (sie hätten). Zeit- und Ortswörter anpassen (aus „morgen“ wird „am 06.05.“). Ein Redewort ohne Wertung wählen, etwa „sagt“, „erklärt“ oder „wendet ein“. Ergebnis: „Sam sagt, er habe am 06.05. Zeit.“
 
-Falsch wäre „Sam jammert, er hat morgen Zeit“: Das wertet, lässt die fremde Rede nicht erkennen, und „morgen“ stimmt beim Lesen nicht mehr.
+Nicht ins Protokoll gehört „Sam jammert, er hat morgen Zeit“: Das wertet, lässt die fremde Rede schlecht erkennen, und „morgen“ stimmt beim Lesen nicht mehr.
 
 **Merke: Beschlossenes steht als Tatsache da, Gemeintes in indirekter Rede, und nichts wird bewertet.**
 
@@ -174,7 +174,7 @@ Falsch wäre „Sam jammert, er hat morgen Zeit“: Das wertet, lässt die fremd
 
 ### Aufgabe indirekt
 
-- Aufgabe: Die Sprecherinnen der 9b sagen: „Wir haben keine Stühle.“ Welcher Protokollsatz gibt das richtig wieder?
+- Aufgabe: Die Klassensprecherinnen sagen: „Wir haben keine Stühle.“ Welcher Protokollsatz gibt das richtig wieder?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Sprecherinnen erklären, sie haben keine Stühle. – „sie haben“ sieht aus wie der Indikativ, die fremde Rede ist nicht erkennbar.
@@ -187,14 +187,14 @@ Falsch wäre „Sam jammert, er hat morgen Zeit“: Das wertet, lässt die fremd
 
 ### Aufgabe konjunktiv
 
-- Aufgabe: In der Sitzung am 05.05. sagt Sam: „Ich kann morgen nicht kommen.“ Was steht im Protokoll?
+- Aufgabe: In der Sitzung am 05.05. sagt Mina: „Ich kann morgen nicht kommen.“ Was steht im Protokoll?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sam teilt mit, er könne morgen nicht kommen. – „Morgen“ stimmt nicht mehr, wenn man das Protokoll später liest.
-  - ✗ Sam teilt mit, er kann am 06.05. nicht kommen. – Der Indikativ lässt nicht erkennen, dass es Sams Aussage ist.
-  - ✓ Sam teilt mit, er könne am 06.05. nicht kommen. – Konjunktiv I und ein Datum statt „morgen“.
-  - ✗ Sam teilt mit, ich könne am 06.05. nicht kommen. – Aus „ich“ muss „er“ werden.
-- Lösung: Sam teilt mit, er könne am 06.05. nicht kommen.
+  - ✗ Mina teilt mit, sie könne morgen nicht kommen. – „Morgen“ stimmt nicht mehr, wenn man das Protokoll später liest.
+  - ✗ Mina teilt mit, sie kann am 06.05. nicht kommen. – Der Indikativ lässt nicht erkennen, dass es Minas Aussage ist.
+  - ✓ Mina teilt mit, sie könne am 06.05. nicht kommen. – Konjunktiv I und ein Datum statt „morgen“.
+  - ✗ Mina teilt mit, ich könne am 06.05. nicht kommen. – Aus „ich“ muss „sie“ werden.
+- Lösung: Mina teilt mit, sie könne am 06.05. nicht kommen.
 - Erklärung: Auch Zeitwörter wie „morgen“ passt man an, damit sie später noch stimmen.
 - Link: [../?via=tutor#konjunktiv](../?via=tutor#konjunktiv)
 

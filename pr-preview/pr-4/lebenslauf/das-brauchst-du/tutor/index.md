@@ -57,4 +57,4 @@ Drei Werkzeuge, die du für den Lebenslauf brauchst.:
 Kurztest: Du willst, dass alle Jahreszahlen genau untereinander stehen. Womit geht das am saubersten?
 - mit vielen Leerzeichen: Leerzeichen verschieben sich, wenn sich die Schrift ändert.
 - mit einer Tabelle ✓: In einer Spalte stehen alle Einträge an derselben Kante.
-- mit der Leertaste und dem Lineal am Bildschirm: Das geht bei jeder Änderung wieder schief.
+- mit einer kleineren Schrift: Kleinere Schrift rückt nichts an dieselbe Kante.

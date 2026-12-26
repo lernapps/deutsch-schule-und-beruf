@@ -53,9 +53,9 @@ Junas Lebenslauf steht. Legt sie ihn allein auf die Theke, weiß Frau Mondschein
 
 Dem Zettel fehlt, was die Leserin zum Handeln braucht. Ein Bewerbungsschreiben liefert es in einer festen Reihenfolge, so wie die Fragen beim Lesen auftauchen.
 
-Ganz oben steht, wer schreibt und wie man antwortet: der **Absender** mit Telefon und E-Mail-Adresse. Darunter, an wen der Brief geht: der **Empfänger** mit der Ansprechperson. Dann **Ort und Datum**. Bevor Frau Mondschein liest, will sie wissen, worum es geht. Das sagt der **Betreff** in einer Zeile, ohne das Wort „Betreff“ und ohne Punkt. Erst dann spricht Juna sie an: In der **Anrede** steht der Name, wenn man ihn kennt, danach meist ein Komma, und es geht klein weiter, also „vom 12. April an …“. Es folgt der Text aus **Einleitung, Hauptteil und Schluss**. Darunter stehen die **Grußformel** ohne Punkt und ohne Komma, die **Unterschrift** und die **Anlagen**, also was beiliegt.
+Ganz oben steht, wer schreibt und wie man antwortet: der **Absender** mit Telefon und E-Mail-Adresse. Darunter, an wen der Brief geht: der **Empfänger** mit der Ansprechperson. Dann **Ort und Datum**. Bevor Frau Mondschein liest, will sie wissen, worum es geht. Das sagt der **Betreff** in einer Zeile, ohne das Wort „Betreff“ und ohne Punkt. Erst dann spricht Juna sie an: In der **Anrede** steht der Name, wenn man ihn kennt, danach meist ein Komma, und es geht klein weiter, also „vom 12. April an …“. Es folgt der Text: Die **Einleitung** sagt, worum es geht, der **Hauptteil**, was du mitbringst, der **Schluss** bittet um ein Gespräch. Darunter stehen die **Grußformel** ohne Punkt und ohne Komma, die **Unterschrift** und die **Anlagen**, also was beiliegt.
 
-**Merke: Komma nach der Anrede, kein Zeichen nach Betreff und Grußformel.**
+**Merke: Jeder Teil beantwortet eine Frage der Leserin. Komma nach der Anrede, kein Zeichen nach Betreff und Grußformel.**
 
 ### Setz den Brief zusammen
 
@@ -77,7 +77,7 @@ Ganz oben steht, wer schreibt und wie man antwortet: der **Absender** mit Telefo
   - ✓ Juna antworten – Es steht keine Anschrift, Nummer oder E-Mail-Adresse da, und „Juna“ allein reicht nicht.
   - ✗ merken, dass jemand ein Praktikum sucht – Das steht im ersten Satz.
   - ✓ erkennen, ob der Zettel neu ist oder vom Vorjahr – Ein Datum fehlt.
-  - ✗ erfahren, wie die Person heißt, die schreibt – Der Vorname steht darunter.
+  - ✗ lesen, welcher Vorname unter dem Zettel steht – Der Vorname steht darunter.
   - ✓ die richtigen Wochen für das Praktikum frei halten – Kein Zeitraum ist genannt.
 - Lösung: Juna antworten; erkennen, ob der Zettel neu ist oder vom Vorjahr; die richtigen Wochen für das Praktikum frei halten
 - Erklärung: Was der Zettel nicht verrät, muss ein Bewerbungsschreiben liefern.
@@ -194,7 +194,7 @@ Ganz oben steht, wer schreibt und wie man antwortet: der **Absender** mit Telefo
   - ✗ Mit freundlichen Grüßen. – Nach der Grußformel steht kein Punkt.
   - ✓ Bewerbung um ein Praktikum in der Backstube, April 2027 – Ein Betreff ohne Punkt und ohne das Wort „Betreff“.
   - ✗ Freundliche Grüße, – Nach der Grußformel steht auch kein Komma.
-  - ✗ Sehr geehrte Frau Mondschein, / Vom 12. bis 23. April … – Nach dem Komma der Anrede geht es klein weiter.
+  - ✗ Sehr geehrte Frau Mondschein, (neue Zeile) Vom 12. bis 23. April … – Nach dem Komma der Anrede geht es klein weiter.
 - Lösung: Sehr geehrte Frau Mondschein,; Bewerbung um ein Praktikum in der Backstube, April 2027
 - Erklärung: Komma nach der Anrede, nichts nach Betreff und Grußformel.
 - Link: [../?via=tutor#zeichen](../?via=tutor#zeichen)

@@ -51,7 +51,7 @@ Du weißt jetzt, was in welche Rubrik kommt. Offen ist, in welcher Reihenfolge d
 
 ### Wer überfliegt, liest links
 
-Alle drei Funde stören aus demselben Grund: Wer ein Blatt überfliegt, liest vor allem die linke Spalte. Steht oben die älteste Angabe, sieht die Leserin zuerst, was lange her ist. Deshalb steht in jeder Rubrik **das Neueste oben**; bei einer Tätigkeit, die noch läuft, zählt ihr Beginn.
+Alle drei Funde stören aus demselben Grund: Wer ein Blatt überfliegt, liest vor allem die linke Spalte. Steht oben die älteste Angabe, sieht die Leserin zuerst, was lange her ist. Deshalb steht in jeder Rubrik **das Neueste oben**; sortiert wird nach dem Beginn, deshalb steht, was noch läuft, meist ganz oben.
 
 Damit sie Zeiträume vergleichen kann, sehen alle gleich aus, zum Beispiel Monat und Jahr: 09/2024 – 07/2025. Bleiben dann **mehr als zwei Monate** ohne Eintrag, fragt sie sich, was da war. Trag kurz und ehrlich ein, was du in der Zeit getan hast.
 
@@ -78,7 +78,7 @@ Unter der Tabelle stehen oft Ort, Datum und Unterschrift. Unbedingt nötig ist d
   - ✓ Oben steht nicht, was Toni heute macht. – Die heutige Schule steht erst in der zweiten Zeile.
   - ✓ Die zwei Zeiträume sind verschieden geschrieben. – Einmal Monat und Jahr, einmal eine Jahreszeit.
   - ✗ Die beiden Schulen haben verschiedene Namen. – Das muss so sein, es sind zwei Schulen.
-  - ✓ Zwischen den beiden Schulen fehlen Monate. – Die erste endet im 02/2021, die zweite beginnt erst im Sommer.
+  - ✓ Zwischen den beiden Schulen fehlen Monate. – Die erste endet im Februar 2022, die zweite beginnt erst im Sommer.
 - Lösung: Oben steht nicht, was Toni heute macht.; Die zwei Zeiträume sind verschieden geschrieben.; Zwischen den beiden Schulen fehlen Monate.
 - Erklärung: Reihenfolge, Form und Lücke: Alle drei sieht man an der linken Spalte.
 - Link: [../?via=tutor#welche-oben](../?via=tutor#welche-oben)
@@ -175,7 +175,7 @@ Unter der Tabelle stehen oft Ort, Datum und Unterschrift. Unbedingt nötig ist d
 
 ### Aufgabe luecke
 
-- Aufgabe: Kim (ausgedacht) hat die Schule im 07/2025 beendet und erst im 02/2026 eine Ausbildung begonnen. Dazwischen hat Kim in einem Café ausgeholfen. Was gehört in den Lebenslauf?
+- Aufgabe: Kim (ausgedacht) hat die Schule im Juli 2025 beendet und erst im Februar 2026 eine Ausbildung begonnen. Dazwischen hat Kim in einem Café ausgeholfen. Was gehört in den Lebenslauf?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Eine Zeile: 08/2025 – 01/2026 Aushilfe in einem Café – Die Zeit ist kurz und ehrlich erklärt.
@@ -188,10 +188,10 @@ Unter der Tabelle stehen oft Ort, Datum und Unterschrift. Unbedingt nötig ist d
 
 ### Aufgabe zeitleiste-reparieren
 
-- Aufgabe: Sam (ausgedacht) war im 04/2026 beim Zukunftstag und hat im 08/2026 im Hofladen gejobbt. Sam schreibt den Zukunftstag nach oben, „weil er zuerst war“. Was antwortest du?
+- Aufgabe: Sam (ausgedacht) war im April 2026 beim Zukunftstag und hat im August 2026 im Hofladen gejobbt. Sam schreibt den Zukunftstag nach oben, „weil er zuerst war“. Was antwortest du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Oben steht, was länger gedauert hat, denn ein Tag zählt weniger als vier Wochen.“ – Die Dauer entscheidet nicht über den Platz.
+  - ✗ „Oben steht, was länger gedauert hat, denn ein einzelner Tag zählt weniger.“ – Die Dauer entscheidet nicht über den Platz.
   - ✗ „Die Reihenfolge ist egal, solange bei jeder Zeile Monat und Jahr dabeistehen.“ – Mit Datum kann man zwar suchen, aber man findet den heutigen Stand nicht auf den ersten Blick.
   - ✗ „Oben steht, was besser zur Bäckerei passt, das Datum spielt dann keine Rolle.“ – Bei Einträgen mit Zeitraum ordnet die Zeit. Nach der Stelle ordnest du nur Interessen ohne Zeitraum.
   - ✓ „Oben steht das Jüngste, denn die Leserin will zuerst deinen heutigen Stand sehen.“ – So findet sie das Aktuelle, ohne die ganze Liste zu lesen.
