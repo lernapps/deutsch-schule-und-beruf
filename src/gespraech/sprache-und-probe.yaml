@@ -23,9 +23,9 @@ blocks:
           - text: "„Hey, na? Alles klar bei dir?“"
             correct: false
             info: So grüßt man Freunde. Frau Mondschein wird gesiezt.
-          - text: "„Ich entbiete Ihnen meinen ergebensten Gruß.“"
+          - text: "„Ich darf Sie auf das Herzlichste begrüßen, Frau Mondschein.“"
             correct: false
-            info: Das klingt wie aus einem alten Buch und fast wie Spott.
+            info: So beginnt eine Festrede. An der Tür klingt es einstudiert.
           - text: "„Guten Tag, Frau Mondschein. Ich bin Juna Berg.“"
             correct: true
             info: Mit Namen, „Sie“ und in einem normalen Satz.
@@ -39,7 +39,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          „Hey, na?“ passt zu Freunden, „Ich entbiete Ihnen meinen Gruß“ in ein altes Buch. Dazwischen liegt, was passt. Nimm eine einfache Bitte: „Haste mal ’n Stift?“ ist **zu locker**, „Dürfte ich Sie um die Überlassung eines Schreibgeräts ersuchen?“ ist **zu steif**, „Hätten Sie bitte einen Stift für mich?“ ist **angemessen**. Zu steif wirkt nicht höflicher, sondern einstudiert. Angemessen sprichst du, wie man mit einer Erwachsenen spricht, die man achtet: in Standardsprache, in ganzen Sätzen, mit „Sie“. Zum Ton gehört auch, was man ohne Worte tut: ansehen, ausreden lassen, das Handy ausschalten.
+          „Hey, na?“ passt zu Freunden, „Ich darf Sie auf das Herzlichste begrüßen“ in eine Festrede. Dazwischen liegt, was passt. Nimm eine einfache Bitte: „Haste mal ’n Stift?“ ist **zu locker**, „Wären Sie so freundlich, mir gegebenenfalls einen Stift zur Verfügung zu stellen?“ ist **zu steif**, „Hätten Sie bitte einen Stift für mich?“ ist **angemessen**. Zu steif wirkt nicht höflicher, sondern einstudiert. Angemessen sprichst du, wie man mit einer Erwachsenen spricht, die man achtet: in Standardsprache, in ganzen Sätzen, mit „Sie“. Zum Ton gehört auch, was man ohne Worte tut: ansehen, ausreden lassen, das Handy ausschalten.
 
           **Merke: Höflich und natürlich, so dass du es auch wirklich sagen würdest.**
   - type: section
