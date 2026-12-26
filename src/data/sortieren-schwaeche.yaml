@@ -104,3 +104,15 @@
       text: "Ich liebe Ihre Brötchen und backe bestimmt auch gut."
       hinweis: "Ist eine Tätigkeit genannt?"
       grenzfall: "Der Betrieb kommt vor, aber „bestimmt auch gut“ ist eine Hoffnung, kein Beispiel."
+    - {
+        id: f7,
+        fach: ganz,
+        text: "Als Trainerin erkläre ich Kindern das Paddeln, so kann ich auch Ihrer Kundschaft Brote erklären.",
+        hinweis: "Antwort, Beispiel und Betrieb: Was ist da?",
+      }
+    - {
+        id: f8,
+        fach: ganz,
+        text: "Ich bin ausdauernd. Im Sommer habe ich vier Wochen lang Zeitungen ausgetragen. Das hilft bei Ihrer Frühschicht.",
+        hinweis: "Antwort, Beispiel und Betrieb: Was ist da?",
+      }

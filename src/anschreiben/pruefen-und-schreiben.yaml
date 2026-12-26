@@ -23,7 +23,7 @@ blocks:
           - type: text
             text: "vom 12. bis 23. April 2027 möchte ich in Ihrer Bäckerei ein Praktikum machen."
         options:
-          - text: Die Rechtschreibprüfung, denn sie kennt alle Namen.
+          - text: Die Rechtschreibprüfung, denn sie unterstreicht Schreibfehler.
             correct: false
             info: Eigennamen kennt sie oft nicht und schlägt manchmal sogar Falsches vor.
           - text: Ein Vergleich des Namens Buchstabe für Buchstabe mit dem Aushang.
@@ -134,7 +134,7 @@ blocks:
 
               **Sams Notizen:** Kastanienweg 12, 12345 Neustadt, 01234 777888, sam.winter\@example.org · koche seit März 2025 freitags für fünf Personen und plane die Mengen · August 2026 im Hofladen Gemüse verkauft, mit Kundschaft spreche ich gern · Sauerteig reizt mich · mag Regentage
         points:
-          - text: "Der Betreff nennt Schülerpraktikum und April 2027, die Anrede nennt Frau Mondschein, danach geht es klein weiter, und die Grußformel hat kein Zeichen."
+          - text: "Im Betreff stehen Schülerpraktikum und April 2027, ohne das Wort „Betreff“, und die Anrede lautet „Sehr geehrte Frau Mondschein,“ mit dem Namen wie im Aushang."
             source: /anschreiben/teile-und-form/#regel
           - text: "Ich habe den 12. bis 23. April 2027 genannt und als Grund für diese Bäckerei den eigenen Sauerteig."
             source: /anschreiben/mit-belegen/#regel

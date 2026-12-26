@@ -16,7 +16,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Juna bekommt eine E-Mail: „Liebe Juna, komm bitte am Dienstag um 15 Uhr zu einem kurzen Gespräch. Viele Grüße, Frau Mondschein, Bäckerei Mondschein“ (ausgedacht).
+          Juna bekommt eine E-Mail: „Liebe Juna, komm bitte am Dienstag um 15 Uhr zu einem kurzen Gespräch. Viele Grüße, H. Mondschein, Bäckerei Mondschein“ (ausgedacht).
       - type: single-choice
         id: zuerst
         text: Juna hat noch eine Woche. Womit fängt sie am besten an?
@@ -40,7 +40,9 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ein Gespräch lässt sich nicht auswendig lernen, aber vieles steht vorher fest. Juna weiß, mit wem sie spricht, und kann nachsehen, was die Bäckerei macht. Daraus folgt, welche Beispiele passen: Wer den Sauerteig selbst ansetzt, wird gern hören, dass Juna sonntags Brot backt. Dazu notiert sie zwei eigene Fragen zu den Aufgaben und zum Betrieb, spricht ihre Antworten laut aus und übt sie mit jemandem. Für den Tag plant sie den Weg so, dass sie pünktlich ist, und wählt saubere Kleidung, die zum Betrieb passt. Lädt ein Betrieb per Video ein, prüft man vorher Ton und Bild, sucht einen ruhigen Platz und schaut beim Antworten in die Kamera.
+          Ein Gespräch lässt sich nicht auswendig lernen, aber vieles steht vorher fest. Juna weiß, mit wem sie spricht, und kann nachsehen, was die Bäckerei macht. Daraus folgt, welche Beispiele passen: Wer den Sauerteig selbst ansetzt, wird gern hören, dass Juna sonntags Brot backt. Dazu notiert sie zwei eigene Fragen zu den Aufgaben und zum Betrieb, spricht ihre Antworten laut aus und übt sie mit jemandem. Für den Tag plant sie den Weg so, dass sie pünktlich ist, und wählt saubere Kleidung, die zum Betrieb passt.
+
+          Ein Sonderfall ist das Gespräch per Video: Dann prüft man vorher Ton und Bild, sucht einen ruhigen Platz und schaut beim Antworten in die Kamera.
 
           Auch der Ablauf überrascht selten. Nach der Begrüßung nimmt man Platz, wenn man darum gebeten wird, und stellt sich kurz vor. Dann fragt der Betrieb, danach stellst du deine Fragen, fragst, wie es weitergeht, bedankst dich und verabschiedest dich.
 

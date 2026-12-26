@@ -11,7 +11,7 @@
     - {
         id: ofen,
         feld: backen,
-        text: "Brötchen nachbacken",
+        text: "Brote in den Ofen schieben",
         hinweis: "Womit geschieht das, mit dem Ofen oder mit der Kasse?",
       }
     - { id: gruessen, feld: laden, text: "Kundschaft begrüßen", hinweis: "Wer muss dafür da sein?" }

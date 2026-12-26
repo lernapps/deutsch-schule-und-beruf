@@ -38,7 +38,7 @@ blocks:
         text: |
           Die Antwort mit dem Sauerteig tut drei Dinge: Sie **antwortet** auf die Frage, sie nennt ein **Beispiel** (Juna backt sonntags Brot), und sie stellt den Bezug zum **Betrieb** her. Das Beispiel ist der Beleg, den du vom Anschreiben kennst, und der Bezug zum Betrieb zeigt, warum Frau Mondschein das angeht. So kannst du fast jede Frage beantworten. Auf „Was kannst du gut?“ etwa: „Ich arbeite gern mit Menschen. Im Kanu-Verein leite ich mit anderen die Kindergruppe. Darum freue ich mich auch auf Ihre Kundschaft.“
 
-          Eine Frage fällt aus der Reihe: „Was ist deine Schwäche?“ Hier zählt, dass du ehrlich bist. Leo sagt: „Vor Fremden rede ich am Anfang leise. Deshalb übe ich, als Erster zu grüßen.“ Er nennt eine echte Schwäche und sagt, was er tut. Er behauptet weder, er habe keine, noch macht er sich schlecht.
+          Eine Frage fällt aus der Reihe: „Was ist deine Schwäche?“ Hier zählt, dass du ehrlich bist. Leo sagt: „Beim Kopfrechnen brauche ich lange. Deshalb schreibe ich mir Zwischenschritte auf.“ Er nennt eine echte Schwäche und sagt, was er tut. Er behauptet weder, er habe keine, noch macht er sich schlecht.
 
           Und wenn du eine Frage nicht verstehst, frag höflich nach.
 
@@ -63,12 +63,12 @@ blocks:
           accepted:
             - {
                 "seed": 1,
-                "answer": { "f3": "betrieb", "f6": "beispiel", "f5": "ganz", "f2": "beispiel", "f4": "betrieb" },
+                "answer": { "f7": "ganz", "f2": "beispiel", "f6": "beispiel", "f8": "ganz", "f3": "betrieb" },
               }
           rejected:
             - {
                 "seed": 1,
-                "answer": { "f3": "beispiel", "f6": "beispiel", "f5": "ganz", "f2": "beispiel", "f4": "betrieb" },
+                "answer": { "f7": "beispiel", "f2": "beispiel", "f6": "beispiel", "f8": "ganz", "f3": "betrieb" },
               }
       - type: single-choice
         id: schwaeche
@@ -127,7 +127,7 @@ blocks:
       - type: single-choice
         id: frage-antwort
         text: |
-          Frau Mondschein fragt: „Wir fangen um sechs an. Wie stellst du dir das vor?“ Welche Antwort hilft ihr weiter?
+          Frau Mondschein fragt: „Wir fangen früh am Morgen an. Wie stellst du dir das vor?“ Welche Antwort hilft ihr weiter?
         options:
           - text: "„Pünktlichkeit finde ich sehr wichtig, und ich bin wirklich total motiviert.“"
             correct: false
@@ -135,7 +135,7 @@ blocks:
           - text: "„Ich backe sonntags mit meiner Oma und möchte Ihren Sauerteig sehen.“"
             correct: false
             info: "Ein gutes Beispiel, aber für eine andere Frage."
-          - text: "„Im Juli war ich um sechs mit Zeitungen unterwegs. Ich kenne das also.“"
+          - text: "„Zum Kanu-Training bin ich samstags schon früh am Bootshaus. Ich kenne das also.“"
             correct: true
             info: "Juna antwortet auf genau diese Frage und hat ein Beispiel dafür."
           - text: "„Das geht schon irgendwie, wenn mich meine Eltern rechtzeitig wecken.“"

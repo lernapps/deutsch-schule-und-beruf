@@ -39,7 +39,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          „Hey, na?“ passt zu Freunden, „Ich entbiete Ihnen meinen Gruß“ in ein altes Buch. Dazwischen liegt, was passt. Nimm eine einfache Bitte: „Kannste das nochmal sagen?“ ist **zu locker**, „Dürfte ich höflichst um eine abermalige Wiederholung ersuchen?“ ist **zu steif**, „Könnten Sie das bitte noch einmal sagen?“ ist **angemessen**. Zu steif wirkt nicht höflicher, sondern einstudiert. Angemessen sprichst du, wie man mit einer Erwachsenen spricht, die man achtet: in Standardsprache, in ganzen Sätzen, mit „Sie“. Zum Ton gehört auch, was man ohne Worte tut: ansehen, ausreden lassen, das Handy ausschalten.
+          „Hey, na?“ passt zu Freunden, „Ich entbiete Ihnen meinen Gruß“ in ein altes Buch. Dazwischen liegt, was passt. Nimm eine einfache Bitte: „Haste mal ’n Stift?“ ist **zu locker**, „Dürfte ich Sie um die Überlassung eines Schreibgeräts ersuchen?“ ist **zu steif**, „Hätten Sie bitte einen Stift für mich?“ ist **angemessen**. Zu steif wirkt nicht höflicher, sondern einstudiert. Angemessen sprichst du, wie man mit einer Erwachsenen spricht, die man achtet: in Standardsprache, in ganzen Sätzen, mit „Sie“. Zum Ton gehört auch, was man ohne Worte tut: ansehen, ausreden lassen, das Handy ausschalten.
 
           **Merke: Höflich und natürlich, so dass du es auch wirklich sagen würdest.**
   - type: section
@@ -96,7 +96,7 @@ blocks:
       - type: open-task
         id: probegespraech
         task: |
-          Sam (ausgedacht) hat mit einer Freundin das Gespräch geprobt und bittet dich um Hilfe. Schreib für jede der drei Fragen eine bessere Antwort, so wie Sam sie Frau Mondschein sagen kann. Nimm dafür Sams Notizen. Schreib außerdem zu einer alten Antwort in einem Satz, warum sie nicht wirkt.
+          Sam (ausgedacht) hat mit einer Freundin das Gespräch geprobt und bittet dich um Hilfe. Schreib für jede der drei Fragen eine bessere Antwort, so wie Sam sie Frau Mondschein sagen kann. Nimm dafür Sams Notizen. Schreib außerdem zur Frage nach dem früheren Gehen in einem Satz, warum sie nicht wirkt.
         material:
           - type: text
             text: |
@@ -107,11 +107,11 @@ blocks:
 
               **Sams Notizen:** koche seit März 2025 freitags für fünf · im August 2026 im Hofladen verkauft · werde hektisch, wenn alles auf einmal kommt, dann schreibe ich mir eine Reihenfolge auf · neugierig auf den Sauerteig
         points:
-          - text: "Bei „Warum zu uns?“ kommen der Sauerteig und als Beispiel das Kochen am Freitag vor."
+          - text: "Bei „Warum zu uns?“ kommen der Sauerteig und ein Beispiel aus den Notizen vor."
             source: /gespraech/antworten/#regel
           - text: "Als Schwäche steht da, dass Sam bei vielem gleichzeitig hektisch wird und sich dann eine Reihenfolge aufschreibt."
             source: /gespraech/antworten/#regel
-          - text: "Die Frage nach dem früheren Gehen habe ich durch eine Frage zur Arbeit oder zum Betrieb ersetzt."
+          - text: "Die Frage nach dem früheren Gehen habe ich durch eine Frage zur Arbeit ersetzt, weil die alte klingt, als wolle Sam schnell weg."
             source: /gespraech/vorbereiten/#regel
           - text: "Jede Antwort ist ein ganzer Satz mit „Sie“, wo Frau Mondschein angesprochen wird, ohne „halt“ und „keine Ahnung“."
             source: /gespraech/sprache-und-probe/#regel
@@ -122,7 +122,7 @@ blocks:
 
           **Hast du noch Fragen?** „Ja. Wobei darf ich morgens mithelfen?“
 
-          Zur alten ersten Antwort: „Keine Ahnung“ und „halt“ klingen, als wäre dir der Betrieb egal.
+          Zur alten Frage: „Wer zuerst nach dem früheren Gehen fragt, klingt, als wolle er schnell weg.“
       - type: text
         text: |
           Ob eine Antwort im Gespräch klappt, merkst du erst beim Sprechen. Spielt zum Schluss die drei Fragen zu zweit durch: Du bist Sam, die andere Person ist Frau Mondschein. Sprich frei, ohne abzulesen.

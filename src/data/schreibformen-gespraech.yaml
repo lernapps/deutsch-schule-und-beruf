@@ -18,6 +18,6 @@
     - { id: beispiele, text: "Ich notiere zu jeder Stärke ein Beispiel.", stationen: [2] }
     - { id: fragen, text: "Ich schreibe zwei Fragen an den Betrieb auf.", stationen: [2] }
     - { id: saetze, text: "Ich sage meine Antworten laut in ganzen Sätzen.", stationen: [3] }
-    - { id: nachfragen, text: "Ich spreche deutlich und lasse kurze Pausen.", stationen: [3] }
+    - { id: nachfragen, text: "Ich formuliere, wie ich nachfrage, wenn ich etwas nicht verstehe.", stationen: [3] }
     - { id: partner, text: "Ich spiele das Gespräch mit jemandem durch.", stationen: [4] }
     - { id: aendern, text: "Ich formuliere eine Antwort neu, bei der ich beim Üben hängen blieb.", stationen: [4] }

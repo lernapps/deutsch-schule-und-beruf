@@ -37,7 +37,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Wer nur den zweiten Satz liest, hält den Termin für sicher. Solche Fehler entstehen beim Ausformulieren, deshalb geht auch ein Protokoll nach dem **Schreibfahrplan**: Ziel und Adressat klären, planen, schreiben und zum Schluss getrennt überarbeiten, mit vier Fragen.
+          Wer nur den zweiten Satz liest, hält den Termin für sicher. Solche Fehler entstehen beim Ausformulieren und fallen nebenbei kaum auf. Darum bekommt das Prüfen einen eigenen Schritt, wie bei jedem Text nach dem **Schreibfahrplan**: Ziel und Adressat klären, planen, schreiben (bald nach der Sitzung, solange die Stichpunkte klar sind) und zum Schluss getrennt überarbeiten, mit vier Fragen.
 
           **Merke: Was in der Sitzung offen blieb, bleibt auch im Protokoll offen.**
   - type: section
@@ -72,16 +72,6 @@ blocks:
             - { "seed": 1, "answer": { "pruefen": 4, "mitschrift": 2, "kopf": 2, "wozu": 1, "ausformen": 3 } }
           rejected:
             - { "seed": 1, "answer": { "pruefen": 1, "mitschrift": 2, "kopf": 2, "wozu": 1, "ausformen": 3 } }
-      - type: vue-component
-        id: liste-5
-        component: ChecklisteAnzeige
-        props:
-          fragen: { data: checkfragen-protokoll }
-          bisKapitel: 5
-          texte: { data: meldungen }
-        nojs: |
-          Vier Fragen: Steht im Kopf alles Nötige? Steht nur Wichtiges drin, ohne Wertung? Weiß man, wer was tut oder
-          meint, ohne wörtliche Rede und in derselben Zeit? Steht zu jedem Punkt der Tagesordnung das Ergebnis?
       - type: single-choice
         id: wann-schreiben
         text: Wann arbeitet Juna ihre Mitschrift am besten aus?
@@ -99,6 +89,16 @@ blocks:
             correct: false
             info: Tom kann Kürzel oft nicht deuten.
         explanation: Aus Stichpunkten wird bald ein vollständiges Protokoll.
+      - type: vue-component
+        id: liste-5
+        component: ChecklisteAnzeige
+        props:
+          fragen: { data: checkfragen-protokoll }
+          bisKapitel: 5
+          texte: { data: meldungen }
+        nojs: |
+          Vier Fragen: Steht im Kopf alles Nötige? Steht nur Wichtiges drin, ohne Wertung? Weiß man, wer was tut oder
+          meint, ohne wörtliche Rede und in derselben Zeit? Steht zu jedem Punkt der Tagesordnung das Ergebnis?
       - type: vue-component
         id: protokoll-pruefen
         component: Checkliste

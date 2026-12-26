@@ -3,11 +3,11 @@
   auftrag: "Junas Protokoll der Auswertungsstunde zum Praktikum, Zeile für Zeile (ausgedacht)."
   fragen: [kopf, sachlich, rede, ablauf]
   saetze:
-    - "Anlass: Auswertung des Schülerpraktikums der Klasse 9b"
+    - "Anlass: Auswertung des Schülerpraktikums"
     - "Zeit und Ort: 05.05.2027, 8.00 bis 8.45 Uhr, Raum 12"
-    - "Anwesend: Klasse 9b, Herr Kaya. Es fehlt: Tom. Protokoll: Juna Berg"
+    - "Anwesend: alle aus der Klasse außer Tom, Herr Kaya. Es fehlt: Tom. Protokoll: Juna Berg"
     - "Tagesordnung: 1. Liste der Betriebe, 2. Vortragsabend"
-    - "1. Die Klasse legt eine Liste mit Praktikumsbetrieben für die achten Klassen an."
+    - "1. Die Klasse legt eine Liste mit Praktikumsbetrieben für die Jüngeren an."
     - "2. Der Vortragsabend findet am 20.05.2027 in der Aula statt."
     - "Mina und Leo übernehmen die Einladungen."
   maengel:
@@ -64,7 +64,7 @@
     - {
         frage: rede,
         satz: 5,
-        text: "1. Die Klasse legte eine Liste mit Praktikumsbetrieben für die achten Klassen an.",
+        text: "1. Die Klasse legte eine Liste mit Praktikumsbetrieben für die Jüngeren an.",
         grund: "Vergangenheit, der Rest steht im Präsens.",
       }
     - {
@@ -87,7 +87,7 @@
   saetze:
     - "Anlass: Sitzung der Schülervertretung zur Gestaltung des Pausenhofs"
     - "Zeit und Ort: 12.10.2026, 13.15 bis 14.00 Uhr, Raum 3"
-    - "Anwesend: alle 9 Klassensprecherinnen und Klassensprecher, Frau Albers. Protokoll: Mina Roth"
+    - "Anwesend: alle 9 Klassensprecherinnen und Klassensprecher, Frau Albers. Es fehlt niemand. Protokoll: Mina Roth"
     - "Tagesordnung: 1. Sitzbänke, 2. Fahrradständer"
     - "1. Die Schülervertretung beantragt zwei neue Bänke bei der Schulleitung."
     - "2. Frau Albers erkundigt sich nach den Kosten für weitere Fahrradständer."

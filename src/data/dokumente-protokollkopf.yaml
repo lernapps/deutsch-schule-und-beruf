@@ -26,7 +26,7 @@
     - {
         id: anwesend,
         feld: anwesend,
-        text: "Klasse 9b, Herr Kaya; es fehlt: Tom",
+        text: "die Klasse, Herr Kaya; es fehlt: Tom",
         hinweis: "Wer braucht diese Namen später?",
       }
     - { id: fuehrung, feld: fuehrung, text: "Juna Berg", hinweis: "Ein einzelner Name: Wofür steht er?" }
@@ -62,7 +62,7 @@
       }
     - { id: zeit, feld: zeit, text: "09.03.2027, 11.45 bis 12.30 Uhr", hinweis: "Tag und Uhrzeit." }
     - { id: ort, feld: ort, text: "Raum 8", hinweis: "Fragt jemand damit nach wann oder wo?" }
-    - { id: anwesend, feld: anwesend, text: "Klasse 9b; es fehlt: Mina", hinweis: "Wer braucht diese Angabe später?" }
+    - { id: anwesend, feld: anwesend, text: "die Klasse; es fehlt: Mina", hinweis: "Wer braucht diese Angabe später?" }
     - { id: fuehrung, feld: fuehrung, text: "Sam Winter", hinweis: "Ein einzelner Name: Wofür steht er?" }
     - { id: tagesordnung, feld: tagesordnung, text: "1. Ziel, 2. Kosten", hinweis: "Was zählt diese Liste auf?" }
     - { id: wetter, gruppe: a, text: "Wir wandern zum Waldsee", hinweis: "Was steht erst unter den Punkten?" }

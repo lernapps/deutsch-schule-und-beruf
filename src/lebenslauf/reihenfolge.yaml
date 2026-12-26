@@ -23,8 +23,8 @@ blocks:
             caption: "Schulbildung"
             header: ["Wann", "Was"]
             rows:
-              - ["08/2017 – 02/2021", "Eichenschule"]
-              - ["Sommer 2021 bis heute", "Realschule Neustadt"]
+              - ["08/2018 – 02/2022", "Eichenschule"]
+              - ["Sommer 2022 bis heute", "Gymnasium Neustadt"]
         options:
           - text: "Für eine Schulbildung sind es zu wenige Zeilen."
             correct: false
@@ -40,7 +40,7 @@ blocks:
             info: "Das muss so sein, es sind zwei Schulen."
           - text: "Zwischen den beiden Schulen fehlen Monate."
             correct: true
-            info: "Die erste endet im 02/2021, die zweite beginnt erst im Sommer."
+            info: "Die erste endet im Februar 2022, die zweite beginnt erst im Sommer."
         explanation: "Reihenfolge, Form und Lücke: Alle drei sieht man an der linken Spalte."
   - type: section
     id: regel
@@ -48,7 +48,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Alle drei Funde stören aus demselben Grund: Wer ein Blatt überfliegt, liest vor allem die linke Spalte. Steht oben die älteste Angabe, sieht die Leserin zuerst, was lange her ist. Deshalb steht in jeder Rubrik **das Neueste oben**; bei einer Tätigkeit, die noch läuft, zählt ihr Beginn.
+          Alle drei Funde stören aus demselben Grund: Wer ein Blatt überfliegt, liest vor allem die linke Spalte. Steht oben die älteste Angabe, sieht die Leserin zuerst, was lange her ist. Deshalb steht in jeder Rubrik **das Neueste oben**; sortiert wird nach dem Beginn, deshalb steht, was noch läuft, meist ganz oben.
 
           Damit sie Zeiträume vergleichen kann, sehen alle gleich aus, zum Beispiel Monat und Jahr: 09/2024 – 07/2025. Bleiben dann **mehr als zwei Monate** ohne Eintrag, fragt sie sich, was da war. Trag kurz und ehrlich ein, was du in der Zeit getan hast.
 
@@ -95,7 +95,7 @@ blocks:
       - type: single-choice
         id: luecke
         text: |
-          Kim (ausgedacht) hat die Schule im 07/2025 beendet und erst im 02/2026 eine Ausbildung begonnen. Dazwischen hat
+          Kim (ausgedacht) hat die Schule im Juli 2025 beendet und erst im Februar 2026 eine Ausbildung begonnen. Dazwischen hat
           Kim in einem Café ausgeholfen. Was gehört in den Lebenslauf?
         options:
           - text: "Eine Zeile: 08/2025 – 01/2026 Aushilfe in einem Café"
@@ -114,9 +114,9 @@ blocks:
       - type: single-choice
         id: zeitleiste-reparieren
         text: |
-          Sam (ausgedacht) war im 04/2026 beim Zukunftstag und hat im 08/2026 im Hofladen gejobbt. Sam schreibt den Zukunftstag nach oben, „weil er zuerst war“. Was antwortest du?
+          Sam (ausgedacht) war im April 2026 beim Zukunftstag und hat im August 2026 im Hofladen gejobbt. Sam schreibt den Zukunftstag nach oben, „weil er zuerst war“. Was antwortest du?
         options:
-          - text: "„Oben steht, was länger gedauert hat, denn ein Tag zählt weniger als vier Wochen.“"
+          - text: "„Oben steht, was länger gedauert hat, denn ein einzelner Tag zählt weniger.“"
             correct: false
             info: "Die Dauer entscheidet nicht über den Platz."
           - text: "„Die Reihenfolge ist egal, solange bei jeder Zeile Monat und Jahr dabeistehen.“"

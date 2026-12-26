@@ -89,19 +89,23 @@ function umbrechen(text: string, breite: number): string[] {
 }
 
 function zeilen(f: Folie) {
-  const dicht = f.saetze || f.punkte.length > 4;
-  const groesse = f.klein ? 7 : dicht ? 11 : 15;
-  const hoehe = f.klein ? 10 : dicht ? 13.5 : 22;
-  const breite = f.klein ? 50 : dicht ? 34 : 25;
-  let y = f.klein ? 36 : 50;
-  y += (titel(f).length - 1) * (f.klein ? 10 : 18);
-  return f.punkte.flatMap((punkt) =>
-    umbrechen(f.saetze ? punkt : `• ${punkt}`, breite).map((text) => {
-      const zeile = { text, y, groesse };
+  // Viele Punkte stehen in zwei Spalten in normaler Größe: Sonst sähe die Schrift „zu klein“ aus.
+  const spalten = !f.saetze && !f.klein && f.punkte.length > 4;
+  const groesse = f.klein ? 7 : f.saetze ? 11 : spalten ? 13 : 15;
+  const hoehe = f.klein ? 10 : f.saetze ? 13.5 : spalten ? 17 : 22;
+  const breite = f.klein ? 50 : f.saetze ? 34 : spalten ? 14 : 25;
+  const oben = (f.klein ? 36 : 50) + (titel(f).length - 1) * (f.klein ? 10 : 18);
+  const proSpalte = spalten ? Math.ceil(f.punkte.length / 2) : f.punkte.length;
+  let y = oben;
+  return f.punkte.flatMap((punkt, i) => {
+    if (i === proSpalte) y = oben;
+    const x = i < proSpalte ? 12 : 118;
+    return umbrechen(f.saetze ? punkt : `• ${punkt}`, breite).map((text) => {
+      const zeile = { text, x, y, groesse };
       y += hoehe;
       return zeile;
-    }),
-  );
+    });
+  });
 }
 const titel = (f: Folie) => umbrechen(f.titel, f.klein ? 44 : 22);
 const farbe = (f: Folie) => (f.blass ? "#c9c9c9" : "#111111");
@@ -127,7 +131,7 @@ const folienname = (n: number) => fuellen(props.texte.folie, { n });
           >
             {{ t }}
           </text>
-          <text v-for="(z, j) in zeilen(f)" :key="j" x="12" :y="z.y" :font-size="z.groesse" :fill="farbe(f)">
+          <text v-for="(z, j) in zeilen(f)" :key="j" :x="z.x" :y="z.y" :font-size="z.groesse" :fill="farbe(f)">
             {{ z.text }}
           </text>
           <g transform="translate(232 60)" :opacity="f.blass ? 0.35 : 1">

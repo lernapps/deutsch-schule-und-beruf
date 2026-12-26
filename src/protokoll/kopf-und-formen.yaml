@@ -105,7 +105,7 @@ blocks:
       - type: single-choice
         id: kopf-nutzen
         text: |
-          Im Kopf steht: „Anwesende: Klasse 9b“. Tom war krank. Warum ist das für ein Protokoll ein Problem?
+          Im Kopf steht: „Anwesende: die Klasse“. Tom war krank. Warum ist das für ein Protokoll ein Problem?
         options:
           - text: "Alle Anwesenden müssen mit Vor- und Nachnamen aufgezählt sein."
             correct: false
