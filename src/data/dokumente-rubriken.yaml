@@ -37,7 +37,7 @@
     - {
         id: gymnasium,
         feld: schule,
-        text: "seit 08/2022: Gymnasium Neustadt, Klasse 9b",
+        text: "seit 08/2022: Gymnasium Neustadt",
         hinweis: "Hier lernt Juna jeden Schultag.",
       }
     - {

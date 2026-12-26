@@ -11,10 +11,7 @@
     - "Über eine Einladung zum Gespräch freue ich mich."
     - "Mit freundlichen Grüßen"
   varianten:
-    - {
-        satz: 4,
-        text: "Im Sommer habe ich jeden Morgen um sechs Uhr Zeitungen ausgetragen, frühes Aufstehen fällt mir leicht.",
-      }
+    - { satz: 4, text: "Im Sommer habe ich vier Wochen lang Zeitungen ausgetragen und keinen Tag ausgelassen." }
     - { satz: 6, text: "Ich freue mich, wenn Sie mich zu einem Gespräch einladen." }
   maengel:
     - {
@@ -62,7 +59,7 @@
   saetze:
     - "Bewerbung um ein Schülerpraktikum im April 2027"
     - "Sehr geehrte Frau Mondschein,"
-    - "auf Ihrer Internetseite habe ich gelesen, dass Sie schon um sechs öffnen. Wie das gelingt, möchte ich vom 12. bis 23. April 2027 im Praktikum lernen."
+    - "auf Ihrer Internetseite habe ich gelesen, dass Sie schon um sechs mit der Arbeit beginnen. Wie das gelingt, möchte ich vom 12. bis 23. April 2027 im Praktikum lernen."
     - "Als Kassenwart im Sportverein zähle ich jeden Monat das Geld und verrechne mich selten."
     - "In der Gärtnerei Grünblatt habe ich im Praktikum Kundschaft bedient."
     - "Über eine Einladung zum Gespräch freue ich mich."

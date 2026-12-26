@@ -6,14 +6,44 @@ scope: |
   Du planst ein Ergebnisprotokoll mit dem Schreibfahrplan, prüfst Fassungen mit vier Fragen (Kopf, Sachlichkeit,
   Wiedergabe, Tagesordnung) und schreibst aus einer Mitschrift ein eigenes.
 blocks:
+  - type: text
+    text: |
+      Kopf und Sätze kannst du. Nach einem Protokoll richten sich aber andere: Steht darin etwas Falsches, fährt jemand zum falschen Termin oder erledigt eine Aufgabe nicht. Deshalb prüfst du es, bevor es herumgeht.
   - type: section
-    id: plan
-    title: Plane deinen Weg
+    id: einstieg
+    title: Zwei Zeilen, ein Problem
+    blocks:
+      - type: single-choice
+        id: offen-oder-beschlossen
+        text: |
+          In der Mitschrift steht „Ausflug 26.9.??“. Im Protokoll steht danach: „Der Ausflug ist am 26.09.“ Was ist passiert?
+        options:
+          - text: "Aus einem Beschluss ist eine Meinung geworden."
+            correct: false
+            info: "Im Protokollsatz steht keine Meinung."
+          - text: "Aus einer Nebensache ist ein Punkt der Tagesordnung geworden."
+            correct: false
+            info: "Der Ausflug ist keine Nebensache."
+          - text: "Aus einem Verlauf ist eine wörtliche Rede geworden."
+            correct: false
+            info: "Im Satz spricht niemand."
+          - text: "Aus einer offenen Frage ist ein Beschluss geworden."
+            correct: true
+            info: "Die Fragezeichen sind verschwunden, der Termin steht aber nicht fest."
+        explanation: "Ein Protokoll darf nicht mehr behaupten als die Sitzung."
+  - type: section
+    id: regel
+    title: Prüfen, bevor andere danach handeln
     blocks:
       - type: text
         text: |
-          Ein Protokoll entsteht in vier Stationen, dem **Schreibfahrplan**: Ziel und Adressat (wer liest, und wozu?), Plan,
-          Schreiben, Überarbeiten. Tipp eine Karte an, dann eine Station.
+          Wer nur den zweiten Satz liest, hält den Termin für sicher. Solche Fehler entstehen beim Ausformulieren und fallen nebenbei kaum auf. Darum bekommt das Prüfen einen eigenen Schritt, wie bei jedem Text nach dem **Schreibfahrplan**: Ziel und Adressat klären, planen, schreiben (bald nach der Sitzung, solange die Stichpunkte klar sind) und zum Schluss getrennt überarbeiten, mit vier Fragen.
+
+          **Merke: Was in der Sitzung offen blieb, bleibt auch im Protokoll offen.**
+  - type: section
+    id: uebung
+    title: Plane und prüfe
+    blocks:
       - type: vue-component
         id: fahrplan-protokoll
         component: Schreibfahrplan
@@ -42,24 +72,6 @@ blocks:
             - { "seed": 1, "answer": { "pruefen": 4, "mitschrift": 2, "kopf": 2, "wozu": 1, "ausformen": 3 } }
           rejected:
             - { "seed": 1, "answer": { "pruefen": 1, "mitschrift": 2, "kopf": 2, "wozu": 1, "ausformen": 3 } }
-  - type: section
-    id: regel
-    title: Vier Fragen zum Protokoll
-    blocks:
-      - type: vue-component
-        id: liste-5
-        component: ChecklisteAnzeige
-        props:
-          fragen: { data: checkfragen-protokoll }
-          bisKapitel: 5
-          texte: { data: meldungen }
-        nojs: |
-          Vier Fragen: Steht im Kopf alles Nötige? Steht nur Wichtiges drin, ohne Wertung? Weiß man, wer was tut oder
-          meint, ohne wörtliche Rede und in derselben Zeit? Steht zu jedem Punkt der Tagesordnung das Ergebnis?
-  - type: section
-    id: uebung
-    title: Finde die Mängel
-    blocks:
       - type: single-choice
         id: wann-schreiben
         text: Wann arbeitet Juna ihre Mitschrift am besten aus?
@@ -77,6 +89,16 @@ blocks:
             correct: false
             info: Tom kann Kürzel oft nicht deuten.
         explanation: Aus Stichpunkten wird bald ein vollständiges Protokoll.
+      - type: vue-component
+        id: liste-5
+        component: ChecklisteAnzeige
+        props:
+          fragen: { data: checkfragen-protokoll }
+          bisKapitel: 5
+          texte: { data: meldungen }
+        nojs: |
+          Vier Fragen: Steht im Kopf alles Nötige? Steht nur Wichtiges drin, ohne Wertung? Weiß man, wer was tut oder
+          meint, ohne wörtliche Rede und in derselben Zeit? Steht zu jedem Punkt der Tagesordnung das Ergebnis?
       - type: vue-component
         id: protokoll-pruefen
         component: Checkliste
@@ -111,31 +133,25 @@ blocks:
               }
   - type: section
     id: schreiben
-    title: Jetzt du
+    title: Sam hat gefehlt
     blocks:
-      - type: text
-        text: |
-          **Mitschrift einer Sitzung der Garten-AG (ausgedacht):** 14.09.2026, 15.00–15.40, Schulgarten. Da: Juna, Leo, Mina,
-          Frau Lorenz. Es fehlt: Sam. Punkte: Beetpflege, Ausflug. „Beete samstags jäten, alle 2 Wochen“, „Juna macht
-          die Liste“, „Ausflug 26.9.?? Leo findet's super“, „Entscheidung nächstes Mal“.
       - type: open-task
         id: eigenes-protokoll
         task: |
-          Schreib das Ergebnisprotokoll mit Kopf. Plane zuerst, schreib dann und prüf es mit den vier Fragen.
+          Sam (ausgedacht) war nicht in der Sitzung der Garten-AG und fragt: „Was ist jetzt ausgemacht?“ Schreib aus der Mitschrift das Ergebnisprotokoll mit Kopf. Plane zuerst und prüf es dann mit den vier Fragen.
+        material:
+          - type: text
+            text: |
+              **Junas Mitschrift (ausgedacht):** Garten-AG, 14.09.2026, 15.00–15.40, Schulgarten. Da: Juna, Leo, Mina, Frau Lorenz. Es fehlt: Sam. Punkte: Beetpflege, Ausflug. „Beete samstags jäten, alle 2 Wochen“ · „Juna macht die Liste“ · „Ausflug 26.9.?? Leo findet’s super“ · „Entscheidung nächstes Mal“
         points:
-          - {
-              text: "Der Kopf nennt Anlass, Zeit, Ort, Anwesende, Fehlende und Protokollführung.",
-              source: /protokoll/kopf-und-formen/#regel,
-            }
-          - {
-              text: "Ich habe nur Ergebnisse und Aufgaben notiert, in der Reihenfolge der Tagesordnung.",
-              source: /protokoll/ergebnisse-und-wiedergabe/#regel,
-            }
-          - {
-              text: "Nichts ist gewertet, niemand wird wörtlich zitiert.",
-              source: /protokoll/ergebnisse-und-wiedergabe/#regel,
-            }
-          - { text: "Am Ende stehen Datum und meine Unterschrift.", source: /protokoll/kopf-und-formen/#regel }
+          - text: "Im Kopf stehen Garten-AG, 14.09.2026 von 15.00 bis 15.40 Uhr, Schulgarten, wer da war, dass Sam fehlt und wer schreibt."
+            source: /protokoll/kopf-und-formen/#regel
+          - text: "Zur Beetpflege steht: samstags jäten, alle zwei Wochen, und Juna macht die Liste."
+            source: /protokoll/ergebnisse-und-wiedergabe/#regel
+          - text: "Beim Ausflug ist der 26.09. als noch offen beschrieben, mit der Entscheidung in der nächsten Sitzung."
+            source: /protokoll/ergebnisse-und-wiedergabe/#regel
+          - text: "Dass Leo den Ausflug super findet, steht nicht drin."
+            source: /protokoll/ergebnisse-und-wiedergabe/#regel
         solution: |
           **Anlass:** Sitzung der Garten-AG · 14.09.2026, 15.00 bis 15.40 Uhr, Schulgarten
 
@@ -143,11 +159,10 @@ blocks:
 
           **Tagesordnung:** 1. Beetpflege, 2. Ausflug
 
-          1. Die AG jätet die Beete alle zwei Wochen samstags. Juna führt die Liste.
+          1. Die AG jätet die Beete alle zwei Wochen samstags. Juna macht die Liste.
           2. Als Termin für den Ausflug ist der 26.09. im Gespräch. Die Entscheidung fällt in der nächsten Sitzung.
 
           Neustadt, 14.09.2026, Juna Berg
       - type: text
         text: |
-          Damit hat Juna alle Stationen geschafft: Lebenslauf, Anschreiben, Gespräch, Praktikum, Vortrag und Protokoll.
-          Jedes Mal half dieselbe Frage: Wer liest oder hört das, und was sucht dieser Mensch?
+          Damit hat Juna alle Stationen geschafft: Lebenslauf, Anschreiben, Gespräch, Praktikum, Vortrag und Protokoll. Jedes Mal half dieselbe Frage: Wer liest oder hört das, und was sucht dieser Mensch?

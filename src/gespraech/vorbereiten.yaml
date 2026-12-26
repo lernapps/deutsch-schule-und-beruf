@@ -7,19 +7,21 @@ scope: |
   eigene Fragen, und probt. Das Gespräch läuft meist so ab: Begrüßung, Vorstellen, Fragen des Betriebs, eigene Fragen,
   Abschluss mit Dank. Findet es per Video statt, prüft man vorher Ton, Bild und Ort.
 blocks:
+  - type: text
+    text: |
+      Junas Anschreiben hat gewirkt. Auf dem Papier hatte sie Zeit zum Überlegen, im Gespräch hat sie keine. Wer dort zum ersten Mal über „Warum willst du zu uns?“ nachdenkt, sagt leicht nur „Weiß nicht“. Das kann dir bei jedem Praktikum passieren, und dagegen hilft Vorbereitung.
   - type: section
     id: einstieg
     title: Die Einladung
     blocks:
       - type: text
         text: |
-          Juna bekommt eine E-Mail: „Liebe Juna, komm bitte am Dienstag um 15 Uhr zu einem kurzen Gespräch. Viele Grüße,
-          Frau Mondschein, Bäckerei Mondschein“ (ausgedacht).
+          Juna bekommt eine E-Mail: „Liebe Juna, komm bitte am Dienstag um 15 Uhr zu einem kurzen Gespräch. Viele Grüße, H. Mondschein, Bäckerei Mondschein“ (ausgedacht).
       - type: single-choice
         id: zuerst
         text: Juna hat noch eine Woche. Womit fängt sie am besten an?
         options:
-          - text: Sie lernt einen Satz über ihre Stärken auswendig.
+          - text: Sie lernt einen langen Satz über alle ihre Stärken auswendig.
             correct: false
             info: Ohne den Betrieb zu kennen, passt der Satz vielleicht nicht.
           - text: Sie informiert sich, was die Bäckerei macht und wen sie sucht.
@@ -34,34 +36,22 @@ blocks:
         explanation: Zuerst klärt man, mit wem man spricht und was die Person sucht.
   - type: section
     id: regel
-    title: Vier Stationen bis zum Gespräch
+    title: Was du vorher wissen kannst
     blocks:
-      - type: table
-        caption: Junas Plan bis Dienstag.
-        header: ["Station", "Das tut Juna"]
-        rows:
-          - ["Ziel und Adressat", "Betrieb kennenlernen, überlegen, was Frau Mondschein wissen will"]
-          - ["Plan", "Beispiele zu ihren Stärken und zwei eigene Fragen notieren"]
-          - ["Sprechen", "Antworten laut in ganzen Sätzen formulieren"]
-          - ["Probe", "Mit jemandem üben und ändern, was stockt"]
       - type: text
         text: |
-          Am Tag selbst: Plane den Weg so, dass du **pünktlich** bist, und zieh saubere, ordentliche Kleidung an, die zum
-          Betrieb passt.
-      - type: text
-        text: |
-          So läuft das Gespräch meist ab: Begrüßung, Platz nehmen, wenn man dazu gebeten wird, kurz vorstellen, Fragen
-          des Betriebs, eigene Fragen, fragen, wie es weitergeht, Dank und Abschied. Gute eigene Fragen drehen sich um die
-          Aufgaben und den Betrieb, nicht um Pausen und Geld.
-      - type: note
-        title: Gespräch per Video
-        blocks:
-          - type: text
-            text: |
-              Manche Betriebe laden per Video ein. Prüfe dann vorher Ton und Bild, such einen ruhigen Ort und schau beim Antworten in die Kamera.
+          Ein Gespräch lässt sich nicht auswendig lernen, aber vieles steht vorher fest. Juna weiß, mit wem sie spricht, und kann nachsehen, was die Bäckerei macht. Daraus folgt, welche Beispiele passen: Wer den Sauerteig selbst ansetzt, wird gern hören, dass Juna sonntags Brot backt. Dazu notiert sie zwei eigene Fragen zu den Aufgaben und zum Betrieb, spricht ihre Antworten laut aus und übt sie mit jemandem. Für den Tag plant sie den Weg so, dass sie pünktlich ist, und wählt saubere Kleidung, die zum Betrieb passt.
+
+          Ein Sonderfall ist das Gespräch per Video: Dann prüft man vorher Ton und Bild, sucht einen ruhigen Platz und schaut beim Antworten in die Kamera.
+
+          Auch der Ablauf überrascht selten. Nach der Begrüßung nimmt man Platz, wenn man darum gebeten wird, und stellt sich kurz vor. Dann fragt der Betrieb, danach stellst du deine Fragen, fragst, wie es weitergeht, bedankst dich und verabschiedest dich.
+
+          Für die Vorbereitung taugt derselbe **Schreibfahrplan** wie für die Briefe, nur heißen die dritte und vierte Station jetzt **Sprechen** und **Probe**.
+
+          **Merke: Was du vorher herausfinden kannst, musst du im Gespräch nicht erraten.**
   - type: section
     id: uebung
-    title: Plane und prüfe
+    title: Plane das Gespräch
     blocks:
       - type: vue-component
         id: fahrplan-gespraech

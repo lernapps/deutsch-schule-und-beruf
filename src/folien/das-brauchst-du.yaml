@@ -8,6 +8,8 @@ scope: |
 blocks:
   - type: text
     text: |
+      Nach dem Praktikum soll Juna der Klasse erzählen, was sie erlebt hat. Das ist ein kurzes Referat, und Folien können dabei helfen.
+
       **Referat:** Ich kann ein Referat vorbereiten: Informationen sammeln, ordnen, gliedern und frei vortragen.
   - type: table
     caption: Vom Stoff zum Vortrag.

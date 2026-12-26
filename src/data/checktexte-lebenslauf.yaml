@@ -5,7 +5,7 @@
   saetze:
     - "Persönliche Daten: Juna Berg, Ahornweg 5, 12345 Neustadt"
     - "Persönliche Daten: E-Mail juna.berg@example.org, Telefon 01234 567890"
-    - "Schulbildung: seit 08/2022 Gymnasium Neustadt, Klasse 9b"
+    - "Schulbildung: seit 08/2022 Gymnasium Neustadt"
     - "Schulbildung: 08/2018 – 07/2022 Grundschule am Stadtpark"
     - "Praktika und Erfahrungen: 07/2026 Ferienjob, Zeitungen austragen"
     - "Kenntnisse: Englisch gut, Textverarbeitung sicher"
@@ -35,7 +35,7 @@
     - {
         frage: ordnung,
         satz: 3,
-        text: "Schulbildung: seit dem Sommer vor vier Jahren Gymnasium Neustadt, Klasse 9b",
+        text: "Schulbildung: seit dem Sommer vor vier Jahren Gymnasium Neustadt",
         grund: "Der Zeitraum ist anders geschrieben als die anderen.",
       }
     - {
@@ -59,8 +59,8 @@
   saetze:
     - "Persönliche Daten: Leo Sommer, Birkenring 8, 12345 Neustadt"
     - "Persönliche Daten: E-Mail leo.sommer@example.org, Telefon 01234 222333"
-    - "Schulbildung: seit 08/2021 Realschule Neustadt, Klasse 10a"
-    - "Schulbildung: 08/2017 – 07/2021 Lindenschule"
+    - "Schulbildung: seit 08/2022 Gymnasium Neustadt"
+    - "Schulbildung: 08/2018 – 07/2022 Lindenschule"
     - "Praktika und Erfahrungen: 05/2026 Schülerpraktikum in der Gärtnerei Grünblatt"
     - "Kenntnisse: Englisch gut, Tabellenkalkulation Grundkenntnisse"
     - "Interessen und Engagement: seit 09/2024 jeden Samstag für die Familie kochen"
@@ -89,15 +89,15 @@
     - {
         frage: ordnung,
         satz: 3,
-        text: "Schulbildung: ab Klasse 5 bis heute Realschule Neustadt",
+        text: "Schulbildung: vom Schulwechsel bis heute Gymnasium Neustadt",
         grund: "Der Zeitraum ist anders geschrieben als die anderen.",
       }
     - {
         frage: ordnung,
         satz: 4,
         paar: 3,
-        text: "Schulbildung: 08/2017 – 07/2019 Lindenschule",
-        grund: "Zwischen 07/2019 und 08/2021 fehlen zwei Jahre.",
+        text: "Schulbildung: 08/2018 – 07/2020 Lindenschule",
+        grund: "Zwischen 07/2020 und 08/2022 fehlen zwei Jahre.",
       }
     - {
         frage: ordnung,
@@ -113,7 +113,7 @@
   saetze:
     - "Persönliche Daten: Mina Roth, Am Mühlbach 2, 12345 Neustadt"
     - "Persönliche Daten: E-Mail mina.roth@example.org, Telefon 01234 444555"
-    - "Schulbildung: seit 08/2022 Gymnasium Neustadt, Klasse 9b"
+    - "Schulbildung: seit 08/2022 Gymnasium Neustadt"
     - "Schulbildung: 08/2018 – 07/2022 Sonnenschule"
     - "Praktika und Erfahrungen: 04/2026 Zukunftstag in der Konditorei Zuckerhut"
     - "Kenntnisse: Türkisch sehr gut, Englisch gut"
@@ -143,7 +143,7 @@
     - {
         frage: ordnung,
         satz: 3,
-        text: "Schulbildung: seit ungefähr vier Jahren Gymnasium Neustadt, Klasse 9b",
+        text: "Schulbildung: seit ungefähr vier Jahren Gymnasium Neustadt",
         grund: "Der Zeitraum ist anders geschrieben als die anderen.",
       }
     - {

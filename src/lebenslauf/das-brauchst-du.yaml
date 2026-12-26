@@ -8,6 +8,8 @@ scope: |
 blocks:
   - type: text
     text: |
+      Bevor dich ein Betrieb für ein Praktikum einlädt, liest dort jemand ein Blatt über dich: den Lebenslauf. Damit er ordentlich wird, brauchst du drei Werkzeuge aus der Textverarbeitung.
+
       Den Lebenslauf schreibst du später mit einem Textverarbeitungsprogramm, nicht in dieser App. Prüfe kurz die
       **Textverarbeitung**: Ich kann mit einem Textverarbeitungsprogramm einen Text schreiben, gliedern und formatieren.
   - type: table
@@ -26,8 +28,8 @@ blocks:
       - text: mit einer Tabelle
         correct: true
         info: In einer Spalte stehen alle Einträge an derselben Kante.
-      - text: mit der Leertaste und dem Lineal am Bildschirm
+      - text: mit einer kleineren Schrift
         correct: false
-        info: Das geht bei jeder Änderung wieder schief.
+        info: Kleinere Schrift rückt nichts an dieselbe Kante.
     right: Genau, eine Tabellenspalte hält alles ausgerichtet.
     wrong: Lies die Erklärungen und denk an die Spalten.

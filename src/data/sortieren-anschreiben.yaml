@@ -20,19 +20,19 @@
     - {
         id: frueh,
         fach: belegt,
-        text: "Beim Zeitungsaustragen bin ich im Sommer jeden Morgen um sechs Uhr losgegangen.",
+        text: "Beim Zeitungsaustragen bin ich im Sommer keinen einzigen Tag ausgefallen.",
         hinweis: "Steht da eine Tätigkeit mit Ort oder Zeit?",
       }
     - {
         id: kasse,
         fach: belegt,
-        text: "Als Kassenwart im Sportverein rechne ich jeden Monat die Beiträge ab.",
+        text: "Ich führe die Kasse im Sportverein.",
         hinweis: "Steht da, was du genau machst?",
       }
     - {
         id: team,
         fach: ohne,
-        text: "Ich bin sehr teamfähig und flexibel.",
+        text: "Ich bin ein sehr teamfähiger, flexibler und offener Mensch, der sich überall schnell zurechtfindet.",
         hinweis: "Was hast du getan, das das zeigt?",
       }
     - {

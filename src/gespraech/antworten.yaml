@@ -6,21 +6,21 @@ scope: |
   Eine gute Antwort geht auf die Frage ein, belegt sie mit einem Beispiel und passt zum Betrieb. Auf die Frage nach
   einer Schwäche antwortet man ehrlich, ohne sie zu beschönigen und ohne sich schlechtzumachen.
 blocks:
+  - type: text
+    text: |
+      Du weißt, was du vor dem Gespräch klären kannst. Jetzt kommt der Teil, vor dem die meisten Respekt haben: die Fragen. Frau Mondschein kennt Juna kaum und muss aus wenigen Antworten schließen, wie es wäre, mit ihr zu arbeiten.
   - type: section
     id: einstieg
     title: Die erste Frage
     blocks:
-      - type: text
-        text: |
-          Dienstag, 15 Uhr. Frau Mondschein fragt: „Warum möchtest du zu uns?“
       - type: single-choice
         id: warum-zu-uns
-        text: Welche Antwort von Juna passt am besten?
+        text: "Dienstag, 15 Uhr. Frau Mondschein fragt: „Warum möchtest du zu uns?“ Bei welcher Antwort erfährt sie etwas über Juna und merkt zugleich, dass ihr Betrieb gemeint ist?"
         options:
           - text: "„Weil ich noch keinen Platz habe und Sie welche anbieten.“"
             correct: false
             info: Ehrlich, aber es klingt, als sei ihr der Betrieb egal.
-          - text: "„Backen ist toll, und bei Ihnen ist es bestimmt auch toll.“"
+          - text: "„Backen finde ich richtig toll, und bei Ihnen ist es bestimmt auch so.“"
             correct: false
             info: Freundlich, aber ohne ein Beispiel oder etwas Bestimmtes vom Betrieb.
           - text: "„Ich backe sonntags Brot und möchte sehen, wie Sie Sauerteig machen.“"
@@ -32,26 +32,20 @@ blocks:
         explanation: Auf die Frage antworten, ein Beispiel nennen, den Betrieb einbeziehen.
   - type: section
     id: regel
-    title: So ist eine Antwort gebaut
+    title: Antwort, Beispiel, Betrieb
     blocks:
-      - type: table
-        caption: Drei Schritte für jede Antwort.
-        header: ["Schritt", "Frage", "Beispiel"]
-        rows:
-          - ["Antwort", "Was ist die Antwort?", "Ich arbeite gern mit Menschen."]
-          - ["Beispiel", "Woran sieht man das?", "Ich leite mit anderen die Kindergruppe im Kanu-Verein."]
-          - ["Betrieb", "Wozu nützt es hier?", "Darum freue ich mich auch auf die Kundschaft."]
-      - type: example
-        title: Eine schwierige Frage
-        blocks:
-          - type: text
-            text: |
-              „Was ist deine Schwäche?“ Leo sagt: „Vor Fremden rede ich am Anfang leise. Deshalb übe ich, als Erster zu
-              grüßen.“ Das ist ehrlich: Er nennt eine echte Schwäche und sagt, was er tut. Er sagt weder, er habe keine,
-              noch macht er sich schlecht.
+      - type: text
+        text: |
+          Die Antwort mit dem Sauerteig tut drei Dinge: Sie **antwortet** auf die Frage, sie nennt ein **Beispiel** (Juna backt sonntags Brot), und sie stellt den Bezug zum **Betrieb** her. Das Beispiel ist der Beleg, den du vom Anschreiben kennst, und der Bezug zum Betrieb zeigt, warum Frau Mondschein das angeht. So kannst du fast jede Frage beantworten. Auf „Was kannst du gut?“ etwa: „Ich arbeite gern mit Menschen. Im Kanu-Verein leite ich mit anderen die Kindergruppe. Darum freue ich mich auch auf Ihre Kundschaft.“
+
+          Eine Frage fällt aus der Reihe: „Was ist deine Schwäche?“ Hier zählt, dass du ehrlich bist. Leo sagt: „Beim Kopfrechnen brauche ich lange. Deshalb schreibe ich mir Zwischenschritte auf.“ Er nennt eine echte Schwäche und sagt, was er tut. Er behauptet weder, er habe keine, noch macht er sich schlecht.
+
+          Und wenn du eine Frage nicht verstehst, frag höflich nach.
+
+          **Merke: Antworte auf die Frage, zeig ein Beispiel und sag, was das für den Betrieb heißt.**
   - type: section
     id: uebung
-    title: Antworten wählen
+    title: Prüfe Antworten
     blocks:
       - type: vue-component
         id: was-fehlt
@@ -69,12 +63,12 @@ blocks:
           accepted:
             - {
                 "seed": 1,
-                "answer": { "f3": "betrieb", "f6": "beispiel", "f5": "ganz", "f2": "beispiel", "f4": "betrieb" },
+                "answer": { "f7": "ganz", "f2": "beispiel", "f6": "beispiel", "f8": "ganz", "f3": "betrieb" },
               }
           rejected:
             - {
                 "seed": 1,
-                "answer": { "f3": "beispiel", "f6": "beispiel", "f5": "ganz", "f2": "beispiel", "f4": "betrieb" },
+                "answer": { "f7": "beispiel", "f2": "beispiel", "f6": "beispiel", "f8": "ganz", "f3": "betrieb" },
               }
       - type: single-choice
         id: schwaeche
@@ -86,7 +80,7 @@ blocks:
           - text: "„Meine Schwäche ist, dass ich immer viel zu fleißig bin.“"
             correct: false
             info: Das ist eine Stärke, die als Schwäche verkleidet ist.
-          - text: "„Ich bin ein totaler Chaot, bei mir geht alles schief.“"
+          - text: "„Ich bin ein totaler Chaot, bei mir geht eigentlich immer alles schief.“"
             correct: false
             info: So macht Juna sich selbst schlecht, ohne zu sagen, was sie tut.
           - text: "„Ich vergesse manchmal Kleinigkeiten, darum schreibe ich sie auf.“"
@@ -130,38 +124,38 @@ blocks:
                     "chaos": "schlecht",
                   },
               }
-      - type: matching
-        id: frage-antwort
-        text: Frau Mondschein stellt Juna vier Fragen. Welche Antwort passt zu welcher?
-        pairs:
-          - {
-              left: "„Erzähl mir etwas über dich.“",
-              right: "„Ich bin in der 9. Klasse, backe gern und trainiere im Kanu-Verein.“",
-            }
-          - {
-              left: "„Wie stellst du dir das frühe Aufstehen vor?“",
-              right: "„Das kenne ich vom Zeitungsaustragen um sechs Uhr.“",
-            }
-          - { left: "„Was machst du, wenn viel los ist?“", right: "„Ich bleibe ruhig und frage, was zuerst dran ist.“" }
-          - { left: "„Hast du noch Fragen an mich?“", right: "„Ja, wann beginnt morgens die Arbeit?“" }
-        distractors:
-          - "„Ich bin pünktlich und ordentlich.“"
-          - "„Das habe ich im Anschreiben geschrieben.“"
-        explanation: Jede Antwort nimmt auf, was gefragt ist.
       - type: single-choice
+        id: frage-antwort
+        text: |
+          Frau Mondschein fragt: „Wir fangen früh am Morgen an. Wie stellst du dir das vor?“ Welche Antwort hilft ihr weiter?
+        options:
+          - text: "„Pünktlichkeit finde ich sehr wichtig, und ich bin wirklich total motiviert.“"
+            correct: false
+            info: "Das klingt gut, aber sie erfährt nicht, ob Juna früh aufstehen kann."
+          - text: "„Ich backe sonntags mit meiner Oma und möchte Ihren Sauerteig sehen.“"
+            correct: false
+            info: "Ein gutes Beispiel, aber für eine andere Frage."
+          - text: "„Zum Kanu-Training bin ich samstags schon früh am Bootshaus. Ich kenne das also.“"
+            correct: true
+            info: "Juna antwortet auf genau diese Frage und hat ein Beispiel dafür."
+          - text: "„Das geht schon irgendwie, wenn mich meine Eltern rechtzeitig wecken.“"
+            correct: false
+            info: "So bleibt offen, ob Juna selbst dafür sorgt."
+        explanation: "Hör auf die Frage: Ein Beispiel hilft nur, wenn es zu ihr passt."
+      - type: multiple-choice
         id: nicht-verstanden
-        text: Juna versteht eine Frage nicht genau. Was tut sie?
+        text: Juna versteht eine Frage nicht genau. Was davon hilft ihr und Frau Mondschein weiter?
         options:
           - text: Sie nickt und antwortet auf gut Glück irgendetwas.
             correct: false
-            info: Die Antwort geht oft an der Frage vorbei.
-          - text: Sie fragt höflich nach, was genau gemeint ist.
+            info: Die Antwort geht leicht an der Frage vorbei.
+          - text: "Sie fragt: „Meinen Sie die Arbeit am Morgen oder im Laden?“"
             correct: true
-            info: Nachfragen zeigt, dass sie zuhört und es richtig machen will.
-          - text: Sie schweigt und wartet, bis die Frage vergessen ist.
+            info: Eine Nachfrage zeigt, was unklar ist, und dass Juna zuhört.
+          - text: Sie wechselt zu einem Thema, das sie besser kennt.
             correct: false
-            info: Schweigen wirkt, als wolle sie nicht antworten.
-          - text: Sie wechselt schnell zu einem Thema, das sie besser kennt.
-            correct: false
-            info: Das merkt Frau Mondschein, und ihre Frage bleibt offen.
+            info: Frau Mondscheins Frage bleibt offen.
+          - text: "Sie bittet: „Könnten Sie die Frage noch einmal stellen?“"
+            correct: true
+            info: Höflich und ehrlich. So kann sie auf das antworten, was gefragt ist.
         explanation: Nachfragen ist besser als raten.
