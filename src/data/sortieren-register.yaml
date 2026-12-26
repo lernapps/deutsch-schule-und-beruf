@@ -41,19 +41,19 @@
     - {
         id: s1,
         fach: steif,
-        text: "Es wäre mir eine außerordentliche Ehre, Ihnen dienen zu dürfen.",
+        text: "Ich würde mich außerordentlich geehrt fühlen, bei Ihnen tätig sein zu dürfen.",
         hinweis: "Spricht so jemand im Alltag?",
       }
     - {
         id: s2,
         fach: steif,
-        text: "Hiermit erkläre ich meine vollumfängliche Bereitschaft.",
-        hinweis: "Klingt das nach Gespräch oder nach Amtsblatt?",
+        text: "Hiermit möchte ich mein großes Interesse an einem Praktikum bekunden.",
+        hinweis: "Sagst du das so, oder steht das in einem Brief?",
       }
     - {
         id: s3,
         fach: steif,
-        text: "Ich beehre mich, Ihnen meine Kenntnisse darzulegen.",
+        text: "Gern erlaube ich mir, Ihnen meine Kenntnisse näher darzulegen.",
         hinweis: "Wie würdest du es einer Erwachsenen im Betrieb sagen?",
       }
 - id: schritte
@@ -85,15 +85,10 @@
       }
     - { id: a5, fach: locker, text: "Tschüss, bis dann!", hinweis: "So verabschiedet man sich von wem?" }
     - { id: a6, fach: passt, text: "Vielen Dank für das Gespräch. Auf Wiedersehen.", hinweis: "Dank und Gruß." }
-    - {
-        id: a7,
-        fach: steif,
-        text: "Gestatten Sie, dass ich mich ergebenst empfehle.",
-        hinweis: "Sagt das heute jemand?",
-      }
+    - { id: a7, fach: steif, text: "Ich verbleibe mit vorzüglicher Hochachtung.", hinweis: "Sagt das heute jemand?" }
     - {
         id: a8,
         fach: steif,
-        text: "Ich sehe Ihrer geschätzten Rückäußerung mit Freude entgegen.",
+        text: "Über eine baldige Rückäußerung Ihrerseits würde ich mich außerordentlich freuen.",
         hinweis: "Sprichst du so oder liest du so?",
       }

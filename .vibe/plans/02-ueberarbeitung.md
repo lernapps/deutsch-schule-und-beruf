@@ -158,16 +158,17 @@ page, which a link. -->
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Creator über den Orchestrator: „guck Dir die PRs an und merge, wenn es für Dich schlüssig ist“. PR #4 gemergt.
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Eintrag unverändert) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: Kein Push auf main (Auftrag); der Plan geht mit dem Nachlese-PR) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: entry unchanged) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
 - [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
@@ -179,14 +180,14 @@ page, which a link. -->
 
 ### Phases reached
 
-Commit; Recherche und Plan bestätigt (Orchestrator), Vorschau-PR 4 grün, Veröffentlichen steht beim Orchestrator. Nicht gemergt.
+Commit; Recherche und Plan bestätigt (Orchestrator), PR 4 gemergt und live geprüft. Nachlese in einem zweiten PR.
 
 ### Creator turns after the plan
 
-Keine Nachricht des Menschen; vom Orchestrator nur das Ja mit einer Vorgabe zur Checkliste beim Anschreiben.
+Keine Nachricht des Menschen; vom Orchestrator das Ja mit einer Vorgabe zur Checkliste beim Anschreiben und nach dem Merge drei Nachbesserungen (Mehrfachauswahl, zu steife Beispiele, Beleg zum Hinweis der Bundesagentur).
 
 ### Where I had to guess
 
 - Klassenangaben auch bei ausgedachten Figuren gestrichen (Nachtrag 1 streng gelesen).
 - Lernenden- und Fachprüfung macht allein der Fable-Prüfer.
-- Offen aus dessen Funden: Mehrfachauswahl oft zwei von vier; „zu steif“-Sätze überzeichnet; der Hinweis der Bundesagentur zu „Hiermit bewerbe ich mich“ wurde nicht erneut an der Quelle geprüft.
+- Nachlese: Die Zahl richtiger Antworten wechselt (Test); „zu steif“ klingt wie aus echten Briefen (guess: ohne Briefsammlung formuliert). Die Bundesagentur rät auf arbeitsagentur.de/bildung/bewerbung/anschreiben von „Hiermit bewerbe ich mich“ ab (geprüft 2026-12-26).

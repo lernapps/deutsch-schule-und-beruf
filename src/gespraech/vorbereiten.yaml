@@ -110,9 +110,9 @@ blocks:
           - text: "„Wer richtet morgens den Marktstand ein, und darf ich dabei helfen?“"
             correct: true
             info: Eine Frage zur Arbeit, die zum Betrieb passt.
-          - text: "„Wie viel Geld bekomme ich für die zwei Wochen?“"
-            correct: false
-            info: Ein Schülerpraktikum wird in der Regel nicht bezahlt.
+          - text: "„Was sollte ich am ersten Morgen mitbringen?“"
+            correct: true
+            info: Juna denkt schon an die Arbeit und will gut vorbereitet sein.
         explanation: Gute Fragen drehen sich um Arbeit, Aufgaben und den Betrieb.
         links:
           - title: Vorstellungsgespräch (Bundesagentur für Arbeit)

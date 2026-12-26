@@ -155,7 +155,7 @@ blocks:
           - text: Sie wechselt zu einem Thema, das sie besser kennt.
             correct: false
             info: Frau Mondscheins Frage bleibt offen.
-          - text: "Sie bittet: „Könnten Sie die Frage noch einmal stellen?“"
-            correct: true
-            info: Höflich und ehrlich. So kann sie auf das antworten, was gefragt ist.
+          - text: "Sie sagt: „Ja, klar“, und hofft, dass ihre Antwort passt."
+            correct: false
+            info: Dann weiß Frau Mondschein nicht, dass etwas unklar war.
         explanation: Nachfragen ist besser als raten.
